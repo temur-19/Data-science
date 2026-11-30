@@ -1,32 +1,18 @@
-import plotly.express as px
 import pandas as pd
+import numpy as np
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
 
-df = pd.read_csv("data/Oq3OsQ0HJQPqkO75oqFvgyqLAZadw5ymjsAmYagZ.csv")
-shim = df[df["toifa"] == "Shim"].copy()
-shim["sana"] = pd.to_datetime(shim["sana"])
-shim["oy"] = shim["sana"].dt.month
-natija = shim.groupby("oy", as_index=False)["summa"].sum()
-fig = px.bar(
-    natija,
-    x="oy",
-    y="summa",
-    title="Shim savdosining oyma-oy o'zgarishi",
-    labels={
-        "oy": "Oy",
-        "summa": "Jami savdo"
-    },
-    text_auto=True
-)
-fig.update_layout(
-    xaxis=dict(
-        tickmode="array",
-        tickvals=list(range(1, 13)),
-        ticktext=[
-            "Yanvar", "Fevral", "Mart", "Aprel",
-            "May", "Iyun", "Iyul", "Avgust",
-            "Sentabr", "Oktabr", "Noyabr", "Dekabr"
-        ]
-    )
-)
 
-fig.show()
+data = pd.read_csv('data/student_final_grade_100.csv')
+print(data.columns)
+x = data.drop(columns=['attendance_percent', 'midterm_score', 'assignment_avg', 'quiz_avg', 'study_hours_per_week', 'final_grade'])
+y = data['final_grade']
+
+
+X_train, X_test, Y_train, Y_test = train_test_split(x, y, test_size=0.2, random_state=42)
+model = LinearRegression()
+model.fit(X_train, Y_train)
+
+result = model.predict(X_test)
+print(result)
