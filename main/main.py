@@ -1,53 +1,33 @@
 import numpy as np
-import pandas as pd
-import kagglehub
+import random
+
+data = np.arange(1, 1000)
+
+# print(data)
 
 
-data = kagglehub.dataset_download("abcsds/pokemon")
-file_path = data + '/Pokemon.csv'
+res = np.sum([i for i in data if i%3==0])
+# print(res)
+# print(max(data))
+# print(np.average(data))
+# print(np.zeros((2, 3)))
+# print(np.ones(5))
+# print(np.full((2, 2), 7))
+# print(np.arange(0, 10, 2)) 
+# print(np.linspace(0, 1, 5)) 
+# print(np.random.default_rng(42).normal(size=(3, 2)))
 
-def load_data(file_path):
-    data = pd.read_csv(file_path)
-    return data
+x = np.random.randint(1, 1000, 100)
+# print(x[0])
+# print(x[1:4])
+# print(x[x>450])
 
-
-data = load_data(file_path)
-
-
-def count_columns(data):
-    return len(data.columns)
-
-def count_rows(data):
-    return len(data)
-
-def legendary_pokemon(data):
-	legendary = data[data['Legendary'] == True]
-	return legendary
-
-def eng_kop_turlar(data):
-	return data['Type 1'].value_counts().idxmax()
-
-def fast_pokemon(data):
-	fastest = data[data['Speed'] == data['Speed'].max()]
-	return fastest
-
-def generation1(data):
-	gen1 = data[data['Generation'] == 1]
-	return gen1	
-
-def average_attack_by_type(data):
-	attack_types = data.groupby('Type 1')['Attack'].mean().sort_values(ascending=False)
-	return attack_types
-
-data.value_counts()
+mat = np.arange(12).reshape(3, 4)
+# print(mat)
+# print(mat[1,:])
+# print(mat[:, 2])
+# print(mat[:, 1])
 
 
-print(data.head(10))
-print(f"Ustunlar soni: {count_columns(data)}")
-print(f"Qatorlar soni: {count_rows(data)}")
-print(f"Legendary Pokemonlar soni: {len(legendary_pokemon(data))}")
-print(f"Pokemon turlari eng ko'p: {eng_kop_turlar(data)}") 
-print(f"Eng tez Pokemon: {fast_pokemon(data)['Name'].values[0]}")
-print(f"1-chi avlod Pokemonlar soni: {len(generation1(data))}")
-print("Har bir turdagi Pokemonlarning o'rtacha hujum kuchi:",max(average_attack_by_type(data)))
-
+matrix = np.random.randint(1, 1000, 100).reshape(10, 10)
+print(matrix)
