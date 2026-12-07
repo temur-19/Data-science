@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e08ba811a74ee419a2dbd346f680689c {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e08ba811a74ee419a2dbd346f680689c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e08ba811a74ee419a2dbd346f680689c = L.map(
+                "map_e08ba811a74ee419a2dbd346f680689c",
+                {
+                    center: [51.477240197027854, -0.009042477974395707],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_e08ba811a74ee419a2dbd346f680689c);
+
+            
+
+        
+    
+            var tile_layer_80c7d7df618b083cbbdb029096c34964 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_80c7d7df618b083cbbdb029096c34964.addTo(map_e08ba811a74ee419a2dbd346f680689c);
+        
+    
+            map_e08ba811a74ee419a2dbd346f680689c.fitBounds(
+                [[51.450301691724256, -0.052181784740997474], [51.50417870233146, 0.03409682879220606]],
+                {}
+            );
+        
+    
+        function geo_json_895ceacf52b6b0885f6551384d9fc9cb_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "black", "dashArray": "5, 5", "fill": false, "fillColor": "black", "fillOpacity": 0.5, "weight": 2};
+            }
+        }
+        function geo_json_895ceacf52b6b0885f6551384d9fc9cb_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_895ceacf52b6b0885f6551384d9fc9cb_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 2,
+};
+            
+            let style = geo_json_895ceacf52b6b0885f6551384d9fc9cb_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_895ceacf52b6b0885f6551384d9fc9cb_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_895ceacf52b6b0885f6551384d9fc9cb.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_895ceacf52b6b0885f6551384d9fc9cb_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_895ceacf52b6b0885f6551384d9fc9cb = L.geoJson(null, {
+                onEachFeature: geo_json_895ceacf52b6b0885f6551384d9fc9cb_onEachFeature,
+            
+                style: geo_json_895ceacf52b6b0885f6551384d9fc9cb_styler,
+                pointToLayer: geo_json_895ceacf52b6b0885f6551384d9fc9cb_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_895ceacf52b6b0885f6551384d9fc9cb_add (data) {
+            geo_json_895ceacf52b6b0885f6551384d9fc9cb
+                .addData(data);
+        }
+            geo_json_895ceacf52b6b0885f6551384d9fc9cb_add({"bbox": [-0.052181784740997474, 51.450301691724256, 0.03409682879220606, 51.50417870233146], "features": [{"bbox": [-0.052181784740997474, 51.450301691724256, 0.03409682879220606, 51.50417870233146], "geometry": {"coordinates": [[[0.03409682879220606, 51.47613116011788], [0.03371380735642041, 51.47349620646623], [0.0329191430127873, 51.470897379453554], [0.03172055494373681, 51.468359697891074], [0.030129645539587385, 51.465907587948585], [0.0281617863865423, 51.463564648421595], [0.02583596830497964, 51.46135342409152], [0.023174616955730334, 51.45929518933787], [0.020203375847175537, 51.45740974405788], [0.01695085887168351, 51.45571522382824], [0.013448374773284916, 51.454227926104906], [0.009729626198397396, 51.452962154101776], [0.00583038620564027, 51.4519300798201], [0.0017881553083407321, 51.451141627518155], [-0.0023581977071745258, 51.450604378716584], [-0.006568807803804366, 51.45032349963258], [-0.010803195061867547, 51.450301691724256], [-0.015020651818100642, 51.45053916581037], [-0.019180631950483567, 51.45103364000936], [-0.02324313866502665, 51.451780361518836], [-0.027169107152879964, 51.45277215203305], [-0.030920778529448897, 51.45399947637475], [-0.03446206154137068, 51.45545053369926], [-0.03775887863188841, 51.45711137041663], [-0.04077949308996635, 51.45896601377155], [-0.04349481417239298, 51.460996624825796], [-0.04587867728067819, 51.463183669401786], [-0.04790809649426736, 51.46550610537376], [-0.049563487007221824, 51.467941584534955], [-0.05082885528575232, 51.47046666712648], [-0.05169195505641903, 51.47305704698872], [-0.052144407548017066, 51.475687785189514], [-0.052181784740997474, 51.478333549896696], [-0.05180365472485379, 51.48096886019653], [-0.051013588622494936, 51.483568331515876], [-0.04981912890874001, 51.48610692028319], [-0.048231719323635236, 51.48856016546536], [-0.04626659695730545, 51.49090442464034], [-0.04394264745683506, 51.493117102313434], [-0.04128222467431821, 51.49517686825402], [-0.03831093643355853, 51.49706386372224], [-0.035057398437890366, 51.49875989356851], [-0.03155295866829895, 51.500248602323175], [-0.02783139492633465, 51.50151563254711], [-0.02392858845579398, 51.502548763886296], [-0.019882176827745842, 51.50333803146025], [-0.015731189491767758, 51.50387582241787], [-0.011515669579510382, 51.504156949707095], [-0.007276285692393572, 51.50417870233146], [-0.0030539375116363627, 51.503940871596704], [0.0011106408657655298, 51.503445753090226], [0.005177275937629387, 51.502698124374845], [0.009106744244537293, 51.501705198619796], [0.012861152405807041, 51.50047655462905], [0.01640430399508712, 51.4990240439607], [0.019702049647458343, 51.49736167605597], [0.02272261696804809, 51.49550548251284], [0.025436917025414053, 51.4934733618424], [0.027818824458762527, 51.49128490623589], [0.029845428503246917, 51.48896121204418], [0.031497252538411874, 51.48652467582664], [0.03275844008820706, 51.48399877796415], [0.03361690554214451, 51.48140785594669], [0.0340644482229932, 51.47877686954109], [0.03409682879220606, 51.47613116011788]]], "type": "Polygon"}, "id": "0", "properties": {"__folium_color": "black"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_895ceacf52b6b0885f6551384d9fc9cb.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_895ceacf52b6b0885f6551384d9fc9cb.addTo(map_e08ba811a74ee419a2dbd346f680689c);
+        
+    
+        function geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "gray", "fillColor": "gray", "fillOpacity": 0.5, "weight": 2};
+            }
+        }
+        function geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 3,
+};
+            
+            let style = geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_e7bb7ec3af3b4a19b848c4096c2774b2.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_e7bb7ec3af3b4a19b848c4096c2774b2 = L.geoJson(null, {
+                onEachFeature: geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_onEachFeature,
+            
+                style: geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_styler,
+                pointToLayer: geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_add (data) {
+            geo_json_e7bb7ec3af3b4a19b848c4096c2774b2
+                .addData(data);
+        }
+            geo_json_e7bb7ec3af3b4a19b848c4096c2774b2_add({"bbox": [-0.050469999999999814, 51.45373, 0.03237999999999939, 51.50461], "features": [{"bbox": [-0.005590000000001204, 51.45996, -0.005590000000001204, 51.45996], "geometry": {"coordinates": [-0.005590000000001204, 51.45996], "type": "Point"}, "id": "1", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 86, "lat": 51.45996, "lon": -0.00559, "masofa_km": 1.94, "nomi": "Dorixona-31", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.0380200000000011, 51.474099999999986, -0.0380200000000011, 51.474099999999986], "geometry": {"coordinates": [-0.0380200000000011, 51.474099999999986], "type": "Point"}, "id": "3", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 102, "lat": 51.4741, "lon": -0.03802, "masofa_km": 2.04, "nomi": "Dorixona-34", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.006690000000000007, 51.4596, -0.006690000000000007, 51.4596], "geometry": {"coordinates": [-0.006690000000000007, 51.4596], "type": "Point"}, "id": "4", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 163, "lat": 51.4596, "lon": -0.00669, "masofa_km": 1.97, "nomi": "Dorixona-51", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.006299999999998526, 51.46644, -0.006299999999998526, 51.46644], "geometry": {"coordinates": [-0.006299999999998526, 51.46644], "type": "Point"}, "id": "9", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 358, "lat": 51.46644, "lon": -0.0063, "masofa_km": 1.22, "nomi": "Poliklinika-43", "tuman": "Lewisham", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.01175999999999937, 51.45923, -0.01175999999999937, 51.45923], "geometry": {"coordinates": [-0.01175999999999937, 51.45923], "type": "Point"}, "id": "10", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 374, "lat": 51.45923, "lon": -0.01176, "masofa_km": 2.01, "nomi": "Dorixona-106", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.03237999999999939, 51.48698, 0.03237999999999939, 51.48698], "geometry": {"coordinates": [0.03237999999999939, 51.48698], "type": "Point"}, "id": "11", "properties": {"__folium_color": "gray", "halqa": "3 km dan uzoq", "id": 404, "lat": 51.48698, "lon": 0.03238, "masofa_km": 3.08, "nomi": "Dorixona-116", "tuman": "Charlton", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.03055999999999831, 51.48344, 0.03055999999999831, 51.48344], "geometry": {"coordinates": [0.03055999999999831, 51.48344], "type": "Point"}, "id": "19", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 549, "lat": 51.48344, "lon": 0.03056, "masofa_km": 2.84, "nomi": "Dorixona-151", "tuman": "Charlton", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.019830000000000854, 51.45386999999999, -0.019830000000000854, 51.45386999999999], "geometry": {"coordinates": [-0.019830000000000854, 51.45386999999999], "type": "Point"}, "id": "24", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 716, "lat": 51.45387, "lon": -0.01983, "masofa_km": 2.71, "nomi": "Poliklinika-99", "tuman": "Lewisham", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.050469999999999814, 51.4692, -0.050469999999999814, 51.4692], "geometry": {"coordinates": [-0.050469999999999814, 51.4692], "type": "Point"}, "id": "26", "properties": {"__folium_color": "gray", "halqa": "3 km dan uzoq", "id": 770, "lat": 51.4692, "lon": -0.05047, "masofa_km": 3.01, "nomi": "Poliklinika-109", "tuman": "New Cross", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.038640000000000375, 51.47326000000001, -0.038640000000000375, 51.47326000000001], "geometry": {"coordinates": [-0.038640000000000375, 51.47326000000001], "type": "Point"}, "id": "27", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 792, "lat": 51.47326, "lon": -0.03864, "masofa_km": 2.1, "nomi": "Dorixona-210", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.031980000000001306, 51.481959999999994, -0.031980000000001306, 51.481959999999994], "geometry": {"coordinates": [-0.031980000000001306, 51.481959999999994], "type": "Point"}, "id": "28", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 811, "lat": 51.48196, "lon": -0.03198, "masofa_km": 1.68, "nomi": "Poliklinika-114", "tuman": "Deptford", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.034890000000000206, 51.480309999999996, -0.034890000000000206, 51.480309999999996], "geometry": {"coordinates": [-0.034890000000000206, 51.480309999999996], "type": "Point"}, "id": "33", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1066, "lat": 51.48031, "lon": -0.03489, "masofa_km": 1.83, "nomi": "Dorixona-292", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.013040000000000232, 51.459019999999995, -0.013040000000000232, 51.459019999999995], "geometry": {"coordinates": [-0.013040000000000232, 51.459019999999995], "type": "Point"}, "id": "34", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1079, "lat": 51.45902, "lon": -0.01304, "masofa_km": 2.05, "nomi": "Dorixona-295", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.02037999999999966, 51.4621, -0.02037999999999966, 51.4621], "geometry": {"coordinates": [-0.02037999999999966, 51.4621], "type": "Point"}, "id": "40", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1209, "lat": 51.4621, "lon": -0.02038, "masofa_km": 1.86, "nomi": "Dorixona-323", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.0039500000000013925, 51.481429999999996, -0.0039500000000013925, 51.481429999999996], "geometry": {"coordinates": [-0.0039500000000013925, 51.481429999999996], "type": "Point"}, "id": "44", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 1390, "lat": 51.48143, "lon": -0.00395, "masofa_km": 0.59, "nomi": "Dorixona-379", "tuman": "Greenwich", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.006949999999999138, 51.460609999999996, 0.006949999999999138, 51.460609999999996], "geometry": {"coordinates": [0.006949999999999138, 51.460609999999996], "type": "Point"}, "id": "46", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1430, "lat": 51.46061, "lon": 0.00695, "masofa_km": 2.16, "nomi": "Dorixona-388", "tuman": "Blackheath", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.021479999999999257, 51.46407, 0.021479999999999257, 51.46407], "geometry": {"coordinates": [0.021479999999999257, 51.46407], "type": "Point"}, "id": "47", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1464, "lat": 51.46407, "lon": 0.02148, "masofa_km": 2.58, "nomi": "Poliklinika-206", "tuman": "Blackheath", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.007660000000001232, 51.480669999999996, -0.007660000000001232, 51.480669999999996], "geometry": {"coordinates": [-0.007660000000001232, 51.480669999999996], "type": "Point"}, "id": "48", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 1482, "lat": 51.48067, "lon": -0.00766, "masofa_km": 0.39, "nomi": "Poliklinika-211", "tuman": "Greenwich", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.03433000000000043, 51.47593, -0.03433000000000043, 51.47593], "geometry": {"coordinates": [-0.03433000000000043, 51.47593], "type": "Point"}, "id": "53", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1531, "lat": 51.47593, "lon": -0.03433, "masofa_km": 1.76, "nomi": "Dorixona-421", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.04054000000000091, 51.475229999999996, -0.04054000000000091, 51.475229999999996], "geometry": {"coordinates": [-0.04054000000000091, 51.475229999999996], "type": "Point"}, "id": "56", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1554, "lat": 51.47523, "lon": -0.04054, "masofa_km": 2.2, "nomi": "Dorixona-429", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.02173000000000218, 51.47930999999999, -0.02173000000000218, 51.47930999999999], "geometry": {"coordinates": [-0.02173000000000218, 51.47930999999999], "type": "Point"}, "id": "57", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 1562, "lat": 51.47931, "lon": -0.02173, "masofa_km": 0.91, "nomi": "Dorixona-433", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.023600000000000187, 51.47789, -0.023600000000000187, 51.47789], "geometry": {"coordinates": [-0.023600000000000187, 51.47789], "type": "Point"}, "id": "58", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1576, "lat": 51.47789, "lon": -0.0236, "masofa_km": 1.01, "nomi": "Dorixona-440", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.028099999999999986, 51.471809999999984, -0.028099999999999986, 51.471809999999984], "geometry": {"coordinates": [-0.028099999999999986, 51.471809999999984], "type": "Point"}, "id": "60", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1586, "lat": 51.47181, "lon": -0.0281, "masofa_km": 1.46, "nomi": "Poliklinika-227", "tuman": "Deptford", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.02014000000000049, 51.46259, -0.02014000000000049, 51.46259], "geometry": {"coordinates": [-0.02014000000000049, 51.46259], "type": "Point"}, "id": "61", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1614, "lat": 51.46259, "lon": -0.02014, "masofa_km": 1.8, "nomi": "Dorixona-449", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.01749000000000072, 51.45373, -0.01749000000000072, 51.45373], "geometry": {"coordinates": [-0.01749000000000072, 51.45373], "type": "Point"}, "id": "65", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1718, "lat": 51.45373, "lon": -0.01749, "masofa_km": 2.68, "nomi": "Shifoxona-19", "tuman": "Lewisham", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.020030000000001286, 51.47886999999999, -0.020030000000001286, 51.47886999999999], "geometry": {"coordinates": [-0.020030000000001286, 51.47886999999999], "type": "Point"}, "id": "70", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 1800, "lat": 51.47887, "lon": -0.02003, "masofa_km": 0.78, "nomi": "Poliklinika-264", "tuman": "Deptford", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [0.02196999999999976, 51.48798, 0.02196999999999976, 51.48798], "geometry": {"coordinates": [0.02196999999999976, 51.48798], "type": "Point"}, "id": "73", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1831, "lat": 51.48798, "lon": 0.02197, "masofa_km": 2.46, "nomi": "Poliklinika-268", "tuman": "Charlton", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.0193100000000006, 51.46456, -0.0193100000000006, 51.46456], "geometry": {"coordinates": [-0.0193100000000006, 51.46456], "type": "Point"}, "id": "76", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1850, "lat": 51.46456, "lon": -0.01931, "masofa_km": 1.58, "nomi": "Dorixona-519", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.004839999999999582, 51.464800000000004, -0.004839999999999582, 51.464800000000004], "geometry": {"coordinates": [-0.004839999999999582, 51.464800000000004], "type": "Point"}, "id": "79", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1867, "lat": 51.4648, "lon": -0.00484, "masofa_km": 1.41, "nomi": "Dorixona-525", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.018629999999999845, 51.46542999999999, -0.018629999999999845, 51.46542999999999], "geometry": {"coordinates": [-0.018629999999999845, 51.46542999999999], "type": "Point"}, "id": "80", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 1875, "lat": 51.46543, "lon": -0.01863, "masofa_km": 1.47, "nomi": "Dorixona-527", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.02183000000000041, 51.50345, -0.02183000000000041, 51.50345], "geometry": {"coordinates": [-0.02183000000000041, 51.50345], "type": "Point"}, "id": "81", "properties": {"__folium_color": "gray", "halqa": "3 km dan uzoq", "id": 1894, "lat": 51.50345, "lon": -0.02183, "masofa_km": 3.05, "nomi": "Dorixona-531", "tuman": "Canary Wharf", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.04604000000000009, 51.47576999999999, -0.04604000000000009, 51.47576999999999], "geometry": {"coordinates": [-0.04604000000000009, 51.47576999999999], "type": "Point"}, "id": "83", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1934, "lat": 51.47577, "lon": -0.04604, "masofa_km": 2.58, "nomi": "Dorixona-539", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.018329999999999992, 51.47771999999999, -0.018329999999999992, 51.47771999999999], "geometry": {"coordinates": [-0.018329999999999992, 51.47771999999999], "type": "Point"}, "id": "84", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 1946, "lat": 51.47772, "lon": -0.01833, "masofa_km": 0.65, "nomi": "Dorixona-544", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.003699999999999261, 51.45485999999999, 0.003699999999999261, 51.45485999999999], "geometry": {"coordinates": [0.003699999999999261, 51.45485999999999], "type": "Point"}, "id": "85", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1959, "lat": 51.45486, "lon": 0.0037, "masofa_km": 2.64, "nomi": "Dorixona-547", "tuman": "Lee", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.01624, 51.45821999999998, -0.01624, 51.45821999999998], "geometry": {"coordinates": [-0.01624, 51.45821999999998], "type": "Point"}, "id": "86", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 1971, "lat": 51.45822, "lon": -0.01624, "masofa_km": 2.17, "nomi": "Dorixona-550", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.020080000000001395, 51.47995999999999, -0.020080000000001395, 51.47995999999999], "geometry": {"coordinates": [-0.020080000000001395, 51.47995999999999], "type": "Point"}, "id": "92", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 2040, "lat": 51.47996, "lon": -0.02008, "masofa_km": 0.82, "nomi": "Dorixona-570", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.03171999999999979, 51.47831000000001, -0.03171999999999979, 51.47831000000001], "geometry": {"coordinates": [-0.03171999999999979, 51.47831000000001], "type": "Point"}, "id": "93", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 2079, "lat": 51.47831, "lon": -0.03172, "masofa_km": 1.58, "nomi": "Dorixona-585", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.025290000000000108, 51.47361, -0.025290000000000108, 51.47361], "geometry": {"coordinates": [-0.025290000000000108, 51.47361], "type": "Point"}, "id": "96", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 2122, "lat": 51.47361, "lon": -0.02529, "masofa_km": 1.2, "nomi": "Dorixona-598", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.01915999999999869, 51.477470000000004, -0.01915999999999869, 51.477470000000004], "geometry": {"coordinates": [-0.01915999999999869, 51.477470000000004], "type": "Point"}, "id": "98", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 2159, "lat": 51.47747, "lon": -0.01916, "masofa_km": 0.7, "nomi": "Dorixona-609", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.013809999999997843, 51.46332999999998, 0.013809999999997843, 51.46332999999998], "geometry": {"coordinates": [0.013809999999997843, 51.46332999999998], "type": "Point"}, "id": "99", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2190, "lat": 51.46333, "lon": 0.01381, "masofa_km": 2.22, "nomi": "Dorixona-623", "tuman": "Blackheath", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [0.006659999999999862, 51.48602999999999, 0.006659999999999862, 51.48602999999999], "geometry": {"coordinates": [0.006659999999999862, 51.48602999999999], "type": "Point"}, "id": "103", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 2274, "lat": 51.48603, "lon": 0.00666, "masofa_km": 1.47, "nomi": "Poliklinika-316", "tuman": "Greenwich", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [0.028089999999999407, 51.488229999999994, 0.028089999999999407, 51.488229999999994], "geometry": {"coordinates": [0.028089999999999407, 51.488229999999994], "type": "Point"}, "id": "105", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2300, "lat": 51.48823, "lon": 0.02809, "masofa_km": 2.85, "nomi": "Dorixona-653", "tuman": "Charlton", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.016959999999999493, 51.50461, -0.016959999999999493, 51.50461], "geometry": {"coordinates": [-0.016959999999999493, 51.50461], "type": "Point"}, "id": "106", "properties": {"__folium_color": "gray", "halqa": "3 km dan uzoq", "id": 2314, "lat": 51.50461, "lon": -0.01696, "masofa_km": 3.09, "nomi": "Poliklinika-322", "tuman": "Poplar", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.01553000000000069, 51.50362, -0.01553000000000069, 51.50362], "geometry": {"coordinates": [-0.01553000000000069, 51.50362], "type": "Point"}, "id": "109", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2370, "lat": 51.50362, "lon": -0.01553, "masofa_km": 2.97, "nomi": "Dorixona-673", "tuman": "Poplar", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.010770000000001362, 51.46, -0.010770000000001362, 51.46], "geometry": {"coordinates": [-0.010770000000001362, 51.46], "type": "Point"}, "id": "113", "properties": {"__folium_color": "gray", "halqa": "1\u20132 km", "id": 2510, "lat": 51.46, "lon": -0.01077, "masofa_km": 1.92, "nomi": "Dorixona-711", "tuman": "Lewisham", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.0394500000000003, 51.48176, -0.0394500000000003, 51.48176], "geometry": {"coordinates": [-0.0394500000000003, 51.48176], "type": "Point"}, "id": "114", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2513, "lat": 51.48176, "lon": -0.03945, "masofa_km": 2.17, "nomi": "Dorixona-712", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.038389999999999036, 51.47629, -0.038389999999999036, 51.47629], "geometry": {"coordinates": [-0.038389999999999036, 51.47629], "type": "Point"}, "id": "115", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2538, "lat": 51.47629, "lon": -0.03839, "masofa_km": 2.04, "nomi": "Poliklinika-345", "tuman": "New Cross", "turi": "tibbiyot"}, "type": "Feature"}, {"bbox": [-0.038210000000000556, 51.47979999999999, -0.038210000000000556, 51.47979999999999], "geometry": {"coordinates": [-0.038210000000000556, 51.47979999999999], "type": "Point"}, "id": "116", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2563, "lat": 51.4798, "lon": -0.03821, "masofa_km": 2.05, "nomi": "Dorixona-726", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.015080000000000513, 51.48221999999999, -0.015080000000000513, 51.48221999999999], "geometry": {"coordinates": [-0.015080000000000513, 51.48221999999999], "type": "Point"}, "id": "119", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 2590, "lat": 51.48222, "lon": -0.01508, "masofa_km": 0.7, "nomi": "Dorixona-733", "tuman": "Greenwich", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.04272000000000093, 51.47762999999999, -0.04272000000000093, 51.47762999999999], "geometry": {"coordinates": [-0.04272000000000093, 51.47762999999999], "type": "Point"}, "id": "120", "properties": {"__folium_color": "gray", "halqa": "2\u20133 km", "id": 2600, "lat": 51.47763, "lon": -0.04272, "masofa_km": 2.34, "nomi": "Dorixona-735", "tuman": "New Cross", "turi": "dorixona"}, "type": "Feature"}, {"bbox": [-0.02187000000000113, 51.48125999999999, -0.02187000000000113, 51.48125999999999], "geometry": {"coordinates": [-0.02187000000000113, 51.48125999999999], "type": "Point"}, "id": "123", "properties": {"__folium_color": "gray", "halqa": "0\u20131 km", "id": 2708, "lat": 51.48126, "lon": -0.02187, "masofa_km": 1.0, "nomi": "Dorixona-760", "tuman": "Deptford", "turi": "dorixona"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_e7bb7ec3af3b4a19b848c4096c2774b2.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["nomi", "turi", "tuman"];
+    let aliases = ["nomi", "turi", "tuman"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_e7bb7ec3af3b4a19b848c4096c2774b2.addTo(map_e08ba811a74ee419a2dbd346f680689c);
+        
+    
+        function geo_json_392abbe360dd2f6b931d55d5ece3a485_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "steelblue", "fillColor": "steelblue", "fillOpacity": 0.5, "weight": 2};
+            }
+        }
+        function geo_json_392abbe360dd2f6b931d55d5ece3a485_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_392abbe360dd2f6b931d55d5ece3a485_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+};
+            
+            let style = geo_json_392abbe360dd2f6b931d55d5ece3a485_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_392abbe360dd2f6b931d55d5ece3a485_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_392abbe360dd2f6b931d55d5ece3a485.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_392abbe360dd2f6b931d55d5ece3a485_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_392abbe360dd2f6b931d55d5ece3a485 = L.geoJson(null, {
+                onEachFeature: geo_json_392abbe360dd2f6b931d55d5ece3a485_onEachFeature,
+            
+                style: geo_json_392abbe360dd2f6b931d55d5ece3a485_styler,
+                pointToLayer: geo_json_392abbe360dd2f6b931d55d5ece3a485_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_392abbe360dd2f6b931d55d5ece3a485_add (data) {
+            geo_json_392abbe360dd2f6b931d55d5ece3a485
+                .addData(data);
+        }
+            geo_json_392abbe360dd2f6b931d55d5ece3a485_add({"bbox": [-0.052060000000000314, 51.45, 0.0342899999999997, 51.494049999999994], "features": [{"bbox": [0.002529999999999591, 51.48633000000001, 0.002529999999999591, 51.48633000000001], "geometry": {"coordinates": [0.002529999999999591, 51.48633000000001], "type": "Point"}, "id": "0", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-316", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 76, "index_right": 103, "lat": 51.48633, "lon": 0.00253, "masofa_km": 1.29, "nomi": "Maktab-29", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 288.8499953366092}, "type": "Feature"}, {"bbox": [-0.04330000000000028, 51.47864, -0.04330000000000028, 51.47864], "geometry": {"coordinates": [-0.04330000000000028, 51.47864], "type": "Point"}, "id": "6", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-735", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 304, "index_right": 120, "lat": 51.47864, "lon": -0.0433, "masofa_km": 2.39, "nomi": "Maktab-106", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 119.39027172384365}, "type": "Feature"}, {"bbox": [-0.03269000000000022, 51.487700000000004, -0.03269000000000022, 51.487700000000004], "geometry": {"coordinates": [-0.03269000000000022, 51.487700000000004], "type": "Point"}, "id": "7", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-114", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 319, "index_right": 28, "lat": 51.4877, "lon": -0.03269, "masofa_km": 2.01, "nomi": "Maktab-109", "tuman": "Deptford", "turi": "maktab", "yaqin_m": 640.5975445901619}, "type": "Feature"}, {"bbox": [-0.0456500000000002, 51.47919, -0.0456500000000002, 51.47919], "geometry": {"coordinates": [-0.0456500000000002, 51.47919], "type": "Point"}, "id": "8", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-735", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 337, "index_right": 120, "lat": 51.47919, "lon": -0.04565, "masofa_km": 2.55, "nomi": "Maktab-116", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 267.5365140385889}, "type": "Feature"}, {"bbox": [-0.04070000000000062, 51.46359999999999, -0.04070000000000062, 51.46359999999999], "geometry": {"coordinates": [-0.04070000000000062, 51.46359999999999], "type": "Point"}, "id": "13", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-109", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 429, "index_right": 26, "lat": 51.4636, "lon": -0.0407, "masofa_km": 2.67, "nomi": "Maktab-148", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 921.5896150054556}, "type": "Feature"}, {"bbox": [0.0062800000000001535, 51.49004999999999, 0.0062800000000001535, 51.49004999999999], "geometry": {"coordinates": [0.0062800000000001535, 51.49004999999999], "type": "Point"}, "id": "14", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-316", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 454, "index_right": 103, "lat": 51.49005, "lon": 0.00628, "masofa_km": 1.78, "nomi": "Maktab-157", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 448.09415158692127}, "type": "Feature"}, {"bbox": [-0.037800000000000306, 51.472820000000006, -0.037800000000000306, 51.472820000000006], "geometry": {"coordinates": [-0.037800000000000306, 51.472820000000006], "type": "Point"}, "id": "15", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-210", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 466, "index_right": 27, "lat": 51.47282, "lon": -0.0378, "masofa_km": 2.06, "nomi": "Maktab-160", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 76.1853821586664}, "type": "Feature"}, {"bbox": [-0.025570000000000394, 51.4623, -0.025570000000000394, 51.4623], "geometry": {"coordinates": [-0.025570000000000394, 51.4623], "type": "Point"}, "id": "16", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-323", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 482, "index_right": 40, "lat": 51.4623, "lon": -0.02557, "masofa_km": 2.02, "nomi": "Maktab-166", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 361.42523305094414}, "type": "Feature"}, {"bbox": [-0.01182000000000125, 51.47422999999999, -0.01182000000000125, 51.47422999999999], "geometry": {"coordinates": [-0.01182000000000125, 51.47422999999999], "type": "Point"}, "id": "17", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-544", "halqa": "0\u20131 km", "holat": "1 km ichida", "id": 515, "index_right": 84, "lat": 51.47423, "lon": -0.01182, "masofa_km": 0.39, "nomi": "Maktab-179", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 596.1791143069926}, "type": "Feature"}, {"bbox": [0.006630000000000513, 51.48219, 0.006630000000000513, 51.48219], "geometry": {"coordinates": [0.006630000000000513, 51.48219], "type": "Point"}, "id": "21", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-316", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 575, "index_right": 103, "lat": 51.48219, "lon": 0.00663, "masofa_km": 1.22, "nomi": "Maktab-201", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 427.2916988074692}, "type": "Feature"}, {"bbox": [0.0013799999999990905, 51.45518, 0.0013799999999990905, 51.45518], "geometry": {"coordinates": [0.0013799999999990905, 51.45518], "type": "Point"}, "id": "23", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-547", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 625, "index_right": 85, "lat": 51.45518, "lon": 0.00138, "masofa_km": 2.56, "nomi": "Maktab-220", "tuman": "Lee", "turi": "maktab", "yaqin_m": 165.1659859014475}, "type": "Feature"}, {"bbox": [-0.004270000000001608, 51.46864000000001, -0.004270000000001608, 51.46864000000001], "geometry": {"coordinates": [-0.004270000000001608, 51.46864000000001], "type": "Point"}, "id": "25", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-43", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 732, "index_right": 9, "lat": 51.46864, "lon": -0.00427, "masofa_km": 1.01, "nomi": "Maktab-246", "tuman": "Blackheath", "turi": "maktab", "yaqin_m": 282.5427938211466}, "type": "Feature"}, {"bbox": [-0.004640000000000739, 51.45, -0.004640000000000739, 51.45], "geometry": {"coordinates": [-0.004640000000000739, 51.45], "type": "Point"}, "id": "31", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-547", "halqa": "3 km dan uzoq", "holat": "1 km ichida", "id": 946, "index_right": 85, "lat": 51.45, "lon": -0.00464, "masofa_km": 3.05, "nomi": "Maktab-313", "tuman": "Catford", "turi": "maktab", "yaqin_m": 792.8605895027632}, "type": "Feature"}, {"bbox": [-0.007800000000000183, 51.46078, -0.007800000000000183, 51.46078], "geometry": {"coordinates": [-0.007800000000000183, 51.46078], "type": "Point"}, "id": "35", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-51", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 1087, "index_right": 4, "lat": 51.46078, "lon": -0.0078, "masofa_km": 1.83, "nomi": "Maktab-349", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 152.2921526716298}, "type": "Feature"}, {"bbox": [-0.01103999999999988, 51.48128, -0.01103999999999988, 51.48128], "geometry": {"coordinates": [-0.01103999999999988, 51.48128], "type": "Point"}, "id": "36", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-211", "halqa": "0\u20131 km", "holat": "1 km ichida", "id": 1092, "index_right": 48, "lat": 51.48128, "lon": -0.01104, "masofa_km": 0.47, "nomi": "Maktab-352", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 244.44952545355238}, "type": "Feature"}, {"bbox": [-0.026530000000000643, 51.46074999999999, -0.026530000000000643, 51.46074999999999], "geometry": {"coordinates": [-0.026530000000000643, 51.46074999999999], "type": "Point"}, "id": "39", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-323", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 1181, "index_right": 40, "lat": 51.46075, "lon": -0.02653, "masofa_km": 2.2, "nomi": "Maktab-387", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 453.0981810485434}, "type": "Feature"}, {"bbox": [0.00497999999999893, 51.486869999999996, 0.00497999999999893, 51.486869999999996], "geometry": {"coordinates": [0.00497999999999893, 51.486869999999996], "type": "Point"}, "id": "49", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-316", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 1483, "index_right": 103, "lat": 51.48687, "lon": 0.00498, "masofa_km": 1.45, "nomi": "Maktab-479", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 149.5251060087322}, "type": "Feature"}, {"bbox": [0.0342899999999997, 51.47898999999999, 0.0342899999999997, 51.47898999999999], "geometry": {"coordinates": [0.0342899999999997, 51.47898999999999], "type": "Point"}, "id": "55", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-151", "halqa": "3 km dan uzoq", "holat": "1 km ichida", "id": 1546, "index_right": 19, "lat": 51.47899, "lon": 0.03429, "masofa_km": 3.02, "nomi": "Maktab-498", "tuman": "Charlton", "turi": "maktab", "yaqin_m": 558.8854339640724}, "type": "Feature"}, {"bbox": [-0.04687000000000038, 51.479609999999994, -0.04687000000000038, 51.479609999999994], "geometry": {"coordinates": [-0.04687000000000038, 51.479609999999994], "type": "Point"}, "id": "59", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-735", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 1579, "index_right": 120, "lat": 51.47961, "lon": -0.04687, "masofa_km": 2.64, "nomi": "Maktab-507", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 362.88115442616163}, "type": "Feature"}, {"bbox": [-0.01003000000000151, 51.464879999999994, -0.01003000000000151, 51.464879999999994], "geometry": {"coordinates": [-0.01003000000000151, 51.464879999999994], "type": "Point"}, "id": "64", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-43", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 1713, "index_right": 9, "lat": 51.46488, "lon": -0.01003, "masofa_km": 1.38, "nomi": "Maktab-544", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 311.98955955206134}, "type": "Feature"}, {"bbox": [-0.052060000000000314, 51.48456, -0.052060000000000314, 51.48456], "geometry": {"coordinates": [-0.052060000000000314, 51.48456], "type": "Point"}, "id": "66", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-712", "halqa": "3 km dan uzoq", "holat": "1 km ichida", "id": 1727, "index_right": 114, "lat": 51.48456, "lon": -0.05206, "masofa_km": 3.1, "nomi": "Maktab-547", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 929.8204806056484}, "type": "Feature"}, {"bbox": [0.015049999999999572, 51.47877999999999, 0.015049999999999572, 51.47877999999999], "geometry": {"coordinates": [0.015049999999999572, 51.47877999999999], "type": "Point"}, "id": "67", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-316", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 1730, "index_right": 103, "lat": 51.47878, "lon": 0.01505, "masofa_km": 1.68, "nomi": "Maktab-548", "tuman": "Charlton", "turi": "maktab", "yaqin_m": 995.2850905834949}, "type": "Feature"}, {"bbox": [0.005659999999998096, 51.494049999999994, 0.005659999999998096, 51.494049999999994], "geometry": {"coordinates": [0.005659999999998096, 51.494049999999994], "type": "Point"}, "id": "77", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-316", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 1855, "index_right": 103, "lat": 51.49405, "lon": 0.00566, "masofa_km": 2.13, "nomi": "Maktab-582", "tuman": "Greenwich", "turi": "maktab", "yaqin_m": 895.1060278920133}, "type": "Feature"}, {"bbox": [-0.047989999999999935, 51.48518000000001, -0.047989999999999935, 51.48518000000001], "geometry": {"coordinates": [-0.047989999999999935, 51.48518000000001], "type": "Point"}, "id": "82", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-712", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 1907, "index_right": 114, "lat": 51.48518, "lon": -0.04799, "masofa_km": 2.85, "nomi": "Maktab-604", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 704.8594777998152}, "type": "Feature"}, {"bbox": [0.0229399999999982, 51.48971, 0.0229399999999982, 51.48971], "geometry": {"coordinates": [0.0229399999999982, 51.48971], "type": "Point"}, "id": "87", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-268", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 1976, "index_right": 73, "lat": 51.48971, "lon": 0.02294, "masofa_km": 2.62, "nomi": "Maktab-634", "tuman": "Charlton", "turi": "maktab", "yaqin_m": 203.95539591548481}, "type": "Feature"}, {"bbox": [-0.018550000000000785, 51.47044, -0.018550000000000785, 51.47044], "geometry": {"coordinates": [-0.018550000000000785, 51.47044], "type": "Point"}, "id": "89", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-527", "halqa": "0\u20131 km", "holat": "1 km ichida", "id": 2004, "index_right": 80, "lat": 51.47044, "lon": -0.01855, "masofa_km": 1.0, "nomi": "Maktab-644", "tuman": "Deptford", "turi": "maktab", "yaqin_m": 557.4969084407845}, "type": "Feature"}, {"bbox": [-0.047809999999999464, 51.48062, -0.047809999999999464, 51.48062], "geometry": {"coordinates": [-0.047809999999999464, 51.48062], "type": "Point"}, "id": "97", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-735", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 2125, "index_right": 120, "lat": 51.48062, "lon": -0.04781, "masofa_km": 2.72, "nomi": "Maktab-682", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 485.5514584920672}, "type": "Feature"}, {"bbox": [-0.04914000000000004, 51.485969999999995, -0.04914000000000004, 51.485969999999995], "geometry": {"coordinates": [-0.04914000000000004, 51.485969999999995], "type": "Point"}, "id": "102", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-712", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 2265, "index_right": 114, "lat": 51.48597, "lon": -0.04914, "masofa_km": 2.95, "nomi": "Maktab-718", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 820.1438790592413}, "type": "Feature"}, {"bbox": [-0.011560000000000925, 51.469359999999995, -0.011560000000000925, 51.469359999999995], "geometry": {"coordinates": [-0.011560000000000925, 51.469359999999995], "type": "Point"}, "id": "108", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-43", "halqa": "0\u20131 km", "holat": "1 km ichida", "id": 2348, "index_right": 9, "lat": 51.46936, "lon": -0.01156, "masofa_km": 0.89, "nomi": "Maktab-741", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 489.0844364597188}, "type": "Feature"}, {"bbox": [-0.007700000000000364, 51.462579999999996, -0.007700000000000364, 51.462579999999996], "geometry": {"coordinates": [-0.007700000000000364, 51.462579999999996], "type": "Point"}, "id": "110", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-525", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 2413, "index_right": 79, "lat": 51.46258, "lon": -0.0077, "masofa_km": 1.63, "nomi": "Maktab-764", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 317.07319165325845}, "type": "Feature"}, {"bbox": [-0.004300000000000957, 51.45223, -0.004300000000000957, 51.45223], "geometry": {"coordinates": [-0.004300000000000957, 51.45223], "type": "Point"}, "id": "118", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-547", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 2579, "index_right": 85, "lat": 51.45223, "lon": -0.0043, "masofa_km": 2.8, "nomi": "Maktab-814", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 628.4569038719462}, "type": "Feature"}, {"bbox": [-0.03575000000000024, 51.46871000000001, -0.03575000000000024, 51.46871000000001], "geometry": {"coordinates": [-0.03575000000000024, 51.46871000000001], "type": "Point"}, "id": "121", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-210", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 2623, "index_right": 27, "lat": 51.46871, "lon": -0.03575, "masofa_km": 2.08, "nomi": "Maktab-826", "tuman": "New Cross", "turi": "maktab", "yaqin_m": 544.6607025336664}, "type": "Feature"}, {"bbox": [-0.028589999999999696, 51.46837000000001, -0.028589999999999696, 51.46837000000001], "geometry": {"coordinates": [-0.028589999999999696, 51.46837000000001], "type": "Point"}, "id": "122", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Poliklinika-227", "halqa": "1\u20132 km", "holat": "1 km ichida", "id": 2673, "index_right": 60, "lat": 51.46837, "lon": -0.02859, "masofa_km": 1.68, "nomi": "Maktab-847", "tuman": "Deptford", "turi": "maktab", "yaqin_m": 384.2837601703089}, "type": "Feature"}, {"bbox": [-0.006670000000000043, 51.45608, -0.006670000000000043, 51.45608], "geometry": {"coordinates": [-0.006670000000000043, 51.45608], "type": "Point"}, "id": "124", "properties": {"__folium_color": "steelblue", "eng_yaqin_tibbiy_nomi": "Dorixona-51", "halqa": "2\u20133 km", "holat": "1 km ichida", "id": 2762, "index_right": 4, "lat": 51.45608, "lon": -0.00667, "masofa_km": 2.36, "nomi": "Maktab-874", "tuman": "Lewisham", "turi": "maktab", "yaqin_m": 391.67848752068346}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_392abbe360dd2f6b931d55d5ece3a485.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["nomi", "tuman", "eng_yaqin_tibbiy_nomi", "yaqin_m"];
+    let aliases = ["nomi", "tuman", "eng_yaqin_tibbiy_nomi", "yaqin_m"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_392abbe360dd2f6b931d55d5ece3a485.addTo(map_e08ba811a74ee419a2dbd346f680689c);
+        
+    
+        function geo_json_2c1714ddf84943202f52a6a60d3798c8_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "darkorange", "fillColor": "darkorange", "fillOpacity": 0.5, "weight": 2};
+            }
+        }
+        function geo_json_2c1714ddf84943202f52a6a60d3798c8_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_2c1714ddf84943202f52a6a60d3798c8_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+};
+            
+            let style = geo_json_2c1714ddf84943202f52a6a60d3798c8_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_2c1714ddf84943202f52a6a60d3798c8_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_2c1714ddf84943202f52a6a60d3798c8.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_2c1714ddf84943202f52a6a60d3798c8_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_2c1714ddf84943202f52a6a60d3798c8 = L.geoJson(null, {
+                onEachFeature: geo_json_2c1714ddf84943202f52a6a60d3798c8_onEachFeature,
+            
+                style: geo_json_2c1714ddf84943202f52a6a60d3798c8_styler,
+                pointToLayer: geo_json_2c1714ddf84943202f52a6a60d3798c8_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_2c1714ddf84943202f52a6a60d3798c8_add (data) {
+            geo_json_2c1714ddf84943202f52a6a60d3798c8
+                .addData(data);
+        }
+            geo_json_2c1714ddf84943202f52a6a60d3798c8_add({"bbox": [-0.04088000000000029, 51.47250999999999, 0.016979999999999457, 51.50075], "features": [{"bbox": [-0.023210000000000296, 51.49362, -0.023210000000000296, 51.49362], "geometry": {"coordinates": [-0.023210000000000296, 51.49362], "type": "Point"}, "id": "18", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Dorixona-531", "halqa": "2\u20133 km", "holat": "1 km dan uzoq", "id": 523, "index_right": 81, "lat": 51.49362, "lon": -0.02321, "masofa_km": 2.07, "nomi": "Maktab-183", "tuman": "Canary Wharf", "turi": "maktab", "yaqin_m": 1097.9913014923977}, "type": "Feature"}, {"bbox": [0.0034800000000004545, 51.50075, 0.0034800000000004545, 51.50075], "geometry": {"coordinates": [0.0034800000000004545, 51.50075], "type": "Point"}, "id": "29", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Dorixona-673", "halqa": "2\u20133 km", "holat": "1 km dan uzoq", "id": 889, "index_right": 109, "lat": 51.50075, "lon": 0.00348, "masofa_km": 2.76, "nomi": "Maktab-296", "tuman": "Canning Town", "turi": "maktab", "yaqin_m": 1358.2495666002392}, "type": "Feature"}, {"bbox": [0.016979999999999457, 51.47577999999999, 0.016979999999999457, 51.47577999999999], "geometry": {"coordinates": [0.016979999999999457, 51.47577999999999], "type": "Point"}, "id": "50", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Dorixona-151", "halqa": "1\u20132 km", "holat": "1 km dan uzoq", "id": 1484, "index_right": 19, "lat": 51.47578, "lon": 0.01698, "masofa_km": 1.82, "nomi": "Maktab-480", "tuman": "Blackheath", "turi": "maktab", "yaqin_m": 1271.535685651401}, "type": "Feature"}, {"bbox": [-0.038809999999999074, 51.49788, -0.038809999999999074, 51.49788], "geometry": {"coordinates": [-0.038809999999999074, 51.49788], "type": "Point"}, "id": "69", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Dorixona-531", "halqa": "3 km dan uzoq", "holat": "1 km dan uzoq", "id": 1747, "index_right": 81, "lat": 51.49788, "lon": -0.03881, "masofa_km": 3.09, "nomi": "Maktab-551", "tuman": "Canada Water", "turi": "maktab", "yaqin_m": 1332.18000861861}, "type": "Feature"}, {"bbox": [-0.023830000000000365, 51.494490000000006, -0.023830000000000365, 51.494490000000006], "geometry": {"coordinates": [-0.023830000000000365, 51.494490000000006], "type": "Point"}, "id": "72", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Dorixona-531", "halqa": "2\u20133 km", "holat": "1 km dan uzoq", "id": 1812, "index_right": 81, "lat": 51.49449, "lon": -0.02383, "masofa_km": 2.18, "nomi": "Maktab-570", "tuman": "Canary Wharf", "turi": "maktab", "yaqin_m": 1006.6232834619852}, "type": "Feature"}, {"bbox": [0.016169999999999532, 51.47250999999999, 0.016169999999999532, 51.47250999999999], "geometry": {"coordinates": [0.016169999999999532, 51.47250999999999], "type": "Point"}, "id": "101", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Poliklinika-206", "halqa": "1\u20132 km", "holat": "1 km dan uzoq", "id": 2249, "index_right": 47, "lat": 51.47251, "lon": 0.01617, "masofa_km": 1.83, "nomi": "Maktab-714", "tuman": "Blackheath", "turi": "maktab", "yaqin_m": 1009.0471488413455}, "type": "Feature"}, {"bbox": [-0.04088000000000029, 51.492, -0.04088000000000029, 51.492], "geometry": {"coordinates": [-0.04088000000000029, 51.492], "type": "Point"}, "id": "111", "properties": {"__folium_color": "darkorange", "eng_yaqin_tibbiy_nomi": "Dorixona-712", "halqa": "2\u20133 km", "holat": "1 km dan uzoq", "id": 2447, "index_right": 114, "lat": 51.492, "lon": -0.04088, "masofa_km": 2.75, "nomi": "Maktab-776", "tuman": "Canada Water", "turi": "maktab", "yaqin_m": 1143.7349264842683}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_2c1714ddf84943202f52a6a60d3798c8.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["nomi", "tuman", "eng_yaqin_tibbiy_nomi", "yaqin_m"];
+    let aliases = ["nomi", "tuman", "eng_yaqin_tibbiy_nomi", "yaqin_m"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_2c1714ddf84943202f52a6a60d3798c8.addTo(map_e08ba811a74ee419a2dbd346f680689c);
+        
+    
+            var layer_control_817b211b69c90d08df46efedc799462a_layers = {
+                base_layers : {
+                    "https://server.arcgisonline.com/arcgis/rest/services/world_street_map/mapserver/tile/{z}/{y}/{x}" : tile_layer_80c7d7df618b083cbbdb029096c34964,
+                },
+                overlays :  {
+                    "Hudud chegarasi" : geo_json_895ceacf52b6b0885f6551384d9fc9cb,
+                    "Tibbiy nuqtalar" : geo_json_e7bb7ec3af3b4a19b848c4096c2774b2,
+                    "Yaqin maktablar" : geo_json_392abbe360dd2f6b931d55d5ece3a485,
+                    "Uzoq maktablar" : geo_json_2c1714ddf84943202f52a6a60d3798c8,
+                },
+            };
+            let layer_control_817b211b69c90d08df46efedc799462a = L.control.layers(
+                layer_control_817b211b69c90d08df46efedc799462a_layers.base_layers,
+                layer_control_817b211b69c90d08df46efedc799462a_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_e08ba811a74ee419a2dbd346f680689c);
+
+        
+</script>
+</html>

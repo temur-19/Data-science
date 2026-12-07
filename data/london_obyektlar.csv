@@ -1,0 +1,2818 @@
+id,nomi,turi,tuman,lat,lon
+1,Maktab-1,maktab,Camberwell,51.46943,-0.09213
+2,Bog'cha-1,bog'cha,Dalston,51.54913,-0.07364
+3,Dorixona-1,dorixona,Covent Garden,51.50823,-0.12187
+4,Maktab-2,maktab,Forest Hill,51.44278,-0.05064
+5,Maktab-3,maktab,Battersea,51.45756,-0.16626
+6,Maktab-4,maktab,King's Cross,51.53184,-0.12377
+7,Poliklinika-1,tibbiyot,Wimbledon,51.41709,-0.21268
+8,Dorixona-2,dorixona,Archway,51.56408,-0.14515
+9,Dorixona-3,dorixona,Battersea,51.46264,-0.15901
+10,Bog'cha-2,bog'cha,Earlsfield,51.44059,-0.18512
+11,Maktab-5,maktab,Eltham,51.46193,0.05604
+12,Dorixona-4,dorixona,Woolwich,51.491,0.06928
+13,Dorixona-5,dorixona,Catford,51.44843,-0.02497
+14,Dorixona-6,dorixona,Soho,51.51475,-0.1347
+15,Maktab-6,maktab,Whitechapel,51.51488,-0.05719
+16,Poliklinika-2,tibbiyot,Ealing,51.52532,-0.3082
+17,Maktab-7,maktab,Wimbledon,51.42403,-0.20477
+18,Dorixona-7,dorixona,Wandsworth,51.45259,-0.19261
+19,Bog'cha-3,bog'cha,Peckham,51.48506,-0.06461
+20,Bog'cha-4,bog'cha,Clapton,51.55624,-0.04834
+21,Maktab-8,maktab,Walthamstow,51.58275,0.00094
+22,Dorixona-8,dorixona,Southfields,51.44675,-0.20133
+23,Bog'cha-5,bog'cha,Finchley,51.60948,-0.21936
+24,Maktab-9,maktab,Penge,51.38805,-0.05487
+25,Maktab-10,maktab,Limehouse,51.51304,-0.03852
+26,Poliklinika-3,tibbiyot,Peckham,51.4757,-0.06645
+27,Poliklinika-4,tibbiyot,Bethnal Green,51.52987,-0.06543
+28,Maktab-11,maktab,Islington,51.53441,-0.09949
+29,Dorixona-9,dorixona,North Kensington,51.51745,-0.20856
+30,Maktab-12,maktab,Streatham,51.42696,-0.12443
+31,Dorixona-10,dorixona,Bromley,51.40775,0.0143
+32,Dorixona-11,dorixona,Barnes,51.47407,-0.24234
+33,Dorixona-12,dorixona,Kensal Rise,51.53107,-0.23033
+34,Dorixona-13,dorixona,Mile End,51.52365,-0.03853
+35,Dorixona-14,dorixona,Hammersmith,51.49613,-0.21692
+36,Maktab-13,maktab,Tooting,51.43059,-0.15968
+37,Poliklinika-5,tibbiyot,Poplar,51.51292,-0.01501
+38,Dorixona-15,dorixona,Chelsea,51.48485,-0.16992
+39,Maktab-14,maktab,Southgate,51.62597,-0.12322
+40,Dorixona-16,dorixona,Clapham,51.45739,-0.13633
+41,Maktab-15,maktab,Kingston,51.41058,-0.31933
+42,Dorixona-17,dorixona,Limehouse,51.51626,-0.03456
+43,Dorixona-18,dorixona,Plumstead,51.49041,0.08759
+44,Maktab-16,maktab,Sydenham,51.42197,-0.0537
+45,Dorixona-19,dorixona,Battersea,51.47047,-0.15798
+46,Maktab-17,maktab,Peckham,51.48047,-0.05852
+47,Dorixona-20,dorixona,Eltham,51.45123,0.06129
+48,Shifoxona-1,tibbiyot,Tooting,51.42749,-0.17445
+49,Dorixona-21,dorixona,Camden Town,51.53467,-0.14018
+50,Bog'cha-6,bog'cha,Kingston,51.41406,-0.30204
+51,Dorixona-22,dorixona,Poplar,51.51295,-0.02112
+52,Bog'cha-7,bog'cha,St John's Wood,51.53405,-0.17194
+53,Maktab-18,maktab,Hackney,51.54431,-0.045
+54,Maktab-19,maktab,Kennington,51.48664,-0.09228
+55,Dorixona-23,dorixona,Tottenham,51.59143,-0.07896
+56,Dorixona-24,dorixona,Wimbledon,51.42138,-0.21858
+57,Maktab-20,maktab,Kensal Rise,51.52634,-0.22678
+58,Poliklinika-6,tibbiyot,Cricklewood,51.55499,-0.20258
+59,Poliklinika-7,tibbiyot,Fulham,51.48177,-0.20434
+60,Bog'cha-8,bog'cha,Canary Wharf,51.50678,-0.02467
+61,Bog'cha-9,bog'cha,Cricklewood,51.55474,-0.21636
+62,Bog'cha-10,bog'cha,Whitechapel,51.52059,-0.05519
+63,Dorixona-25,dorixona,East Dulwich,51.45609,-0.07571
+64,Dorixona-26,dorixona,Hampstead,51.55417,-0.17834
+65,Maktab-21,maktab,Kentish Town,51.54584,-0.14349
+66,Maktab-22,maktab,Hendon,51.59662,-0.23663
+67,Maktab-23,maktab,Bow,51.52411,-0.01794
+68,Bog'cha-11,bog'cha,Hendon,51.57782,-0.21622
+69,Maktab-24,maktab,Bromley,51.38789,0.054
+70,Maktab-25,maktab,Forest Hill,51.43529,-0.07531
+71,Maktab-26,maktab,Shepherd's Bush,51.50947,-0.23053
+72,Bog'cha-12,bog'cha,Catford,51.4463,-0.02175
+73,Bog'cha-13,bog'cha,Bermondsey,51.49302,-0.07666
+74,Maktab-27,maktab,Penge,51.41186,-0.06321
+75,Maktab-28,maktab,St John's Wood,51.53613,-0.17667
+76,Maktab-29,maktab,Greenwich,51.48633,0.00253
+77,Poliklinika-8,tibbiyot,Forest Gate,51.54823,0.03288
+78,Dorixona-27,dorixona,Wandsworth,51.45178,-0.19419
+79,Bog'cha-14,bog'cha,Knightsbridge,51.49654,-0.16444
+80,Shifoxona-2,tibbiyot,Hampstead,51.55284,-0.1645
+81,Dorixona-28,dorixona,Stoke Newington,51.5646,-0.07585
+82,Bog'cha-15,bog'cha,Borough,51.50406,-0.08641
+83,Bog'cha-16,bog'cha,Highgate,51.57733,-0.15161
+84,Dorixona-29,dorixona,Mortlake,51.46871,-0.27513
+85,Dorixona-30,dorixona,Bermondsey,51.49855,-0.0708
+86,Dorixona-31,dorixona,Lewisham,51.45996,-0.00559
+87,Maktab-30,maktab,Neasden,51.54446,-0.23885
+88,Maktab-31,maktab,Canning Town,51.51771,0.0216
+89,Maktab-32,maktab,Richmond,51.45474,-0.2996
+90,Bog'cha-17,bog'cha,Greenwich,51.47893,0.01225
+91,Bog'cha-18,bog'cha,Hackney Wick,51.53529,-0.02643
+92,Bog'cha-19,bog'cha,Streatham,51.42575,-0.11922
+93,Maktab-33,maktab,Kennington,51.49004,-0.11161
+94,Maktab-34,maktab,Tooting,51.42943,-0.18458
+95,Bog'cha-20,bog'cha,Battersea,51.47223,-0.15285
+96,Poliklinika-9,tibbiyot,Peckham,51.47075,-0.07085
+97,Poliklinika-10,tibbiyot,Ilford,51.56148,0.07523
+98,Dorixona-32,dorixona,Clapham,51.46443,-0.13829
+99,Dorixona-33,dorixona,New Malden,51.40346,-0.26171
+100,Bog'cha-21,bog'cha,Mortlake,51.46881,-0.27771
+101,Bog'cha-22,bog'cha,Islington,51.53081,-0.10523
+102,Dorixona-34,dorixona,New Cross,51.4741,-0.03802
+103,Maktab-35,maktab,Tottenham,51.5957,-0.08043
+104,Dorixona-35,dorixona,Woolwich,51.49291,0.0691
+105,Bog'cha-23,bog'cha,Poplar,51.51066,-0.00446
+106,Dorixona-36,dorixona,Bow,51.53173,-0.02468
+107,Maktab-36,maktab,Clapton,51.55669,-0.04162
+108,Maktab-37,maktab,Palmers Green,51.60789,-0.09542
+109,Bog'cha-24,bog'cha,Wandsworth,51.45527,-0.17898
+110,Dorixona-37,dorixona,Shepherd's Bush,51.50003,-0.22155
+111,Maktab-38,maktab,Notting Hill,51.51528,-0.19498
+112,Dorixona-38,dorixona,Catford,51.44419,-0.02183
+113,Dorixona-39,dorixona,Stratford,51.54313,-0.00838
+114,Maktab-39,maktab,Canning Town,51.5207,-0.00303
+115,Poliklinika-11,tibbiyot,Soho,51.512,-0.13759
+116,Maktab-40,maktab,Eltham,51.44262,0.03554
+117,Maktab-41,maktab,Knightsbridge,51.49621,-0.15229
+118,Bog'cha-25,bog'cha,Kilburn,51.55616,-0.19321
+119,Poliklinika-12,tibbiyot,Kensal Rise,51.53258,-0.22173
+120,Poliklinika-13,tibbiyot,Holloway,51.54984,-0.11007
+121,Poliklinika-14,tibbiyot,Catford,51.44862,-0.00985
+122,Bog'cha-26,bog'cha,Marylebone,51.51694,-0.16527
+123,Maktab-42,maktab,Peckham,51.47747,-0.08038
+124,Bog'cha-27,bog'cha,Dalston,51.54421,-0.07061
+125,Maktab-43,maktab,Acton,51.50315,-0.28295
+126,Maktab-44,maktab,East Finchley,51.58343,-0.16945
+127,Maktab-45,maktab,Barking,51.54541,0.07874
+128,Poliklinika-15,tibbiyot,North Kensington,51.52098,-0.2123
+129,Maktab-46,maktab,West Norwood,51.43358,-0.10667
+130,Bog'cha-28,bog'cha,Pimlico,51.49151,-0.14271
+131,Dorixona-40,dorixona,Twickenham,51.44365,-0.32951
+132,Maktab-47,maktab,Plumstead,51.49387,0.08879
+133,Maktab-48,maktab,Soho,51.51067,-0.13307
+134,Maktab-49,maktab,Streatham,51.42818,-0.11773
+135,Dorixona-41,dorixona,Borough,51.50457,-0.09647
+136,Bog'cha-29,bog'cha,Southfields,51.43689,-0.20227
+137,Bog'cha-30,bog'cha,South Kensington,51.49683,-0.17482
+138,Bog'cha-31,bog'cha,Mile End,51.52531,-0.0405
+139,Maktab-50,maktab,Crouch End,51.5763,-0.11563
+140,Maktab-51,maktab,Chelsea,51.48996,-0.15851
+141,Dorixona-42,dorixona,Pimlico,51.48853,-0.14236
+142,Bog'cha-32,bog'cha,King's Cross,51.52719,-0.10705
+143,Maktab-52,maktab,Hammersmith,51.49728,-0.22323
+144,Dorixona-43,dorixona,South Kensington,51.493,-0.17106
+145,Poliklinika-16,tibbiyot,Kentish Town,51.55179,-0.12922
+146,Maktab-53,maktab,Southfields,51.44934,-0.20773
+147,Poliklinika-17,tibbiyot,Acton,51.51038,-0.28604
+148,Dorixona-44,dorixona,St John's Wood,51.53748,-0.17073
+149,Maktab-54,maktab,Wood Green,51.60256,-0.08593
+150,Bog'cha-33,bog'cha,Southfields,51.43719,-0.20566
+151,Poliklinika-18,tibbiyot,Battersea,51.47842,-0.16569
+152,Dorixona-45,dorixona,Dalston,51.54152,-0.07392
+153,Maktab-55,maktab,Eltham,51.44539,0.0422
+154,Dorixona-46,dorixona,Golders Green,51.577,-0.1883
+155,Dorixona-47,dorixona,East Dulwich,51.45675,-0.07219
+156,Maktab-56,maktab,Morden,51.3966,-0.20139
+157,Dorixona-48,dorixona,Mile End,51.52842,-0.04022
+158,Dorixona-49,dorixona,Thornton Heath,51.39324,-0.11016
+159,Poliklinika-19,tibbiyot,Woolwich,51.4872,0.05801
+160,Dorixona-50,dorixona,Mitcham,51.39886,-0.16175
+161,Bog'cha-34,bog'cha,Neasden,51.57453,-0.2698
+162,Maktab-57,maktab,Finchley,51.60986,-0.20722
+163,Dorixona-51,dorixona,Lewisham,51.4596,-0.00669
+164,Shifoxona-3,tibbiyot,Shoreditch,51.52741,-0.08976
+165,Maktab-58,maktab,Chelsea,51.48086,-0.15045
+166,Maktab-59,maktab,Eltham,51.44324,0.07465
+167,Bog'cha-35,bog'cha,King's Cross,51.53694,-0.12389
+168,Bog'cha-36,bog'cha,Balham,51.43932,-0.15361
+169,Dorixona-52,dorixona,Highbury,51.54303,-0.10213
+170,Poliklinika-20,tibbiyot,Penge,51.41093,-0.05607
+171,Bog'cha-37,bog'cha,Camden Town,51.53679,-0.14277
+172,Dorixona-53,dorixona,Chiswick,51.49277,-0.26329
+173,Maktab-60,maktab,Vauxhall,51.48897,-0.12145
+174,Maktab-61,maktab,Bromley,51.39833,0.09127
+175,Poliklinika-21,tibbiyot,City of London,51.51777,-0.08075
+176,Poliklinika-22,tibbiyot,Wandsworth,51.45831,-0.18476
+177,Bog'cha-38,bog'cha,Canada Water,51.50336,-0.0408
+178,Maktab-62,maktab,Balham,51.45284,-0.16293
+179,Bog'cha-39,bog'cha,Finsbury Park,51.57571,-0.09628
+180,Dorixona-54,dorixona,King's Cross,51.53027,-0.12436
+181,Poliklinika-23,tibbiyot,Neasden,51.54876,-0.25323
+182,Maktab-63,maktab,Covent Garden,51.51267,-0.12333
+183,Dorixona-55,dorixona,Bethnal Green,51.52538,-0.04685
+184,Bog'cha-40,bog'cha,Mitcham,51.40123,-0.17598
+185,Maktab-64,maktab,King's Cross,51.54119,-0.11961
+186,Dorixona-56,dorixona,Woolwich,51.49037,0.05401
+187,Poliklinika-24,tibbiyot,Clapham,51.4662,-0.14224
+188,Maktab-65,maktab,Holborn,51.51644,-0.10861
+189,Bog'cha-41,bog'cha,Canada Water,51.48926,-0.05498
+190,Maktab-66,maktab,Richmond,51.46667,-0.29859
+191,Dorixona-57,dorixona,Tooting,51.42248,-0.17092
+192,Dorixona-58,dorixona,Westminster,51.49404,-0.13858
+193,Bog'cha-42,bog'cha,Highbury,51.54668,-0.10111
+194,Maktab-67,maktab,Bethnal Green,51.53034,-0.04649
+195,Bog'cha-43,bog'cha,Stratford,51.54635,0.00266
+196,Maktab-68,maktab,Battersea,51.46847,-0.17685
+197,Dorixona-59,dorixona,Knightsbridge,51.49641,-0.16177
+198,Maktab-69,maktab,Holloway,51.54854,-0.11761
+199,Bog'cha-44,bog'cha,Twickenham,51.44651,-0.3334
+200,Bog'cha-45,bog'cha,West Norwood,51.41952,-0.10492
+201,Bog'cha-46,bog'cha,Shoreditch,51.52029,-0.08176
+202,Maktab-70,maktab,Stockwell,51.46735,-0.12023
+203,Bog'cha-47,bog'cha,Fulham,51.48489,-0.19879
+204,Maktab-71,maktab,Penge,51.40875,-0.05696
+205,Dorixona-60,dorixona,Golders Green,51.57363,-0.19308
+206,Dorixona-61,dorixona,Peckham,51.47693,-0.07287
+207,Dorixona-62,dorixona,Walthamstow,51.58031,-0.01551
+208,Dorixona-63,dorixona,King's Cross,51.53106,-0.11856
+209,Dorixona-64,dorixona,Shepherd's Bush,51.50246,-0.21679
+210,Bog'cha-48,bog'cha,Hampstead,51.55301,-0.16403
+211,Dorixona-65,dorixona,Crouch End,51.57794,-0.11255
+212,Maktab-72,maktab,Bermondsey,51.4885,-0.07412
+213,Maktab-73,maktab,Holborn,51.52334,-0.10868
+214,Maktab-74,maktab,Whitechapel,51.52281,-0.06383
+215,Bog'cha-49,bog'cha,Edmonton,51.61198,-0.05067
+216,Bog'cha-50,bog'cha,Golders Green,51.56925,-0.19824
+217,Poliklinika-25,tibbiyot,City of London,51.51428,-0.09344
+218,Maktab-75,maktab,City of London,51.51624,-0.10115
+219,Maktab-76,maktab,Highgate,51.56575,-0.1464
+220,Bog'cha-51,bog'cha,Highbury,51.55494,-0.09402
+221,Maktab-77,maktab,Chelsea,51.49129,-0.15411
+222,Dorixona-66,dorixona,Palmers Green,51.61722,-0.11136
+223,Bog'cha-52,bog'cha,Kingston,51.39354,-0.30058
+224,Dorixona-67,dorixona,Canada Water,51.49776,-0.04558
+225,Maktab-78,maktab,Bloomsbury,51.52752,-0.13797
+226,Dorixona-68,dorixona,Camden Town,51.53641,-0.13526
+227,Bog'cha-53,bog'cha,Soho,51.51037,-0.148
+228,Poliklinika-26,tibbiyot,Brixton,51.46539,-0.11825
+229,Maktab-79,maktab,Brixton,51.463,-0.10491
+230,Dorixona-69,dorixona,Putney,51.45877,-0.21342
+231,Dorixona-70,dorixona,Marylebone,51.52221,-0.16439
+232,Bog'cha-54,bog'cha,Brixton,51.45689,-0.12127
+233,Bog'cha-55,bog'cha,Holloway,51.55755,-0.12668
+234,Bog'cha-56,bog'cha,Holborn,51.51852,-0.12445
+235,Maktab-80,maktab,Balham,51.43616,-0.15821
+236,Poliklinika-27,tibbiyot,Soho,51.51282,-0.13312
+237,Maktab-81,maktab,Hackney,51.54372,-0.05297
+238,Dorixona-71,dorixona,Thornton Heath,51.39826,-0.09972
+239,Dorixona-72,dorixona,Barking,51.53937,0.08703
+240,Dorixona-73,dorixona,Elephant and Castle,51.49164,-0.1016
+241,Bog'cha-57,bog'cha,Camden Town,51.54489,-0.15604
+242,Poliklinika-28,tibbiyot,Tottenham,51.57891,-0.06375
+243,Dorixona-74,dorixona,Lee,51.44801,0.01472
+244,Maktab-82,maktab,Highbury,51.55111,-0.09013
+245,Bog'cha-58,bog'cha,Colliers Wood,51.41231,-0.17607
+246,Bog'cha-59,bog'cha,Soho,51.51567,-0.13063
+247,Maktab-83,maktab,St John's Wood,51.5315,-0.16899
+248,Bog'cha-60,bog'cha,Highbury,51.55038,-0.10666
+249,Dorixona-75,dorixona,Ilford,51.56492,0.0697
+250,Dorixona-76,dorixona,Stratford,51.54239,0.00183
+251,Maktab-84,maktab,Harlesden,51.53949,-0.26442
+252,Bog'cha-61,bog'cha,Balham,51.44037,-0.16512
+253,Dorixona-77,dorixona,Borough,51.50397,-0.09975
+254,Shifoxona-4,tibbiyot,Bloomsbury,51.52404,-0.13547
+255,Maktab-85,maktab,Stepney,51.51739,-0.04868
+256,Dorixona-78,dorixona,Bermondsey,51.50021,-0.0722
+257,Dorixona-79,dorixona,Soho,51.51432,-0.13853
+258,Bog'cha-62,bog'cha,Holborn,51.52118,-0.11361
+259,Bog'cha-63,bog'cha,Stockwell,51.4761,-0.11394
+260,Maktab-86,maktab,Vauxhall,51.48191,-0.11825
+261,Dorixona-80,dorixona,Soho,51.51079,-0.14092
+262,Dorixona-81,dorixona,Ealing,51.50968,-0.3047
+263,Maktab-87,maktab,Kew,51.48557,-0.28628
+264,Maktab-88,maktab,Bloomsbury,51.52541,-0.12545
+265,Maktab-89,maktab,King's Cross,51.53888,-0.12043
+266,Bog'cha-64,bog'cha,Palmers Green,51.61183,-0.13029
+267,Dorixona-82,dorixona,Pimlico,51.49031,-0.14021
+268,Dorixona-83,dorixona,Hammersmith,51.48995,-0.22694
+269,Maktab-90,maktab,Highgate,51.57634,-0.15806
+270,Maktab-91,maktab,Wood Green,51.59651,-0.09732
+271,Bog'cha-65,bog'cha,Chiswick,51.48935,-0.25326
+272,Maktab-92,maktab,Plumstead,51.48252,0.08245
+273,Bog'cha-66,bog'cha,New Cross,51.48744,-0.03978
+274,Maktab-93,maktab,Plaistow,51.52441,0.00786
+275,Dorixona-84,dorixona,Earl's Court,51.4958,-0.19323
+276,Maktab-94,maktab,Leytonstone,51.56515,0.00635
+277,Poliklinika-29,tibbiyot,Kilburn,51.54204,-0.19947
+278,Maktab-95,maktab,Brixton,51.45485,-0.11673
+279,Maktab-96,maktab,Wanstead,51.59454,0.0553
+280,Maktab-97,maktab,Streatham,51.42155,-0.12846
+281,Poliklinika-30,tibbiyot,Clapton,51.55833,-0.0582
+282,Poliklinika-31,tibbiyot,Stratford,51.53936,-0.01231
+283,Poliklinika-32,tibbiyot,Wood Green,51.60532,-0.09989
+284,Dorixona-85,dorixona,Harlesden,51.54419,-0.25355
+285,Bog'cha-67,bog'cha,Archway,51.57122,-0.13598
+286,Dorixona-86,dorixona,Maida Vale,51.53143,-0.18234
+287,Dorixona-87,dorixona,Richmond,51.46045,-0.30098
+288,Maktab-98,maktab,Bloomsbury,51.52751,-0.13985
+289,Dorixona-88,dorixona,Bloomsbury,51.5259,-0.12927
+290,Bog'cha-68,bog'cha,Hampstead,51.55398,-0.18398
+291,Poliklinika-33,tibbiyot,Charlton,51.48189,0.0452
+292,Bog'cha-69,bog'cha,Plumstead,51.48619,0.08011
+293,Maktab-99,maktab,Dalston,51.54862,-0.07048
+294,Bog'cha-70,bog'cha,Camberwell,51.48077,-0.10024
+295,Maktab-100,maktab,Westminster,51.50023,-0.13089
+296,Maktab-101,maktab,Kennington,51.48261,-0.10445
+297,Maktab-102,maktab,Kilburn,51.54579,-0.18699
+298,Maktab-103,maktab,Kensal Rise,51.53613,-0.21162
+299,Maktab-104,maktab,Hackney Wick,51.55089,-0.02666
+300,Maktab-105,maktab,Bethnal Green,51.52575,-0.05316
+301,Dorixona-89,dorixona,Earlsfield,51.44425,-0.19144
+302,Dorixona-90,dorixona,Wanstead,51.57858,0.02581
+303,Dorixona-91,dorixona,King's Cross,51.53591,-0.12554
+304,Maktab-106,maktab,New Cross,51.47864,-0.0433
+305,Dorixona-92,dorixona,Crouch End,51.57963,-0.12431
+306,Bog'cha-71,bog'cha,Sydenham,51.43275,-0.05533
+307,Dorixona-93,dorixona,Battersea,51.46808,-0.16213
+308,Poliklinika-34,tibbiyot,Holloway,51.55547,-0.1191
+309,Poliklinika-35,tibbiyot,Shepherd's Bush,51.50208,-0.21677
+310,Dorixona-94,dorixona,Chelsea,51.48983,-0.17376
+311,Dorixona-95,dorixona,Islington,51.53927,-0.09771
+312,Dorixona-96,dorixona,Crouch End,51.58467,-0.12471
+313,Poliklinika-36,tibbiyot,Stoke Newington,51.55602,-0.07168
+314,Poliklinika-37,tibbiyot,Westminster,51.49831,-0.13116
+315,Bog'cha-72,bog'cha,Soho,51.50948,-0.13961
+316,Maktab-107,maktab,East Ham,51.53252,0.05014
+317,Poliklinika-38,tibbiyot,City of London,51.51947,-0.08943
+318,Maktab-108,maktab,Norbury,51.41074,-0.14365
+319,Maktab-109,maktab,Deptford,51.4877,-0.03269
+320,Maktab-110,maktab,Stepney,51.51728,-0.04755
+321,Maktab-111,maktab,Eltham,51.42952,0.12263
+322,Bog'cha-73,bog'cha,Tooting,51.43338,-0.16013
+323,Maktab-112,maktab,Wood Green,51.60081,-0.09112
+324,Bog'cha-74,bog'cha,West Norwood,51.43109,-0.1169
+325,Bog'cha-75,bog'cha,Hendon,51.57948,-0.23318
+326,Maktab-113,maktab,Paddington,51.51615,-0.17017
+327,Bog'cha-76,bog'cha,Kennington,51.48733,-0.10332
+328,Maktab-114,maktab,Hackney Wick,51.54721,-0.02053
+329,Maktab-115,maktab,Plumstead,51.48584,0.10316
+330,Bog'cha-77,bog'cha,Blackheath,51.46708,0.03608
+331,Dorixona-97,dorixona,Kentish Town,51.55332,-0.14085
+332,Dorixona-98,dorixona,Pimlico,51.4889,-0.13324
+333,Dorixona-99,dorixona,Bromley,51.40557,0.01449
+334,Dorixona-100,dorixona,Marylebone,51.52269,-0.16244
+335,Bog'cha-78,bog'cha,Forest Hill,51.43613,-0.05857
+336,Bog'cha-79,bog'cha,City of London,51.51428,-0.09454
+337,Maktab-116,maktab,New Cross,51.47919,-0.04565
+338,Maktab-117,maktab,Fulham,51.47842,-0.21863
+339,Dorixona-101,dorixona,Acton,51.4991,-0.27111
+340,Bog'cha-80,bog'cha,Bloomsbury,51.52645,-0.13816
+341,Poliklinika-39,tibbiyot,North Kensington,51.51216,-0.21739
+342,Bog'cha-81,bog'cha,Holborn,51.51333,-0.11421
+343,Poliklinika-40,tibbiyot,Maida Vale,51.52999,-0.18294
+344,Maktab-118,maktab,Islington,51.54237,-0.09391
+345,Bog'cha-82,bog'cha,Beckenham,51.3954,-0.04712
+346,Poliklinika-41,tibbiyot,East Dulwich,51.46499,-0.08216
+347,Maktab-119,maktab,Putney,51.46941,-0.21144
+348,Maktab-120,maktab,King's Cross,51.54046,-0.12483
+349,Maktab-121,maktab,Golders Green,51.56493,-0.19993
+350,Dorixona-102,dorixona,Canada Water,51.49919,-0.05304
+351,Maktab-122,maktab,Shoreditch,51.52563,-0.07567
+352,Bog'cha-83,bog'cha,Kilburn,51.54219,-0.18992
+353,Bog'cha-84,bog'cha,Kentish Town,51.55922,-0.15135
+354,Maktab-123,maktab,Clapham,51.46892,-0.13734
+355,Bog'cha-85,bog'cha,Colliers Wood,51.4233,-0.18226
+356,Bog'cha-86,bog'cha,Holloway,51.55295,-0.12357
+357,Poliklinika-42,tibbiyot,Swiss Cottage,51.5409,-0.17271
+358,Poliklinika-43,tibbiyot,Lewisham,51.46644,-0.0063
+359,Bog'cha-87,bog'cha,Finchley,51.59121,-0.194
+360,Maktab-124,maktab,Sydenham,51.42694,-0.04237
+361,Dorixona-103,dorixona,Brixton,51.45895,-0.11969
+362,Dorixona-104,dorixona,Covent Garden,51.51015,-0.12917
+363,Maktab-125,maktab,Ealing,51.51052,-0.28751
+364,Poliklinika-44,tibbiyot,Wandsworth,51.44989,-0.19273
+365,Dorixona-105,dorixona,South Kensington,51.49593,-0.1749
+366,Maktab-126,maktab,King's Cross,51.53835,-0.12655
+367,Maktab-127,maktab,St John's Wood,51.53343,-0.17977
+368,Maktab-128,maktab,Tottenham,51.58758,-0.07406
+369,Poliklinika-45,tibbiyot,King's Cross,51.53546,-0.12293
+370,Poliklinika-46,tibbiyot,Islington,51.5414,-0.09801
+371,Maktab-129,maktab,Golders Green,51.56585,-0.18913
+372,Poliklinika-47,tibbiyot,Colliers Wood,51.41258,-0.17836
+373,Poliklinika-48,tibbiyot,East Ham,51.53174,0.06058
+374,Dorixona-106,dorixona,Lewisham,51.45923,-0.01176
+375,Maktab-130,maktab,Beckenham,51.39741,-0.0239
+376,Dorixona-107,dorixona,Bermondsey,51.49424,-0.06025
+377,Dorixona-108,dorixona,Muswell Hill,51.58569,-0.13744
+378,Dorixona-109,dorixona,Holloway,51.55068,-0.1119
+379,Bog'cha-88,bog'cha,Bromley,51.4049,7e-05
+380,Dorixona-110,dorixona,Westminster,51.49569,-0.12651
+381,Maktab-131,maktab,Mile End,51.52058,-0.03429
+382,Maktab-132,maktab,Finsbury Park,51.56528,-0.1133
+383,Dorixona-111,dorixona,Stratford,51.54643,-0.00822
+384,Maktab-133,maktab,Chiswick,51.48046,-0.26173
+385,Bog'cha-89,bog'cha,Mortlake,51.47135,-0.27255
+386,Dorixona-112,dorixona,Hammersmith,51.49074,-0.21871
+387,Maktab-134,maktab,Borough,51.49983,-0.096
+388,Maktab-135,maktab,Crystal Palace,51.42642,-0.0823
+389,Maktab-136,maktab,East Dulwich,51.45592,-0.08958
+390,Bog'cha-90,bog'cha,Eltham,51.44182,0.07379
+391,Dorixona-113,dorixona,Notting Hill,51.51141,-0.19028
+392,Maktab-137,maktab,Bromley,51.40469,0.00119
+393,Poliklinika-49,tibbiyot,Willesden,51.54812,-0.23475
+394,Poliklinika-50,tibbiyot,Stratford,51.54554,-0.00397
+395,Maktab-138,maktab,Covent Garden,51.51107,-0.13034
+396,Maktab-139,maktab,Walthamstow,51.58321,-0.02512
+397,Maktab-140,maktab,Bow,51.53093,-0.02456
+398,Bog'cha-91,bog'cha,Muswell Hill,51.59481,-0.15525
+399,Dorixona-114,dorixona,Hammersmith,51.49086,-0.22926
+400,Dorixona-115,dorixona,Earl's Court,51.49496,-0.19566
+401,Maktab-141,maktab,Leytonstone,51.57543,-0.00604
+402,Poliklinika-51,tibbiyot,New Malden,51.39414,-0.25302
+403,Maktab-142,maktab,East Finchley,51.58942,-0.17344
+404,Dorixona-116,dorixona,Charlton,51.48698,0.03238
+405,Dorixona-117,dorixona,Hackney Wick,51.54488,-0.02209
+406,Dorixona-118,dorixona,Plaistow,51.52797,0.03005
+407,Poliklinika-52,tibbiyot,Archway,51.56883,-0.13699
+408,Bog'cha-92,bog'cha,Deptford,51.48503,-0.03282
+409,Maktab-143,maktab,Soho,51.51399,-0.14048
+410,Bog'cha-93,bog'cha,Ilford,51.60514,0.10075
+411,Poliklinika-53,tibbiyot,St John's Wood,51.53689,-0.16325
+412,Dorixona-119,dorixona,Earl's Court,51.4911,-0.19706
+413,Maktab-144,maktab,Barnes,51.48146,-0.25028
+414,Maktab-145,maktab,Golders Green,51.5675,-0.20382
+415,Maktab-146,maktab,Stockwell,51.47185,-0.10942
+416,Dorixona-120,dorixona,Islington,51.53595,-0.10574
+417,Poliklinika-54,tibbiyot,West Norwood,51.4241,-0.09291
+418,Bog'cha-94,bog'cha,Knightsbridge,51.49645,-0.15352
+419,Poliklinika-55,tibbiyot,Palmers Green,51.61914,-0.10378
+420,Bog'cha-95,bog'cha,Forest Gate,51.54458,0.03663
+421,Maktab-147,maktab,Paddington,51.51792,-0.18439
+422,Dorixona-121,dorixona,Bloomsbury,51.52413,-0.13061
+423,Dorixona-122,dorixona,Highbury,51.54467,-0.10577
+424,Bog'cha-96,bog'cha,Clapham,51.466,-0.14332
+425,Dorixona-123,dorixona,Streatham,51.43069,-0.12817
+426,Bog'cha-97,bog'cha,Fulham,51.47666,-0.21393
+427,Poliklinika-56,tibbiyot,Paddington,51.51677,-0.16674
+428,Poliklinika-57,tibbiyot,Kensington,51.49673,-0.19304
+429,Maktab-148,maktab,New Cross,51.4636,-0.0407
+430,Poliklinika-58,tibbiyot,Barking,51.53627,0.0862
+431,Dorixona-124,dorixona,Paddington,51.51875,-0.17286
+432,Maktab-149,maktab,Dalston,51.53757,-0.08515
+433,Poliklinika-59,tibbiyot,Sydenham,51.42012,-0.05693
+434,Maktab-150,maktab,Bethnal Green,51.53193,-0.05368
+435,Maktab-151,maktab,East Ham,51.53123,0.06327
+436,Poliklinika-60,tibbiyot,Kennington,51.49321,-0.11059
+437,Maktab-152,maktab,Wanstead,51.56363,0.03306
+438,Bog'cha-98,bog'cha,Cricklewood,51.55786,-0.21474
+439,Bog'cha-99,bog'cha,Eltham,51.46059,0.03849
+440,Poliklinika-61,tibbiyot,Forest Hill,51.4418,-0.0519
+441,Bog'cha-100,bog'cha,City of London,51.51833,-0.08685
+442,Dorixona-125,dorixona,Soho,51.51443,-0.13234
+443,Maktab-153,maktab,Clapton,51.57288,-0.05211
+444,Dorixona-126,dorixona,Holborn,51.51926,-0.1139
+445,Bog'cha-101,bog'cha,Dalston,51.54445,-0.07357
+446,Bog'cha-102,bog'cha,Acton,51.51937,-0.24951
+447,Maktab-154,maktab,Morden,51.38319,-0.22594
+448,Maktab-155,maktab,Eltham,51.42556,0.08984
+449,Bog'cha-103,bog'cha,Peckham,51.46759,-0.05794
+450,Bog'cha-104,bog'cha,Tottenham,51.59458,-0.07018
+451,Dorixona-127,dorixona,East Ham,51.53845,0.04243
+452,Bog'cha-105,bog'cha,Poplar,51.51004,-0.01694
+453,Maktab-156,maktab,Mitcham,51.41089,-0.15674
+454,Maktab-157,maktab,Greenwich,51.49005,0.00628
+455,Shifoxona-5,tibbiyot,Beckton,51.52232,0.0453
+456,Bog'cha-106,bog'cha,Camberwell,51.47908,-0.0817
+457,Dorixona-128,dorixona,Walthamstow,51.57728,-0.02758
+458,Maktab-158,maktab,Putney,51.4541,-0.23247
+459,Maktab-159,maktab,Chelsea,51.49143,-0.16555
+460,Bog'cha-107,bog'cha,Canning Town,51.50964,0.01428
+461,Bog'cha-108,bog'cha,Herne Hill,51.45699,-0.09176
+462,Dorixona-129,dorixona,Stockwell,51.46768,-0.12933
+463,Bog'cha-109,bog'cha,East Finchley,51.59989,-0.16427
+464,Dorixona-130,dorixona,Stoke Newington,51.56385,-0.07218
+465,Bog'cha-110,bog'cha,Peckham,51.48537,-0.07812
+466,Maktab-160,maktab,New Cross,51.47282,-0.0378
+467,Maktab-161,maktab,Ealing,51.51609,-0.28637
+468,Bog'cha-111,bog'cha,Marylebone,51.52348,-0.17185
+469,Dorixona-131,dorixona,Covent Garden,51.50998,-0.12994
+470,Dorixona-132,dorixona,East Ham,51.53807,0.05228
+471,Maktab-162,maktab,Camden Town,51.53603,-0.13667
+472,Bog'cha-112,bog'cha,Tottenham,51.57575,-0.0648
+473,Maktab-163,maktab,Earl's Court,51.49481,-0.19006
+474,Dorixona-133,dorixona,Neasden,51.55877,-0.25495
+475,Bog'cha-113,bog'cha,Islington,51.53391,-0.09084
+476,Maktab-164,maktab,Paddington,51.52263,-0.17851
+477,Bog'cha-114,bog'cha,Kilburn,51.54886,-0.19939
+478,Bog'cha-115,bog'cha,Hackney,51.538,-0.055
+479,Maktab-165,maktab,Charlton,51.47973,0.04565
+480,Shifoxona-6,tibbiyot,City of London,51.51707,-0.10037
+481,Dorixona-134,dorixona,Kew,51.47597,-0.27836
+482,Maktab-166,maktab,Lewisham,51.4623,-0.02557
+483,Maktab-167,maktab,Ilford,51.56898,0.0891
+484,Bog'cha-116,bog'cha,Cricklewood,51.55679,-0.20349
+485,Dorixona-135,dorixona,Paddington,51.5188,-0.18085
+486,Maktab-168,maktab,Norbury,51.40941,-0.11867
+487,Maktab-169,maktab,St John's Wood,51.53589,-0.17403
+488,Maktab-170,maktab,Streatham,51.42978,-0.13886
+489,Maktab-171,maktab,Kensington,51.50031,-0.18708
+490,Bog'cha-117,bog'cha,Forest Gate,51.54194,0.0182
+491,Maktab-172,maktab,City of London,51.5199,-0.10087
+492,Dorixona-136,dorixona,Battersea,51.47331,-0.16402
+493,Bog'cha-118,bog'cha,Hackney,51.55316,-0.05439
+494,Bog'cha-119,bog'cha,Willesden,51.54573,-0.2372
+495,Poliklinika-62,tibbiyot,Woolwich,51.48557,0.06137
+496,Dorixona-137,dorixona,Cricklewood,51.55238,-0.21361
+497,Bog'cha-120,bog'cha,Maida Vale,51.53396,-0.199
+498,Maktab-173,maktab,Wimbledon,51.42862,-0.19901
+499,Poliklinika-63,tibbiyot,Pimlico,51.49103,-0.13386
+500,Maktab-174,maktab,North Kensington,51.51158,-0.20672
+501,Maktab-175,maktab,Acton,51.50925,-0.24491
+502,Maktab-176,maktab,Covent Garden,51.51265,-0.12222
+503,Bog'cha-121,bog'cha,Kensal Rise,51.53984,-0.22551
+504,Maktab-177,maktab,East Ham,51.53755,0.0625
+505,Poliklinika-64,tibbiyot,Holborn,51.51549,-0.12352
+506,Maktab-178,maktab,Stoke Newington,51.57547,-0.08434
+507,Bog'cha-122,bog'cha,Bromley,51.38649,0.03239
+508,Bog'cha-123,bog'cha,Woolwich,51.49387,0.06691
+509,Poliklinika-65,tibbiyot,Barking,51.54128,0.07758
+510,Dorixona-138,dorixona,St John's Wood,51.5295,-0.17542
+511,Dorixona-139,dorixona,Kennington,51.48901,-0.1099
+512,Bog'cha-124,bog'cha,Vauxhall,51.48823,-0.12177
+513,Dorixona-140,dorixona,Kilburn,51.55074,-0.18962
+514,Bog'cha-125,bog'cha,Brixton,51.46043,-0.12445
+515,Maktab-179,maktab,Greenwich,51.47423,-0.01182
+516,Maktab-180,maktab,Leyton,51.55343,0.00446
+517,Maktab-181,maktab,Bromley,51.42062,0.01052
+518,Bog'cha-126,bog'cha,Cricklewood,51.5581,-0.22803
+519,Dorixona-141,dorixona,Hammersmith,51.49411,-0.22658
+520,Poliklinika-66,tibbiyot,Ealing,51.51652,-0.29561
+521,Maktab-182,maktab,Stratford,51.54782,-0.01165
+522,Dorixona-142,dorixona,Catford,51.44262,-0.02587
+523,Maktab-183,maktab,Canary Wharf,51.49362,-0.02321
+524,Maktab-184,maktab,Shepherd's Bush,51.49857,-0.21263
+525,Bog'cha-127,bog'cha,Limehouse,51.51121,-0.02995
+526,Maktab-185,maktab,Wandsworth,51.45178,-0.19756
+527,Maktab-186,maktab,Colliers Wood,51.41212,-0.17016
+528,Poliklinika-67,tibbiyot,Edmonton,51.60968,-0.05563
+529,Bog'cha-128,bog'cha,Finchley,51.60763,-0.19718
+530,Maktab-187,maktab,Bow,51.53235,-0.00953
+531,Dorixona-143,dorixona,Stockwell,51.47279,-0.11756
+532,Dorixona-144,dorixona,Waterloo,51.50583,-0.10391
+533,Poliklinika-68,tibbiyot,East Dulwich,51.46509,-0.08834
+534,Maktab-188,maktab,Stockwell,51.46871,-0.12043
+535,Maktab-189,maktab,Kensal Rise,51.53628,-0.21442
+536,Bog'cha-129,bog'cha,Canning Town,51.52424,0.00659
+537,Dorixona-145,dorixona,Tottenham,51.58908,-0.06837
+538,Bog'cha-130,bog'cha,Kensal Rise,51.53662,-0.20476
+539,Dorixona-146,dorixona,Thornton Heath,51.40079,-0.09592
+540,Dorixona-147,dorixona,Marylebone,51.52031,-0.16611
+541,Maktab-190,maktab,Bethnal Green,51.5311,-0.0667
+542,Maktab-191,maktab,Southfields,51.45192,-0.20762
+543,Dorixona-148,dorixona,Neasden,51.55729,-0.25814
+544,Dorixona-149,dorixona,Chiswick,51.49199,-0.2546
+545,Bog'cha-131,bog'cha,Finsbury Park,51.56178,-0.09221
+546,Bog'cha-132,bog'cha,Southgate,51.63948,-0.12275
+547,Maktab-192,maktab,Earlsfield,51.44939,-0.17517
+548,Dorixona-150,dorixona,Kilburn,51.54781,-0.19857
+549,Dorixona-151,dorixona,Charlton,51.48344,0.03056
+550,Dorixona-152,dorixona,Twickenham,51.44865,-0.3277
+551,Maktab-193,maktab,Sydenham,51.42865,-0.05536
+552,Maktab-194,maktab,Woolwich,51.4925,0.07195
+553,Maktab-195,maktab,St John's Wood,51.53855,-0.17092
+554,Dorixona-153,dorixona,Cricklewood,51.55817,-0.21141
+555,Dorixona-154,dorixona,Morden,51.39794,-0.19397
+556,Maktab-196,maktab,Wandsworth,51.46124,-0.1852
+557,Dorixona-155,dorixona,Canary Wharf,51.50852,-0.02402
+558,Bog'cha-133,bog'cha,Richmond,51.46692,-0.3319
+559,Maktab-197,maktab,Bow,51.52641,-0.02023
+560,Bog'cha-134,bog'cha,Deptford,51.48354,-0.0269
+561,Bog'cha-135,bog'cha,Bethnal Green,51.52415,-0.05699
+562,Poliklinika-69,tibbiyot,Leyton,51.55026,-0.01123
+563,Maktab-198,maktab,Westminster,51.49699,-0.14822
+564,Poliklinika-70,tibbiyot,Pimlico,51.49327,-0.13089
+565,Dorixona-156,dorixona,Stoke Newington,51.55721,-0.07813
+566,Dorixona-157,dorixona,Shoreditch,51.53132,-0.07099
+567,Bog'cha-136,bog'cha,East Ham,51.52722,0.05922
+568,Maktab-199,maktab,Kensington,51.49925,-0.18235
+569,Poliklinika-71,tibbiyot,Whitechapel,51.52161,-0.06275
+570,Bog'cha-137,bog'cha,Wimbledon,51.42688,-0.22181
+571,Maktab-200,maktab,Finsbury Park,51.56307,-0.11451
+572,Poliklinika-72,tibbiyot,Catford,51.43583,-0.00494
+573,Poliklinika-73,tibbiyot,Ilford,51.60803,0.11974
+574,Poliklinika-74,tibbiyot,South Kensington,51.49528,-0.17749
+575,Maktab-201,maktab,Greenwich,51.48219,0.00663
+576,Dorixona-158,dorixona,Wimbledon,51.41269,-0.22601
+577,Bog'cha-138,bog'cha,South Kensington,51.49766,-0.17458
+578,Dorixona-159,dorixona,Stoke Newington,51.5548,-0.07679
+579,Poliklinika-75,tibbiyot,Stepney,51.52517,-0.04624
+580,Dorixona-160,dorixona,Finsbury Park,51.56307,-0.10151
+581,Bog'cha-139,bog'cha,Wimbledon,51.42049,-0.22461
+582,Maktab-202,maktab,Vauxhall,51.4849,-0.11745
+583,Dorixona-161,dorixona,Battersea,51.47365,-0.16493
+584,Bog'cha-140,bog'cha,Hackney,51.54413,-0.05498
+585,Bog'cha-141,bog'cha,Whitechapel,51.51139,-0.06977
+586,Maktab-203,maktab,East Dulwich,51.45564,-0.08089
+587,Maktab-204,maktab,Edmonton,51.63102,-0.0826
+588,Maktab-205,maktab,Richmond,51.45985,-0.31869
+589,Bog'cha-142,bog'cha,Soho,51.51789,-0.14952
+590,Poliklinika-76,tibbiyot,Plaistow,51.53061,0.02486
+591,Dorixona-162,dorixona,North Kensington,51.51785,-0.22012
+592,Dorixona-163,dorixona,Covent Garden,51.5144,-0.12827
+593,Bog'cha-143,bog'cha,Canning Town,51.52065,-0.00453
+594,Bog'cha-144,bog'cha,Walthamstow,51.57531,-0.01713
+595,Maktab-206,maktab,Bethnal Green,51.52805,-0.05741
+596,Maktab-207,maktab,Hackney,51.54917,-0.05933
+597,Maktab-208,maktab,Forest Hill,51.44105,-0.03904
+598,Bog'cha-145,bog'cha,Battersea,51.47468,-0.16729
+599,Bog'cha-146,bog'cha,Kensington,51.4975,-0.2069
+600,Maktab-209,maktab,Kingston,51.39766,-0.30315
+601,Maktab-210,maktab,Stockwell,51.46769,-0.13156
+602,Dorixona-164,dorixona,Ilford,51.55651,0.0689
+603,Maktab-211,maktab,Plaistow,51.52643,8e-05
+604,Bog'cha-147,bog'cha,Forest Hill,51.44975,-0.05585
+605,Bog'cha-148,bog'cha,Islington,51.54183,-0.10574
+606,Maktab-212,maktab,Bow,51.51989,-0.00987
+607,Dorixona-165,dorixona,Notting Hill,51.50805,-0.20388
+608,Bog'cha-149,bog'cha,Borough,51.50579,-0.08818
+609,Bog'cha-150,bog'cha,Whitechapel,51.51272,-0.05928
+610,Dorixona-166,dorixona,Hampstead,51.5575,-0.18227
+611,Bog'cha-151,bog'cha,Ealing,51.51179,-0.30804
+612,Poliklinika-77,tibbiyot,Clapton,51.56679,-0.05233
+613,Maktab-213,maktab,Finchley,51.6096,-0.20072
+614,Dorixona-167,dorixona,Stockwell,51.47188,-0.12619
+615,Maktab-214,maktab,Southgate,51.62599,-0.12934
+616,Bog'cha-152,bog'cha,Westminster,51.49942,-0.13518
+617,Maktab-215,maktab,Wood Green,51.60332,-0.10425
+618,Maktab-216,maktab,Earlsfield,51.44048,-0.17319
+619,Bog'cha-153,bog'cha,New Cross,51.48105,-0.03928
+620,Maktab-217,maktab,Marylebone,51.51991,-0.16331
+621,Maktab-218,maktab,Golders Green,51.58326,-0.20375
+622,Maktab-219,maktab,Catford,51.43624,-0.03209
+623,Bog'cha-154,bog'cha,Westminster,51.50018,-0.13256
+624,Poliklinika-78,tibbiyot,Swiss Cottage,51.53918,-0.173
+625,Maktab-220,maktab,Lee,51.45518,0.00138
+626,Poliklinika-79,tibbiyot,Forest Hill,51.43707,-0.05765
+627,Bog'cha-155,bog'cha,Leytonstone,51.5662,0.00949
+628,Poliklinika-80,tibbiyot,Earlsfield,51.44944,-0.18741
+629,Dorixona-168,dorixona,Bow,51.52786,-0.02344
+630,Bog'cha-156,bog'cha,Fulham,51.47983,-0.18731
+631,Maktab-221,maktab,Balham,51.44018,-0.15087
+632,Poliklinika-81,tibbiyot,Bow,51.52419,-0.01948
+633,Poliklinika-82,tibbiyot,Shepherd's Bush,51.50876,-0.22829
+634,Dorixona-169,dorixona,Borough,51.50082,-0.09587
+635,Maktab-222,maktab,Kilburn,51.54842,-0.19238
+636,Dorixona-170,dorixona,Southfields,51.44626,-0.20422
+637,Dorixona-171,dorixona,Walthamstow,51.5832,-0.02658
+638,Dorixona-172,dorixona,Fulham,51.47877,-0.19493
+639,Poliklinika-83,tibbiyot,Putney,51.46094,-0.21836
+640,Dorixona-173,dorixona,Wandsworth,51.45433,-0.19904
+641,Poliklinika-84,tibbiyot,Wimbledon,51.41999,-0.19461
+642,Bog'cha-157,bog'cha,Wood Green,51.59985,-0.11003
+643,Bog'cha-158,bog'cha,Finchley,51.59714,-0.20888
+644,Bog'cha-159,bog'cha,Leyton,51.5567,-0.00292
+645,Maktab-223,maktab,Putney,51.45837,-0.22319
+646,Bog'cha-160,bog'cha,Westminster,51.49528,-0.13472
+647,Maktab-224,maktab,Beckton,51.52707,0.06817
+648,Dorixona-174,dorixona,Canary Wharf,51.50689,-0.02651
+649,Maktab-225,maktab,Kilburn,51.54423,-0.20502
+650,Bog'cha-161,bog'cha,Soho,51.51725,-0.14368
+651,Dorixona-175,dorixona,Clapham,51.45984,-0.13037
+652,Dorixona-176,dorixona,Wimbledon,51.42021,-0.20921
+653,Dorixona-177,dorixona,Walthamstow,51.58225,-0.02131
+654,Poliklinika-85,tibbiyot,Tooting,51.4299,-0.16192
+655,Maktab-226,maktab,Shepherd's Bush,51.51364,-0.2322
+656,Bog'cha-162,bog'cha,Brentford,51.49872,-0.31887
+657,Bog'cha-163,bog'cha,Cricklewood,51.5613,-0.20917
+658,Poliklinika-86,tibbiyot,Southgate,51.63464,-0.13457
+659,Maktab-227,maktab,Vauxhall,51.49056,-0.11707
+660,Bog'cha-164,bog'cha,Edmonton,51.61013,-0.02033
+661,Maktab-228,maktab,Ilford,51.56494,0.06677
+662,Bog'cha-165,bog'cha,Southfields,51.44625,-0.21961
+663,Bog'cha-166,bog'cha,Fulham,51.48478,-0.19362
+664,Bog'cha-167,bog'cha,Holborn,51.51709,-0.11768
+665,Maktab-229,maktab,Wanstead,51.61036,0.04761
+666,Poliklinika-87,tibbiyot,Tottenham,51.59502,-0.07399
+667,Dorixona-178,dorixona,Maida Vale,51.53097,-0.18189
+668,Maktab-230,maktab,Wood Green,51.58607,-0.10356
+669,Maktab-231,maktab,Elephant and Castle,51.4903,-0.08497
+670,Dorixona-179,dorixona,Eltham,51.45469,0.03813
+671,Maktab-232,maktab,Whitechapel,51.51487,-0.05308
+672,Dorixona-180,dorixona,Whitechapel,51.52372,-0.06178
+673,Poliklinika-88,tibbiyot,Stockwell,51.4685,-0.1227
+674,Maktab-233,maktab,Soho,51.51546,-0.13895
+675,Bog'cha-168,bog'cha,Kew,51.47507,-0.2796
+676,Bog'cha-169,bog'cha,Archway,51.56418,-0.13623
+677,Dorixona-181,dorixona,Borough,51.50112,-0.09384
+678,Bog'cha-170,bog'cha,Paddington,51.51586,-0.17323
+679,Bog'cha-171,bog'cha,Dalston,51.54252,-0.07089
+680,Maktab-234,maktab,Canada Water,51.49148,-0.04985
+681,Poliklinika-89,tibbiyot,Hampstead,51.55683,-0.18936
+682,Maktab-235,maktab,Westminster,51.49319,-0.13766
+683,Dorixona-182,dorixona,New Malden,51.39868,-0.26713
+684,Poliklinika-90,tibbiyot,Wembley,51.53639,-0.32441
+685,Poliklinika-91,tibbiyot,Putney,51.46204,-0.21327
+686,Dorixona-183,dorixona,Soho,51.51479,-0.1359
+687,Bog'cha-172,bog'cha,Wapping,51.50873,-0.05724
+688,Maktab-236,maktab,Camden Town,51.54507,-0.14726
+689,Poliklinika-92,tibbiyot,Thamesmead,51.49633,0.11821
+690,Maktab-237,maktab,Kentish Town,51.55386,-0.15421
+691,Maktab-238,maktab,Pimlico,51.48923,-0.13325
+692,Dorixona-184,dorixona,Borough,51.50287,-0.08404
+693,Bog'cha-173,bog'cha,St John's Wood,51.52799,-0.17388
+694,Bog'cha-174,bog'cha,Shoreditch,51.53554,-0.08288
+695,Poliklinika-93,tibbiyot,Blackheath,51.46938,0.03481
+696,Poliklinika-94,tibbiyot,Highbury,51.55142,-0.09475
+697,Maktab-239,maktab,Hendon,51.5719,-0.23287
+698,Maktab-240,maktab,Bloomsbury,51.52385,-0.12972
+699,Poliklinika-95,tibbiyot,Palmers Green,51.61791,-0.11327
+700,Maktab-241,maktab,Canning Town,51.51715,0.00094
+701,Poliklinika-96,tibbiyot,St John's Wood,51.53508,-0.16315
+702,Dorixona-185,dorixona,Kilburn,51.54246,-0.19775
+703,Maktab-242,maktab,Walthamstow,51.58157,-0.03551
+704,Poliklinika-97,tibbiyot,Wapping,51.50859,-0.05673
+705,Dorixona-186,dorixona,Leytonstone,51.56675,0.01712
+706,Maktab-243,maktab,Bow,51.52831,-0.0288
+707,Dorixona-187,dorixona,Walthamstow,51.58555,-0.02773
+708,Dorixona-188,dorixona,Hackney,51.54916,-0.05375
+709,Bog'cha-175,bog'cha,Covent Garden,51.50659,-0.13239
+710,Dorixona-189,dorixona,Wimbledon,51.41853,-0.21576
+711,Dorixona-190,dorixona,Wood Green,51.5944,-0.10611
+712,Dorixona-191,dorixona,Westminster,51.49371,-0.14134
+713,Poliklinika-98,tibbiyot,Earl's Court,51.49422,-0.19417
+714,Bog'cha-176,bog'cha,Golders Green,51.57284,-0.19656
+715,Dorixona-192,dorixona,Highbury,51.55183,-0.09357
+716,Poliklinika-99,tibbiyot,Lewisham,51.45387,-0.01983
+717,Bog'cha-177,bog'cha,City of London,51.51194,-0.09141
+718,Maktab-244,maktab,Bethnal Green,51.52646,-0.05072
+719,Poliklinika-100,tibbiyot,Stoke Newington,51.55848,-0.06738
+720,Poliklinika-101,tibbiyot,Penge,51.4189,-0.05708
+721,Dorixona-193,dorixona,Eltham,51.45396,0.04595
+722,Poliklinika-102,tibbiyot,Walthamstow,51.58238,-0.0257
+723,Dorixona-194,dorixona,Stratford,51.54438,0.004
+724,Dorixona-195,dorixona,Islington,51.53643,-0.09522
+725,Dorixona-196,dorixona,Holborn,51.52095,-0.11803
+726,Poliklinika-103,tibbiyot,Earl's Court,51.49569,-0.18491
+727,Bog'cha-178,bog'cha,Shoreditch,51.52118,-0.07363
+728,Dorixona-197,dorixona,Covent Garden,51.51359,-0.12974
+729,Dorixona-198,dorixona,Tooting,51.43094,-0.17236
+730,Maktab-245,maktab,Brixton,51.45987,-0.12389
+731,Shifoxona-7,tibbiyot,Barnes,51.45668,-0.24207
+732,Maktab-246,maktab,Blackheath,51.46864,-0.00427
+733,Bog'cha-179,bog'cha,Ilford,51.63257,0.12238
+734,Dorixona-199,dorixona,Clapton,51.56687,-0.05596
+735,Bog'cha-180,bog'cha,Norbury,51.40009,-0.11861
+736,Dorixona-200,dorixona,Bethnal Green,51.52236,-0.05292
+737,Maktab-247,maktab,King's Cross,51.53705,-0.12966
+738,Bog'cha-181,bog'cha,Bloomsbury,51.52515,-0.13642
+739,Dorixona-201,dorixona,Hammersmith,51.48755,-0.22235
+740,Bog'cha-182,bog'cha,Hendon,51.58823,-0.22842
+741,Dorixona-202,dorixona,Holborn,51.51941,-0.12467
+742,Maktab-248,maktab,Penge,51.41728,-0.0562
+743,Maktab-249,maktab,Wembley,51.55071,-0.27983
+744,Poliklinika-104,tibbiyot,Hackney Wick,51.53709,-0.02913
+745,Poliklinika-105,tibbiyot,New Malden,51.40382,-0.25428
+746,Dorixona-203,dorixona,Peckham,51.47633,-0.07127
+747,Maktab-250,maktab,King's Cross,51.53427,-0.11682
+748,Maktab-251,maktab,Richmond,51.46507,-0.33023
+749,Maktab-252,maktab,Vauxhall,51.49177,-0.11798
+750,Maktab-253,maktab,Earl's Court,51.49157,-0.19359
+751,Poliklinika-106,tibbiyot,Norbury,51.41094,-0.11231
+752,Bog'cha-183,bog'cha,Bloomsbury,51.52211,-0.11924
+753,Maktab-254,maktab,Battersea,51.4759,-0.16472
+754,Dorixona-204,dorixona,Tottenham,51.59277,-0.06903
+755,Bog'cha-184,bog'cha,Palmers Green,51.63132,-0.09506
+756,Maktab-255,maktab,Acton,51.51001,-0.2533
+757,Maktab-256,maktab,Wanstead,51.63754,0.11553
+758,Poliklinika-107,tibbiyot,Wimbledon,51.42247,-0.20641
+759,Bog'cha-185,bog'cha,Kensington,51.50075,-0.1854
+760,Poliklinika-108,tibbiyot,Highbury,51.5423,-0.11581
+761,Maktab-257,maktab,Clapham,51.4633,-0.13632
+762,Dorixona-205,dorixona,Battersea,51.47081,-0.16273
+763,Maktab-258,maktab,Shoreditch,51.53426,-0.07133
+764,Maktab-259,maktab,Muswell Hill,51.60092,-0.15178
+765,Maktab-260,maktab,Clapton,51.5652,-0.03253
+766,Maktab-261,maktab,Shoreditch,51.52334,-0.08374
+767,Maktab-262,maktab,Bethnal Green,51.53563,-0.05328
+768,Maktab-263,maktab,Tooting,51.42584,-0.17037
+769,Maktab-264,maktab,Thamesmead,51.50138,0.09549
+770,Poliklinika-109,tibbiyot,New Cross,51.4692,-0.05047
+771,Maktab-265,maktab,Charlton,51.4854,0.042
+772,Maktab-266,maktab,Bethnal Green,51.53177,-0.04281
+773,Maktab-267,maktab,Canning Town,51.52255,0.00358
+774,Bog'cha-186,bog'cha,Hampstead,51.5567,-0.17567
+775,Bog'cha-187,bog'cha,Dalston,51.55018,-0.07463
+776,Maktab-268,maktab,Kensington,51.50028,-0.1902
+777,Bog'cha-188,bog'cha,Mortlake,51.47175,-0.2642
+778,Poliklinika-110,tibbiyot,Shepherd's Bush,51.5011,-0.21251
+779,Dorixona-206,dorixona,Hackney,51.54288,-0.06325
+780,Poliklinika-111,tibbiyot,Kensal Rise,51.53605,-0.22514
+781,Shifoxona-8,tibbiyot,Waterloo,51.49863,-0.1198
+782,Maktab-269,maktab,Camden Town,51.53115,-0.13841
+783,Dorixona-207,dorixona,Earl's Court,51.4893,-0.19564
+784,Bog'cha-189,bog'cha,Thornton Heath,51.39588,-0.10269
+785,Maktab-270,maktab,Bow,51.52737,-0.02139
+786,Maktab-271,maktab,Borough,51.50019,-0.08607
+787,Maktab-272,maktab,East Finchley,51.58102,-0.16324
+788,Maktab-273,maktab,Willesden,51.55776,-0.23084
+789,Dorixona-208,dorixona,Tooting,51.42903,-0.16365
+790,Bog'cha-190,bog'cha,Bloomsbury,51.52522,-0.11949
+791,Dorixona-209,dorixona,Finchley,51.60388,-0.19931
+792,Dorixona-210,dorixona,New Cross,51.47326,-0.03864
+793,Maktab-274,maktab,Hammersmith,51.49401,-0.23414
+794,Dorixona-211,dorixona,Bromley,51.41101,0.0133
+795,Bog'cha-191,bog'cha,Waterloo,51.50336,-0.11297
+796,Bog'cha-192,bog'cha,Holborn,51.51745,-0.11088
+797,Bog'cha-193,bog'cha,Clapham,51.46874,-0.14066
+798,Dorixona-212,dorixona,Tooting,51.42661,-0.16821
+799,Poliklinika-112,tibbiyot,North Kensington,51.51423,-0.21904
+800,Bog'cha-194,bog'cha,King's Cross,51.53528,-0.12383
+801,Bog'cha-195,bog'cha,Kilburn,51.54297,-0.20343
+802,Maktab-275,maktab,Cricklewood,51.56713,-0.22563
+803,Poliklinika-113,tibbiyot,Thornton Heath,51.3975,-0.10597
+804,Dorixona-213,dorixona,Shoreditch,51.53358,-0.07805
+805,Dorixona-214,dorixona,Beckenham,51.41473,-0.01884
+806,Maktab-276,maktab,Walthamstow,51.58521,-0.00033
+807,Bog'cha-196,bog'cha,Tottenham,51.59329,-0.08979
+808,Dorixona-215,dorixona,South Kensington,51.49027,-0.1733
+809,Maktab-277,maktab,Brixton,51.46877,-0.11067
+810,Bog'cha-197,bog'cha,Willesden,51.55385,-0.22178
+811,Poliklinika-114,tibbiyot,Deptford,51.48196,-0.03198
+812,Poliklinika-115,tibbiyot,Bloomsbury,51.52559,-0.12904
+813,Dorixona-216,dorixona,Harlesden,51.53499,-0.25549
+814,Bog'cha-198,bog'cha,Balham,51.44349,-0.15879
+815,Dorixona-217,dorixona,Plaistow,51.53422,0.00995
+816,Dorixona-218,dorixona,Brixton,51.46343,-0.11564
+817,Bog'cha-199,bog'cha,Morden,51.3888,-0.20753
+818,Poliklinika-116,tibbiyot,Kingston,51.4053,-0.29344
+819,Bog'cha-200,bog'cha,Clapham,51.46807,-0.14504
+820,Maktab-278,maktab,Borough,51.5029,-0.07995
+821,Maktab-279,maktab,Brixton,51.46029,-0.12181
+822,Bog'cha-201,bog'cha,Earl's Court,51.48837,-0.19466
+823,Maktab-280,maktab,Battersea,51.47013,-0.17532
+824,Dorixona-219,dorixona,Kew,51.47325,-0.28483
+825,Bog'cha-202,bog'cha,Catford,51.44858,-0.00544
+826,Poliklinika-117,tibbiyot,City of London,51.51508,-0.08772
+827,Dorixona-220,dorixona,Leytonstone,51.57456,0.01479
+828,Dorixona-221,dorixona,Richmond,51.4637,-0.29959
+829,Maktab-281,maktab,Bloomsbury,51.52067,-0.13367
+830,Poliklinika-118,tibbiyot,Cricklewood,51.56277,-0.20966
+831,Bog'cha-203,bog'cha,Archway,51.56507,-0.12279
+832,Dorixona-222,dorixona,Stratford,51.53681,-0.00396
+833,Dorixona-223,dorixona,Wandsworth,51.45581,-0.20116
+834,Poliklinika-119,tibbiyot,Walthamstow,51.58391,-0.01567
+835,Bog'cha-204,bog'cha,Notting Hill,51.51436,-0.20214
+836,Maktab-282,maktab,Camden Town,51.54308,-0.14973
+837,Maktab-283,maktab,Elephant and Castle,51.49185,-0.09369
+838,Maktab-284,maktab,Finsbury Park,51.56375,-0.12082
+839,Maktab-285,maktab,Shoreditch,51.52583,-0.08998
+840,Dorixona-224,dorixona,Cricklewood,51.55634,-0.2074
+841,Dorixona-225,dorixona,City of London,51.52019,-0.09527
+842,Maktab-286,maktab,Limehouse,51.51635,-0.03987
+843,Dorixona-226,dorixona,Neasden,51.55482,-0.25689
+844,Dorixona-227,dorixona,Camden Town,51.53838,-0.14769
+845,Maktab-287,maktab,Tooting,51.43347,-0.165
+846,Maktab-288,maktab,Balham,51.43779,-0.16407
+847,Poliklinika-120,tibbiyot,Vauxhall,51.4842,-0.1157
+848,Poliklinika-121,tibbiyot,Wanstead,51.57468,0.03352
+849,Bog'cha-205,bog'cha,Bow,51.52554,-0.02704
+850,Shifoxona-9,tibbiyot,Camden Town,51.537,-0.13287
+851,Bog'cha-206,bog'cha,Bethnal Green,51.52831,-0.05931
+852,Maktab-289,maktab,Chiswick,51.49031,-0.27128
+853,Dorixona-228,dorixona,Willesden,51.55224,-0.22393
+854,Dorixona-229,dorixona,Wandsworth,51.45409,-0.19279
+855,Maktab-290,maktab,Walthamstow,51.58163,-0.02443
+856,Dorixona-230,dorixona,Finchley,51.59985,-0.19848
+857,Bog'cha-207,bog'cha,Beckton,51.521,0.078
+858,Poliklinika-122,tibbiyot,Hendon,51.57779,-0.22504
+859,Bog'cha-208,bog'cha,Eltham,51.42954,0.03582
+860,Poliklinika-123,tibbiyot,Brixton,51.46259,-0.11669
+861,Shifoxona-10,tibbiyot,Stepney,51.5249,-0.04238
+862,Bog'cha-209,bog'cha,Mortlake,51.47514,-0.26524
+863,Bog'cha-210,bog'cha,Charlton,51.47687,0.05184
+864,Maktab-291,maktab,Shepherd's Bush,51.50712,-0.21284
+865,Maktab-292,maktab,Shoreditch,51.52489,-0.08591
+866,Maktab-293,maktab,Kentish Town,51.5456,-0.14692
+867,Maktab-294,maktab,Archway,51.57159,-0.13567
+868,Bog'cha-211,bog'cha,Holloway,51.54907,-0.11242
+869,Dorixona-231,dorixona,Paddington,51.51751,-0.17049
+870,Poliklinika-124,tibbiyot,Swiss Cottage,51.54219,-0.17355
+871,Dorixona-232,dorixona,Balham,51.44475,-0.16496
+872,Dorixona-233,dorixona,Beckenham,51.40876,-0.02392
+873,Poliklinika-125,tibbiyot,Camden Town,51.54378,-0.15196
+874,Dorixona-234,dorixona,Dalston,51.54288,-0.0679
+875,Poliklinika-126,tibbiyot,Sydenham,51.4225,-0.05124
+876,Bog'cha-212,bog'cha,Holborn,51.52074,-0.11273
+877,Dorixona-235,dorixona,Covent Garden,51.51071,-0.12589
+878,Bog'cha-213,bog'cha,Swiss Cottage,51.54344,-0.16281
+879,Maktab-295,maktab,Cricklewood,51.55165,-0.21014
+880,Poliklinika-127,tibbiyot,Covent Garden,51.50788,-0.12329
+881,Dorixona-236,dorixona,Barking,51.53825,0.07673
+882,Poliklinika-128,tibbiyot,Borough,51.50024,-0.09139
+883,Poliklinika-129,tibbiyot,Wanstead,51.59527,0.04063
+884,Bog'cha-214,bog'cha,Fulham,51.48575,-0.19598
+885,Dorixona-237,dorixona,Muswell Hill,51.59357,-0.15209
+886,Dorixona-238,dorixona,Wandsworth,51.45991,-0.19067
+887,Bog'cha-215,bog'cha,St John's Wood,51.53549,-0.17576
+888,Dorixona-239,dorixona,Canary Wharf,51.50964,-0.02774
+889,Maktab-296,maktab,Canning Town,51.50075,0.00348
+890,Dorixona-240,dorixona,Knightsbridge,51.49982,-0.15849
+891,Poliklinika-130,tibbiyot,Knightsbridge,51.49391,-0.15992
+892,Maktab-297,maktab,Mile End,51.52505,-0.03391
+893,Shifoxona-11,tibbiyot,Leytonstone,51.57749,0.00081
+894,Bog'cha-216,bog'cha,East Dulwich,51.4619,-0.09453
+895,Bog'cha-217,bog'cha,Wood Green,51.60104,-0.12452
+896,Poliklinika-131,tibbiyot,Battersea,51.46719,-0.16676
+897,Poliklinika-132,tibbiyot,Bloomsbury,51.52586,-0.13494
+898,Maktab-298,maktab,Limehouse,51.51023,-0.0435
+899,Maktab-299,maktab,Battersea,51.47699,-0.14715
+900,Dorixona-241,dorixona,Ilford,51.55592,0.06399
+901,Dorixona-242,dorixona,Chelsea,51.48702,-0.17956
+902,Maktab-300,maktab,Camberwell,51.47564,-0.10725
+903,Bog'cha-218,bog'cha,Brixton,51.45333,-0.12702
+904,Maktab-301,maktab,Wandsworth,51.45875,-0.19693
+905,Poliklinika-133,tibbiyot,Camden Town,51.53475,-0.13943
+906,Poliklinika-134,tibbiyot,Streatham,51.42998,-0.12888
+907,Dorixona-243,dorixona,Eltham,51.44855,0.04877
+908,Maktab-302,maktab,Beckton,51.51294,0.08077
+909,Maktab-303,maktab,Penge,51.40137,-0.06425
+910,Dorixona-244,dorixona,Notting Hill,51.50988,-0.19752
+911,Poliklinika-135,tibbiyot,Morden,51.40353,-0.18551
+912,Bog'cha-219,bog'cha,Soho,51.50852,-0.13578
+913,Maktab-304,maktab,Covent Garden,51.50687,-0.12727
+914,Dorixona-245,dorixona,Bloomsbury,51.52418,-0.12549
+915,Dorixona-246,dorixona,Camden Town,51.53862,-0.14896
+916,Dorixona-247,dorixona,Hammersmith,51.49149,-0.224
+917,Bog'cha-220,bog'cha,East Finchley,51.58288,-0.16026
+918,Poliklinika-136,tibbiyot,Leytonstone,51.57283,0.00665
+919,Poliklinika-137,tibbiyot,Knightsbridge,51.49739,-0.15068
+920,Bog'cha-221,bog'cha,Clapham,51.46514,-0.13509
+921,Dorixona-248,dorixona,Acton,51.5051,-0.27332
+922,Bog'cha-222,bog'cha,Knightsbridge,51.49359,-0.15137
+923,Bog'cha-223,bog'cha,Neasden,51.56135,-0.23303
+924,Bog'cha-224,bog'cha,Ilford,51.57096,0.11363
+925,Bog'cha-225,bog'cha,Morden,51.40774,-0.2103
+926,Maktab-305,maktab,Canada Water,51.4954,-0.04979
+927,Dorixona-249,dorixona,Paddington,51.51642,-0.17086
+928,Dorixona-250,dorixona,Shepherd's Bush,51.50705,-0.23109
+929,Maktab-306,maktab,Shepherd's Bush,51.49673,-0.20826
+930,Maktab-307,maktab,Balham,51.45117,-0.1501
+931,Bog'cha-226,bog'cha,Bow,51.5214,-0.02297
+932,Maktab-308,maktab,Chiswick,51.48302,-0.2528
+933,Bog'cha-227,bog'cha,Hampstead,51.56156,-0.18249
+934,Dorixona-251,dorixona,Stepney,51.51886,-0.04138
+935,Bog'cha-228,bog'cha,Hampstead,51.55886,-0.19611
+936,Maktab-309,maktab,Woolwich,51.49416,0.0762
+937,Maktab-310,maktab,St John's Wood,51.53456,-0.17796
+938,Maktab-311,maktab,Streatham,51.43473,-0.13356
+939,Maktab-312,maktab,Brentford,51.49963,-0.31932
+940,Bog'cha-229,bog'cha,Shoreditch,51.52925,-0.06994
+941,Poliklinika-138,tibbiyot,Soho,51.51478,-0.13885
+942,Dorixona-252,dorixona,Soho,51.51217,-0.13613
+943,Dorixona-253,dorixona,Chelsea,51.48646,-0.16914
+944,Poliklinika-139,tibbiyot,Golders Green,51.57065,-0.18803
+945,Bog'cha-230,bog'cha,Greenwich,51.49425,-0.01223
+946,Maktab-313,maktab,Catford,51.45,-0.00464
+947,Dorixona-254,dorixona,City of London,51.51275,-0.08768
+948,Dorixona-255,dorixona,Westminster,51.49902,-0.13749
+949,Dorixona-256,dorixona,Dalston,51.55255,-0.07094
+950,Bog'cha-231,bog'cha,Crystal Palace,51.42523,-0.0824
+951,Bog'cha-232,bog'cha,Archway,51.56795,-0.12246
+952,Maktab-314,maktab,Soho,51.51308,-0.14625
+953,Bog'cha-233,bog'cha,Canada Water,51.50049,-0.05191
+954,Dorixona-257,dorixona,Acton,51.5064,-0.27059
+955,Maktab-315,maktab,Dalston,51.55063,-0.08139
+956,Dorixona-258,dorixona,Maida Vale,51.52953,-0.18223
+957,Dorixona-259,dorixona,Camden Town,51.541,-0.14458
+958,Dorixona-260,dorixona,Battersea,51.47357,-0.16065
+959,Bog'cha-234,bog'cha,Hackney Wick,51.5503,-0.02027
+960,Bog'cha-235,bog'cha,Wapping,51.50991,-0.05325
+961,Dorixona-261,dorixona,Shoreditch,51.5263,-0.07049
+962,Dorixona-262,dorixona,Bethnal Green,51.52634,-0.05202
+963,Poliklinika-140,tibbiyot,Paddington,51.51801,-0.17141
+964,Maktab-316,maktab,Covent Garden,51.51051,-0.12133
+965,Maktab-317,maktab,Bethnal Green,51.52994,-0.06278
+966,Dorixona-263,dorixona,Peckham,51.47205,-0.07616
+967,Shifoxona-12,tibbiyot,Thornton Heath,51.38892,-0.10985
+968,Maktab-318,maktab,Lee,51.43927,0.01699
+969,Bog'cha-236,bog'cha,Barking,51.533,0.07507
+970,Dorixona-264,dorixona,Thamesmead,51.49488,0.10303
+971,Poliklinika-141,tibbiyot,Streatham,51.44085,-0.12572
+972,Bog'cha-237,bog'cha,Stoke Newington,51.56788,-0.07796
+973,Poliklinika-142,tibbiyot,Camberwell,51.47526,-0.09484
+974,Bog'cha-238,bog'cha,Archway,51.56508,-0.1244
+975,Bog'cha-239,bog'cha,Covent Garden,51.50583,-0.12475
+976,Dorixona-265,dorixona,Bethnal Green,51.52364,-0.05209
+977,Poliklinika-143,tibbiyot,Forest Gate,51.54524,0.03136
+978,Maktab-319,maktab,Camden Town,51.5411,-0.13608
+979,Poliklinika-144,tibbiyot,Plaistow,51.52934,0.01292
+980,Bog'cha-240,bog'cha,Plaistow,51.52852,0.02876
+981,Maktab-320,maktab,Borough,51.49668,-0.07994
+982,Maktab-321,maktab,Peckham,51.47085,-0.05753
+983,Bog'cha-241,bog'cha,Balham,51.4452,-0.16089
+984,Dorixona-266,dorixona,Ilford,51.55991,0.06475
+985,Dorixona-267,dorixona,Southgate,51.62904,-0.13586
+986,Maktab-322,maktab,Golders Green,51.56849,-0.20978
+987,Dorixona-268,dorixona,Cricklewood,51.56016,-0.21576
+988,Maktab-323,maktab,Mile End,51.51833,-0.0341
+989,Dorixona-269,dorixona,Islington,51.53629,-0.10712
+990,Maktab-324,maktab,Peckham,51.47532,-0.05623
+991,Bog'cha-242,bog'cha,New Malden,51.38508,-0.26746
+992,Dorixona-270,dorixona,Peckham,51.474,-0.06372
+993,Dorixona-271,dorixona,Richmond,51.45855,-0.30097
+994,Maktab-325,maktab,Holborn,51.51501,-0.1085
+995,Maktab-326,maktab,Mitcham,51.39897,-0.1571
+996,Poliklinika-145,tibbiyot,Twickenham,51.45385,-0.32524
+997,Dorixona-272,dorixona,Richmond,51.46742,-0.29916
+998,Maktab-327,maktab,Kingston,51.42754,-0.30577
+999,Bog'cha-243,bog'cha,Wandsworth,51.45952,-0.19106
+1000,Bog'cha-244,bog'cha,Leyton,51.56088,-0.00734
+1001,Dorixona-273,dorixona,Stoke Newington,51.56225,-0.06688
+1002,Maktab-328,maktab,Stockwell,51.47164,-0.13781
+1003,Poliklinika-146,tibbiyot,North Kensington,51.51575,-0.21485
+1004,Maktab-329,maktab,Crystal Palace,51.42571,-0.07217
+1005,Dorixona-274,dorixona,Hampstead,51.55334,-0.18151
+1006,Bog'cha-245,bog'cha,New Cross,51.46009,-0.04211
+1007,Poliklinika-147,tibbiyot,Clapton,51.56454,-0.04915
+1008,Bog'cha-246,bog'cha,Wembley,51.57889,-0.30318
+1009,Bog'cha-247,bog'cha,Balham,51.44815,-0.14985
+1010,Bog'cha-248,bog'cha,Clapham,51.46089,-0.12908
+1011,Bog'cha-249,bog'cha,Beckenham,51.40336,-0.02457
+1012,Bog'cha-250,bog'cha,Waterloo,51.50231,-0.11206
+1013,Dorixona-275,dorixona,Shepherd's Bush,51.5001,-0.21062
+1014,Maktab-330,maktab,West Norwood,51.43922,-0.10314
+1015,Dorixona-276,dorixona,Holborn,51.51668,-0.11479
+1016,Bog'cha-251,bog'cha,Colliers Wood,51.41449,-0.19033
+1017,Bog'cha-252,bog'cha,Ealing,51.51046,-0.29407
+1018,Poliklinika-148,tibbiyot,Mile End,51.52992,-0.03368
+1019,Maktab-331,maktab,Finsbury Park,51.56912,-0.09052
+1020,Maktab-332,maktab,Cricklewood,51.55882,-0.22178
+1021,Bog'cha-253,bog'cha,Streatham,51.42321,-0.12968
+1022,Dorixona-277,dorixona,Balham,51.44543,-0.16417
+1023,Shifoxona-13,tibbiyot,Archway,51.56599,-0.1387
+1024,Bog'cha-254,bog'cha,Knightsbridge,51.49574,-0.15114
+1025,Poliklinika-149,tibbiyot,Kensington,51.50329,-0.19544
+1026,Bog'cha-255,bog'cha,Highbury,51.54806,-0.10491
+1027,Maktab-333,maktab,Eltham,51.45815,0.04891
+1028,Maktab-334,maktab,Crouch End,51.57678,-0.1349
+1029,Maktab-335,maktab,Edmonton,51.61801,-0.06717
+1030,Poliklinika-150,tibbiyot,East Dulwich,51.46503,-0.07416
+1031,Bog'cha-256,bog'cha,Covent Garden,51.50939,-0.12172
+1032,Bog'cha-257,bog'cha,Wembley,51.56577,-0.27843
+1033,Poliklinika-151,tibbiyot,Thornton Heath,51.39966,-0.11348
+1034,Poliklinika-152,tibbiyot,Islington,51.52851,-0.09501
+1035,Bog'cha-258,bog'cha,East Finchley,51.60245,-0.16698
+1036,Bog'cha-259,bog'cha,Chiswick,51.50129,-0.24296
+1037,Maktab-336,maktab,Golders Green,51.57837,-0.20058
+1038,Maktab-337,maktab,South Kensington,51.4959,-0.18218
+1039,Maktab-338,maktab,North Kensington,51.51374,-0.20717
+1040,Maktab-339,maktab,Westminster,51.49662,-0.14502
+1041,Dorixona-278,dorixona,Hendon,51.5801,-0.22906
+1042,Maktab-340,maktab,Beckenham,51.41013,-0.03259
+1043,Bog'cha-260,bog'cha,Earl's Court,51.48926,-0.18686
+1044,Dorixona-279,dorixona,King's Cross,51.53067,-0.12871
+1045,Dorixona-280,dorixona,Shepherd's Bush,51.50533,-0.21659
+1046,Dorixona-281,dorixona,Holborn,51.51828,-0.12635
+1047,Bog'cha-261,bog'cha,Westminster,51.49849,-0.13619
+1048,Maktab-341,maktab,Westminster,51.49984,-0.13418
+1049,Dorixona-282,dorixona,Shoreditch,51.53007,-0.08599
+1050,Dorixona-283,dorixona,Westminster,51.49583,-0.13541
+1051,Dorixona-284,dorixona,Bethnal Green,51.53157,-0.05739
+1052,Dorixona-285,dorixona,Kilburn,51.54273,-0.1929
+1053,Bog'cha-262,bog'cha,Wembley,51.54806,-0.32273
+1054,Dorixona-286,dorixona,Stockwell,51.4766,-0.12341
+1055,Dorixona-287,dorixona,Soho,51.51618,-0.13689
+1056,Maktab-342,maktab,Leytonstone,51.57955,0.00986
+1057,Bog'cha-263,bog'cha,Southgate,51.62764,-0.13893
+1058,Dorixona-288,dorixona,Bow,51.52225,-0.0158
+1059,Dorixona-289,dorixona,Tottenham,51.5871,-0.07933
+1060,Dorixona-290,dorixona,Putney,51.46162,-0.21125
+1061,Poliklinika-153,tibbiyot,Kensington,51.49761,-0.19334
+1062,Bog'cha-264,bog'cha,Bermondsey,51.49676,-0.06094
+1063,Poliklinika-154,tibbiyot,Holborn,51.52186,-0.1135
+1064,Dorixona-291,dorixona,Camden Town,51.53495,-0.14094
+1065,Bog'cha-265,bog'cha,Thornton Heath,51.3996,-0.07284
+1066,Dorixona-292,dorixona,New Cross,51.48031,-0.03489
+1067,Dorixona-293,dorixona,Catford,51.43947,-0.02497
+1068,Bog'cha-266,bog'cha,Bromley,51.40332,-0.00125
+1069,Maktab-343,maktab,St John's Wood,51.53646,-0.17396
+1070,Dorixona-294,dorixona,Whitechapel,51.5212,-0.05488
+1071,Poliklinika-155,tibbiyot,North Kensington,51.51909,-0.21583
+1072,Bog'cha-267,bog'cha,Marylebone,51.51874,-0.16808
+1073,Maktab-344,maktab,Stepney,51.51793,-0.04401
+1074,Bog'cha-268,bog'cha,King's Cross,51.54099,-0.12615
+1075,Bog'cha-269,bog'cha,Colliers Wood,51.41431,-0.19358
+1076,Maktab-345,maktab,Penge,51.40024,-0.05537
+1077,Maktab-346,maktab,Pimlico,51.49187,-0.14394
+1078,Bog'cha-270,bog'cha,Elephant and Castle,51.48951,-0.09219
+1079,Dorixona-295,dorixona,Lewisham,51.45902,-0.01304
+1080,Dorixona-296,dorixona,Wembley,51.5501,-0.30286
+1081,Dorixona-297,dorixona,Islington,51.542,-0.09868
+1082,Bog'cha-271,bog'cha,Marylebone,51.51991,-0.16453
+1083,Dorixona-298,dorixona,Mitcham,51.40146,-0.1663
+1084,Maktab-347,maktab,Barnes,51.45503,-0.24982
+1085,Maktab-348,maktab,Wembley,51.56941,-0.29239
+1086,Poliklinika-156,tibbiyot,Bow,51.53268,-0.02023
+1087,Maktab-349,maktab,Lewisham,51.46078,-0.0078
+1088,Bog'cha-272,bog'cha,Streatham,51.41894,-0.14222
+1089,Maktab-350,maktab,Bromley,51.40263,0.03352
+1090,Maktab-351,maktab,Morden,51.4104,-0.19949
+1091,Bog'cha-273,bog'cha,Clapton,51.56713,-0.06222
+1092,Maktab-352,maktab,Greenwich,51.48128,-0.01104
+1093,Bog'cha-274,bog'cha,Southgate,51.62465,-0.16382
+1094,Dorixona-299,dorixona,Elephant and Castle,51.49796,-0.10546
+1095,Maktab-353,maktab,Bromley,51.40404,0.00058
+1096,Maktab-354,maktab,Finchley,51.60153,-0.18858
+1097,Bog'cha-275,bog'cha,Camden Town,51.53493,-0.13843
+1098,Bog'cha-276,bog'cha,Battersea,51.47512,-0.15649
+1099,Maktab-355,maktab,Kingston,51.41902,-0.28064
+1100,Bog'cha-277,bog'cha,Catford,51.45023,-0.02067
+1101,Bog'cha-278,bog'cha,Greenwich,51.47259,-0.00435
+1102,Maktab-356,maktab,Barking,51.53128,0.09002
+1103,Dorixona-300,dorixona,Swiss Cottage,51.54566,-0.17926
+1104,Dorixona-301,dorixona,Putney,51.46261,-0.21392
+1105,Bog'cha-279,bog'cha,Ilford,51.5529,0.06113
+1106,Poliklinika-157,tibbiyot,Holloway,51.54964,-0.11081
+1107,Maktab-357,maktab,Forest Gate,51.54992,0.01796
+1108,Bog'cha-280,bog'cha,Westminster,51.49627,-0.14537
+1109,Bog'cha-281,bog'cha,Ilford,51.5627,0.07194
+1110,Bog'cha-282,bog'cha,Camden Town,51.5336,-0.14414
+1111,Bog'cha-283,bog'cha,Westminster,51.49807,-0.14821
+1112,Poliklinika-158,tibbiyot,Archway,51.56442,-0.13157
+1113,Dorixona-302,dorixona,Bromley,51.40182,0.01786
+1114,Poliklinika-159,tibbiyot,Crouch End,51.58189,-0.13443
+1115,Bog'cha-284,bog'cha,Barnes,51.4622,-0.24284
+1116,Poliklinika-160,tibbiyot,Camden Town,51.53856,-0.14697
+1117,Dorixona-303,dorixona,Shepherd's Bush,51.50842,-0.21214
+1118,Maktab-358,maktab,Mile End,51.52564,-0.03711
+1119,Dorixona-304,dorixona,Tooting,51.42902,-0.16517
+1120,Poliklinika-161,tibbiyot,Kensal Rise,51.53305,-0.21071
+1121,Maktab-359,maktab,King's Cross,51.52987,-0.12789
+1122,Bog'cha-285,bog'cha,Highbury,51.55512,-0.09333
+1123,Poliklinika-162,tibbiyot,Archway,51.56332,-0.12314
+1124,Maktab-360,maktab,Tooting,51.424,-0.16093
+1125,Maktab-361,maktab,Hammersmith,51.48456,-0.23389
+1126,Maktab-362,maktab,East Dulwich,51.46679,-0.07988
+1127,Bog'cha-286,bog'cha,Streatham,51.43915,-0.13259
+1128,Bog'cha-287,bog'cha,Forest Gate,51.54321,0.03326
+1129,Maktab-363,maktab,Marylebone,51.52294,-0.15366
+1130,Bog'cha-288,bog'cha,Finchley,51.59983,-0.19306
+1131,Bog'cha-289,bog'cha,Highbury,51.54498,-0.10105
+1132,Maktab-364,maktab,Soho,51.51241,-0.14645
+1133,Dorixona-305,dorixona,St John's Wood,51.53182,-0.16743
+1134,Maktab-365,maktab,Earl's Court,51.49314,-0.18947
+1135,Bog'cha-290,bog'cha,Waterloo,51.50294,-0.11588
+1136,Maktab-366,maktab,Thornton Heath,51.4037,-0.08468
+1137,Maktab-367,maktab,Kentish Town,51.54648,-0.14137
+1138,Bog'cha-291,bog'cha,Hammersmith,51.49036,-0.22187
+1139,Maktab-368,maktab,Tooting,51.42206,-0.16967
+1140,Maktab-369,maktab,Balham,51.44691,-0.14732
+1141,Poliklinika-163,tibbiyot,St John's Wood,51.53111,-0.17589
+1142,Dorixona-306,dorixona,Dalston,51.55337,-0.07521
+1143,Poliklinika-164,tibbiyot,Canary Wharf,51.50505,-0.02015
+1144,Dorixona-307,dorixona,Chiswick,51.4967,-0.25195
+1145,Maktab-370,maktab,North Kensington,51.52166,-0.20072
+1146,Bog'cha-292,bog'cha,Stepney,51.52296,-0.04845
+1147,Dorixona-308,dorixona,Clapham,51.45716,-0.1317
+1148,Maktab-371,maktab,Vauxhall,51.48507,-0.12769
+1149,Maktab-372,maktab,Kew,51.47445,-0.27371
+1150,Dorixona-309,dorixona,Ilford,51.55947,0.0652
+1151,Maktab-373,maktab,Clapham,51.46417,-0.13359
+1152,Bog'cha-293,bog'cha,Thornton Heath,51.40232,-0.08034
+1153,Dorixona-310,dorixona,Shoreditch,51.525,-0.07546
+1154,Maktab-374,maktab,Hendon,51.58811,-0.22172
+1155,Dorixona-311,dorixona,Cricklewood,51.55408,-0.21955
+1156,Maktab-375,maktab,Thamesmead,51.4961,0.10216
+1157,Bog'cha-294,bog'cha,Clapham,51.46448,-0.13984
+1158,Bog'cha-295,bog'cha,King's Cross,51.53482,-0.11731
+1159,Dorixona-312,dorixona,Leytonstone,51.57015,0.01392
+1160,Dorixona-313,dorixona,Holborn,51.5202,-0.11787
+1161,Maktab-376,maktab,Muswell Hill,51.58533,-0.13778
+1162,Poliklinika-165,tibbiyot,Shoreditch,51.52112,-0.07877
+1163,Bog'cha-296,bog'cha,Camberwell,51.48112,-0.08867
+1164,Maktab-377,maktab,Canning Town,51.51928,0.03032
+1165,Poliklinika-166,tibbiyot,Shoreditch,51.52752,-0.07293
+1166,Maktab-378,maktab,Wood Green,51.60036,-0.11257
+1167,Maktab-379,maktab,Streatham,51.4405,-0.12611
+1168,Maktab-380,maktab,Willesden,51.5475,-0.21458
+1169,Maktab-381,maktab,Holborn,51.51726,-0.11436
+1170,Bog'cha-297,bog'cha,Streatham,51.42537,-0.13687
+1171,Maktab-382,maktab,Bermondsey,51.50095,-0.07063
+1172,Dorixona-314,dorixona,Borough,51.50173,-0.0921
+1173,Dorixona-315,dorixona,Notting Hill,51.50937,-0.19799
+1174,Bog'cha-298,bog'cha,Blackheath,51.46868,0.01165
+1175,Bog'cha-299,bog'cha,Plaistow,51.53983,0.02226
+1176,Maktab-383,maktab,Walthamstow,51.60541,-0.01916
+1177,Maktab-384,maktab,Pimlico,51.48827,-0.1398
+1178,Maktab-385,maktab,Finchley,51.60499,-0.22492
+1179,Poliklinika-167,tibbiyot,Eltham,51.4578,0.03666
+1180,Maktab-386,maktab,Westminster,51.49475,-0.13275
+1181,Maktab-387,maktab,Lewisham,51.46075,-0.02653
+1182,Poliklinika-168,tibbiyot,City of London,51.51637,-0.09536
+1183,Bog'cha-300,bog'cha,Canada Water,51.49957,-0.0449
+1184,Dorixona-316,dorixona,Highbury,51.54579,-0.10318
+1185,Bog'cha-301,bog'cha,Ilford,51.55652,0.06716
+1186,Dorixona-317,dorixona,Wandsworth,51.45557,-0.1946
+1187,Poliklinika-169,tibbiyot,Sydenham,51.4257,-0.04117
+1188,Dorixona-318,dorixona,Dalston,51.55073,-0.0748
+1189,Poliklinika-170,tibbiyot,Marylebone,51.51583,-0.15794
+1190,Maktab-388,maktab,Kentish Town,51.55645,-0.15301
+1191,Maktab-389,maktab,Finchley,51.59625,-0.19067
+1192,Bog'cha-302,bog'cha,Twickenham,51.43213,-0.31182
+1193,Bog'cha-303,bog'cha,Islington,51.52873,-0.10775
+1194,Maktab-390,maktab,Kensington,51.49889,-0.18966
+1195,Bog'cha-304,bog'cha,Knightsbridge,51.50386,-0.15163
+1196,Poliklinika-171,tibbiyot,Stoke Newington,51.55769,-0.07872
+1197,Dorixona-319,dorixona,Fulham,51.48201,-0.19742
+1198,Dorixona-320,dorixona,Camberwell,51.47603,-0.08654
+1199,Dorixona-321,dorixona,Waterloo,51.50411,-0.10905
+1200,Maktab-391,maktab,Forest Gate,51.55654,0.04068
+1201,Poliklinika-172,tibbiyot,Norbury,51.41482,-0.13991
+1202,Maktab-392,maktab,Hackney,51.55059,-0.04309
+1203,Poliklinika-173,tibbiyot,Islington,51.54036,-0.10912
+1204,Maktab-393,maktab,Muswell Hill,51.60136,-0.14471
+1205,Bog'cha-305,bog'cha,Wembley,51.56672,-0.305
+1206,Dorixona-322,dorixona,Canada Water,51.49439,-0.04715
+1207,Bog'cha-306,bog'cha,Balham,51.43884,-0.15793
+1208,Bog'cha-307,bog'cha,Plaistow,51.52961,0.02493
+1209,Dorixona-323,dorixona,Lewisham,51.4621,-0.02038
+1210,Dorixona-324,dorixona,Neasden,51.5569,-0.25063
+1211,Bog'cha-308,bog'cha,Earlsfield,51.44342,-0.18215
+1212,Maktab-394,maktab,Holloway,51.55369,-0.12317
+1213,Bog'cha-309,bog'cha,Harlesden,51.53525,-0.2542
+1214,Dorixona-325,dorixona,Kensington,51.50071,-0.18596
+1215,Maktab-395,maktab,Bow,51.52536,-0.00956
+1216,Shifoxona-14,tibbiyot,Harlesden,51.53237,-0.25879
+1217,Dorixona-326,dorixona,Balham,51.44479,-0.14843
+1218,Maktab-396,maktab,Canning Town,51.52123,0.019
+1219,Maktab-397,maktab,Beckenham,51.39126,-0.03949
+1220,Maktab-398,maktab,Ealing,51.50498,-0.29969
+1221,Dorixona-327,dorixona,Kensington,51.50504,-0.18956
+1222,Dorixona-328,dorixona,Wandsworth,51.46084,-0.1923
+1223,Maktab-399,maktab,Walthamstow,51.60367,-0.01694
+1224,Dorixona-329,dorixona,Balham,51.44169,-0.146
+1225,Maktab-400,maktab,Wimbledon,51.42109,-0.19499
+1226,Dorixona-330,dorixona,Westminster,51.49831,-0.13734
+1227,Maktab-401,maktab,Wanstead,51.58023,0.04633
+1228,Dorixona-331,dorixona,Edmonton,51.61124,-0.0684
+1229,Poliklinika-174,tibbiyot,Woolwich,51.47629,0.06941
+1230,Poliklinika-175,tibbiyot,Wood Green,51.6022,-0.10794
+1231,Maktab-402,maktab,Sydenham,51.42408,-0.0633
+1232,Bog'cha-310,bog'cha,Bloomsbury,51.52679,-0.12584
+1233,Bog'cha-311,bog'cha,Marylebone,51.52302,-0.17041
+1234,Dorixona-332,dorixona,Kentish Town,51.54933,-0.1423
+1235,Dorixona-333,dorixona,City of London,51.51919,-0.09256
+1236,Bog'cha-312,bog'cha,Wimbledon,51.4292,-0.20498
+1237,Maktab-403,maktab,Shoreditch,51.52474,-0.08634
+1238,Bog'cha-313,bog'cha,Walthamstow,51.59501,-0.01906
+1239,Poliklinika-176,tibbiyot,Earl's Court,51.49586,-0.19595
+1240,Dorixona-334,dorixona,South Kensington,51.49745,-0.18137
+1241,Maktab-404,maktab,Forest Gate,51.54604,0.02555
+1242,Poliklinika-177,tibbiyot,Beckton,51.51116,0.06146
+1243,Maktab-405,maktab,South Kensington,51.49464,-0.18175
+1244,Maktab-406,maktab,Fulham,51.47939,-0.19513
+1245,Bog'cha-314,bog'cha,Canning Town,51.50905,0.01068
+1246,Bog'cha-315,bog'cha,Forest Gate,51.54624,0.02913
+1247,Maktab-407,maktab,Shoreditch,51.52338,-0.08316
+1248,Bog'cha-316,bog'cha,Swiss Cottage,51.54152,-0.16646
+1249,Dorixona-335,dorixona,Plaistow,51.52686,0.01478
+1250,Dorixona-336,dorixona,Wapping,51.51189,-0.05942
+1251,Maktab-408,maktab,North Kensington,51.52552,-0.20748
+1252,Dorixona-337,dorixona,Leytonstone,51.56586,0.0072
+1253,Dorixona-338,dorixona,East Finchley,51.58635,-0.17911
+1254,Maktab-409,maktab,Harlesden,51.5364,-0.26945
+1255,Poliklinika-178,tibbiyot,Streatham,51.43049,-0.13267
+1256,Dorixona-339,dorixona,Ealing,51.51551,-0.30685
+1257,Poliklinika-179,tibbiyot,Bermondsey,51.50346,-0.07736
+1258,Maktab-410,maktab,Brentford,51.48906,-0.30711
+1259,Maktab-411,maktab,Vauxhall,51.48479,-0.12936
+1260,Poliklinika-180,tibbiyot,Hackney,51.55146,-0.06124
+1261,Dorixona-340,dorixona,Islington,51.53736,-0.1056
+1262,Bog'cha-317,bog'cha,Battersea,51.46035,-0.16437
+1263,Dorixona-341,dorixona,Stoke Newington,51.57078,-0.06458
+1264,Poliklinika-181,tibbiyot,Ilford,51.55387,0.05035
+1265,Poliklinika-182,tibbiyot,Hackney,51.5467,-0.05402
+1266,Bog'cha-318,bog'cha,Highbury,51.54891,-0.09194
+1267,Dorixona-342,dorixona,Stoke Newington,51.55611,-0.08095
+1268,Shifoxona-15,tibbiyot,Chelsea,51.48407,-0.18156
+1269,Poliklinika-183,tibbiyot,Mitcham,51.40581,-0.17097
+1270,Maktab-412,maktab,South Kensington,51.49402,-0.16694
+1271,Bog'cha-319,bog'cha,Wanstead,51.57324,0.01876
+1272,Dorixona-343,dorixona,Elephant and Castle,51.49716,-0.10659
+1273,Dorixona-344,dorixona,Mortlake,51.46455,-0.26373
+1274,Maktab-413,maktab,King's Cross,51.53179,-0.12911
+1275,Dorixona-345,dorixona,Plaistow,51.53211,0.01792
+1276,Maktab-414,maktab,Hammersmith,51.49834,-0.21981
+1277,Bog'cha-320,bog'cha,Richmond,51.462,-0.2988
+1278,Dorixona-346,dorixona,Holborn,51.5184,-0.10706
+1279,Bog'cha-321,bog'cha,New Malden,51.39689,-0.2432
+1280,Poliklinika-184,tibbiyot,Morden,51.40125,-0.19944
+1281,Dorixona-347,dorixona,City of London,51.51678,-0.09258
+1282,Maktab-415,maktab,Tottenham,51.59696,-0.04479
+1283,Maktab-416,maktab,Stockwell,51.4729,-0.12327
+1284,Dorixona-348,dorixona,Kensal Rise,51.53853,-0.22138
+1285,Maktab-417,maktab,Wanstead,51.58069,0.03059
+1286,Dorixona-349,dorixona,Whitechapel,51.51925,-0.07155
+1287,Bog'cha-322,bog'cha,Chelsea,51.48875,-0.15362
+1288,Poliklinika-185,tibbiyot,Stoke Newington,51.56597,-0.06895
+1289,Bog'cha-323,bog'cha,Maida Vale,51.52497,-0.17647
+1290,Dorixona-350,dorixona,Elephant and Castle,51.49433,-0.09873
+1291,Poliklinika-186,tibbiyot,Ealing,51.51375,-0.29935
+1292,Maktab-418,maktab,Thornton Heath,51.41031,-0.09692
+1293,Bog'cha-324,bog'cha,Brentford,51.48374,-0.321
+1294,Maktab-419,maktab,Notting Hill,51.50702,-0.19253
+1295,Dorixona-351,dorixona,Morden,51.40037,-0.19839
+1296,Dorixona-352,dorixona,Chiswick,51.49348,-0.25659
+1297,Dorixona-353,dorixona,Kentish Town,51.55172,-0.14619
+1298,Poliklinika-187,tibbiyot,Fulham,51.48231,-0.19865
+1299,Dorixona-354,dorixona,East Dulwich,51.45764,-0.0781
+1300,Bog'cha-325,bog'cha,Woolwich,51.49351,0.07543
+1301,Dorixona-355,dorixona,Canning Town,51.51421,0.00203
+1302,Bog'cha-326,bog'cha,Edmonton,51.62135,-0.08354
+1303,Dorixona-356,dorixona,Canning Town,51.51301,0.01335
+1304,Bog'cha-327,bog'cha,Brentford,51.48955,-0.32183
+1305,Bog'cha-328,bog'cha,Peckham,51.48652,-0.074
+1306,Maktab-420,maktab,Harlesden,51.52455,-0.24203
+1307,Maktab-421,maktab,Peckham,51.4738,-0.05545
+1308,Maktab-422,maktab,Marylebone,51.52528,-0.16324
+1309,Dorixona-357,dorixona,Harlesden,51.54298,-0.26392
+1310,Maktab-423,maktab,Marylebone,51.51811,-0.15915
+1311,Maktab-424,maktab,Shepherd's Bush,51.50352,-0.22046
+1312,Bog'cha-329,bog'cha,Camden Town,51.54065,-0.14571
+1313,Bog'cha-330,bog'cha,Canning Town,51.5209,-0.00625
+1314,Dorixona-358,dorixona,Bromley,51.4058,0.013
+1315,Maktab-425,maktab,Islington,51.54069,-0.10831
+1316,Bog'cha-331,bog'cha,East Dulwich,51.46876,-0.07818
+1317,Maktab-426,maktab,Ilford,51.57223,0.09646
+1318,Maktab-427,maktab,Sydenham,51.42132,-0.04491
+1319,Maktab-428,maktab,Ealing,51.51733,-0.30556
+1320,Maktab-429,maktab,Eltham,51.46429,0.06854
+1321,Dorixona-359,dorixona,Knightsbridge,51.49819,-0.16626
+1322,Poliklinika-188,tibbiyot,Wood Green,51.59087,-0.11456
+1323,Maktab-430,maktab,Dalston,51.54431,-0.08377
+1324,Bog'cha-332,bog'cha,Canary Wharf,51.49881,-0.0162
+1325,Maktab-431,maktab,Putney,51.45817,-0.22965
+1326,Dorixona-360,dorixona,Eltham,51.45306,0.0536
+1327,Bog'cha-333,bog'cha,Peckham,51.48217,-0.07027
+1328,Dorixona-361,dorixona,Tooting,51.43174,-0.17805
+1329,Dorixona-362,dorixona,Muswell Hill,51.58866,-0.13711
+1330,Maktab-432,maktab,Earl's Court,51.49254,-0.1854
+1331,Maktab-433,maktab,Soho,51.52208,-0.14489
+1332,Maktab-434,maktab,Kensal Rise,51.53633,-0.20365
+1333,Maktab-435,maktab,Mortlake,51.4787,-0.26142
+1334,Maktab-436,maktab,Highbury,51.54347,-0.11127
+1335,Bog'cha-334,bog'cha,Vauxhall,51.48143,-0.13325
+1336,Bog'cha-335,bog'cha,Swiss Cottage,51.5454,-0.16717
+1337,Maktab-437,maktab,Highbury,51.54267,-0.09121
+1338,Poliklinika-189,tibbiyot,Brixton,51.46017,-0.1166
+1339,Maktab-438,maktab,Kentish Town,51.54497,-0.13888
+1340,Dorixona-363,dorixona,Westminster,51.49596,-0.14005
+1341,Dorixona-364,dorixona,Dalston,51.54478,-0.07896
+1342,Bog'cha-336,bog'cha,Eltham,51.4277,0.09347
+1343,Maktab-439,maktab,Crouch End,51.58515,-0.12742
+1344,Bog'cha-337,bog'cha,Greenwich,51.49258,-0.02076
+1345,Bog'cha-338,bog'cha,Crouch End,51.57748,-0.13644
+1346,Bog'cha-339,bog'cha,King's Cross,51.52933,-0.13528
+1347,Dorixona-365,dorixona,Holborn,51.52039,-0.10984
+1348,Dorixona-366,dorixona,Battersea,51.4706,-0.16709
+1349,Maktab-440,maktab,Holborn,51.51904,-0.11239
+1350,Maktab-441,maktab,Vauxhall,51.49068,-0.11848
+1351,Poliklinika-190,tibbiyot,Shepherd's Bush,51.50112,-0.21747
+1352,Bog'cha-340,bog'cha,Acton,51.51033,-0.25107
+1353,Bog'cha-341,bog'cha,Hampstead,51.55055,-0.18484
+1354,Bog'cha-342,bog'cha,Lewisham,51.46031,-0.01187
+1355,Bog'cha-343,bog'cha,Canning Town,51.51028,0.01314
+1356,Dorixona-367,dorixona,Wood Green,51.59978,-0.11524
+1357,Maktab-442,maktab,Bloomsbury,51.52226,-0.13165
+1358,Dorixona-368,dorixona,Archway,51.55889,-0.12818
+1359,Dorixona-369,dorixona,Bow,51.52797,-0.022
+1360,Bog'cha-344,bog'cha,Crystal Palace,51.41231,-0.07792
+1361,Bog'cha-345,bog'cha,Islington,51.53955,-0.09915
+1362,Bog'cha-346,bog'cha,King's Cross,51.53576,-0.12905
+1363,Poliklinika-191,tibbiyot,King's Cross,51.53562,-0.12781
+1364,Dorixona-370,dorixona,Covent Garden,51.51478,-0.1245
+1365,Dorixona-371,dorixona,Ealing,51.5121,-0.29569
+1366,Bog'cha-347,bog'cha,Marylebone,51.5228,-0.16566
+1367,Poliklinika-192,tibbiyot,East Dulwich,51.46383,-0.08357
+1368,Poliklinika-193,tibbiyot,Soho,51.51818,-0.13438
+1369,Dorixona-372,dorixona,Willesden,51.5445,-0.22454
+1370,Bog'cha-348,bog'cha,Islington,51.53482,-0.09392
+1371,Bog'cha-349,bog'cha,Camberwell,51.47829,-0.10334
+1372,Dorixona-373,dorixona,Borough,51.49948,-0.08879
+1373,Poliklinika-194,tibbiyot,Leytonstone,51.56922,-0.00098
+1374,Dorixona-374,dorixona,Dalston,51.54147,-0.0804
+1375,Maktab-443,maktab,Chiswick,51.4933,-0.24194
+1376,Maktab-444,maktab,Vauxhall,51.48018,-0.12533
+1377,Maktab-445,maktab,Bow,51.51885,-0.01578
+1378,Maktab-446,maktab,Tottenham,51.57682,-0.08344
+1379,Poliklinika-195,tibbiyot,Wembley,51.5491,-0.28159
+1380,Bog'cha-350,bog'cha,Islington,51.53586,-0.10694
+1381,Maktab-447,maktab,Camden Town,51.53869,-0.15751
+1382,Poliklinika-196,tibbiyot,Highbury,51.54677,-0.09527
+1383,Poliklinika-197,tibbiyot,Stockwell,51.47357,-0.13145
+1384,Maktab-448,maktab,Vauxhall,51.49167,-0.11655
+1385,Dorixona-375,dorixona,Paddington,51.51574,-0.1829
+1386,Dorixona-376,dorixona,Fulham,51.48478,-0.19263
+1387,Dorixona-377,dorixona,Edmonton,51.6059,-0.05849
+1388,Dorixona-378,dorixona,Wapping,51.50886,-0.06235
+1389,Maktab-449,maktab,Limehouse,51.51067,-0.03573
+1390,Dorixona-379,dorixona,Greenwich,51.48143,-0.00395
+1391,Poliklinika-198,tibbiyot,Clapham,51.45731,-0.13009
+1392,Shifoxona-16,tibbiyot,Woolwich,51.47858,0.05664
+1393,Maktab-450,maktab,Bethnal Green,51.53128,-0.05213
+1394,Bog'cha-351,bog'cha,Walthamstow,51.57634,-0.00891
+1395,Bog'cha-352,bog'cha,Forest Hill,51.45396,-0.04808
+1396,Poliklinika-199,tibbiyot,Battersea,51.46164,-0.15983
+1397,Dorixona-380,dorixona,Catford,51.44101,-0.02058
+1398,Bog'cha-353,bog'cha,Dalston,51.53857,-0.08617
+1399,Dorixona-381,dorixona,Soho,51.51392,-0.13783
+1400,Dorixona-382,dorixona,Putney,51.46526,-0.21802
+1401,Maktab-451,maktab,Highgate,51.57271,-0.15375
+1402,Dorixona-383,dorixona,Shoreditch,51.52344,-0.08533
+1403,Bog'cha-354,bog'cha,Brixton,51.46634,-0.11376
+1404,Maktab-452,maktab,Marylebone,51.52604,-0.14545
+1405,Maktab-453,maktab,Shoreditch,51.53033,-0.09106
+1406,Bog'cha-355,bog'cha,Neasden,51.54706,-0.25342
+1407,Poliklinika-200,tibbiyot,Chiswick,51.49301,-0.25556
+1408,Maktab-454,maktab,Hackney,51.5407,-0.052
+1409,Maktab-455,maktab,Camberwell,51.47118,-0.09955
+1410,Dorixona-384,dorixona,Westminster,51.49394,-0.14216
+1411,Maktab-456,maktab,Westminster,51.49675,-0.14563
+1412,Bog'cha-356,bog'cha,Limehouse,51.51423,-0.03045
+1413,Poliklinika-201,tibbiyot,Archway,51.56279,-0.14612
+1414,Bog'cha-357,bog'cha,Lee,51.45349,-0.00063
+1415,Bog'cha-358,bog'cha,Wanstead,51.57589,0.02062
+1416,Maktab-457,maktab,Paddington,51.51309,-0.18472
+1417,Maktab-458,maktab,Holloway,51.55417,-0.10716
+1418,Maktab-459,maktab,Soho,51.51832,-0.14706
+1419,Dorixona-385,dorixona,Covent Garden,51.50616,-0.13144
+1420,Poliklinika-202,tibbiyot,Eltham,51.45585,0.05311
+1421,Bog'cha-359,bog'cha,Kentish Town,51.5455,-0.1288
+1422,Dorixona-386,dorixona,Shepherd's Bush,51.50381,-0.21201
+1423,Maktab-460,maktab,Mile End,51.52504,-0.03872
+1424,Maktab-461,maktab,Camden Town,51.54108,-0.13768
+1425,Bog'cha-360,bog'cha,Streatham,51.42611,-0.13698
+1426,Poliklinika-203,tibbiyot,Crystal Palace,51.41879,-0.07956
+1427,Dorixona-387,dorixona,Crouch End,51.58014,-0.1282
+1428,Maktab-462,maktab,Hackney,51.54689,-0.04883
+1429,Maktab-463,maktab,Barnes,51.46944,-0.22878
+1430,Dorixona-388,dorixona,Blackheath,51.46061,0.00695
+1431,Bog'cha-361,bog'cha,Notting Hill,51.50523,-0.19501
+1432,Dorixona-389,dorixona,Kensington,51.49782,-0.18329
+1433,Bog'cha-362,bog'cha,Neasden,51.55984,-0.25043
+1434,Poliklinika-204,tibbiyot,Plumstead,51.4856,0.07685
+1435,Bog'cha-363,bog'cha,Southfields,51.45226,-0.20272
+1436,Maktab-464,maktab,Harlesden,51.5359,-0.24835
+1437,Bog'cha-364,bog'cha,Camden Town,51.54179,-0.14677
+1438,Maktab-465,maktab,Kentish Town,51.5544,-0.13953
+1439,Maktab-466,maktab,Ilford,51.57141,0.08081
+1440,Maktab-467,maktab,Crouch End,51.57342,-0.12815
+1441,Dorixona-390,dorixona,Mitcham,51.39938,-0.16123
+1442,Bog'cha-365,bog'cha,Shoreditch,51.52651,-0.08312
+1443,Maktab-468,maktab,Kilburn,51.54484,-0.19795
+1444,Dorixona-391,dorixona,Clapton,51.55869,-0.05959
+1445,Bog'cha-366,bog'cha,Maida Vale,51.52375,-0.18601
+1446,Bog'cha-367,bog'cha,Stockwell,51.47123,-0.11371
+1447,Poliklinika-205,tibbiyot,East Finchley,51.58926,-0.16287
+1448,Maktab-469,maktab,Knightsbridge,51.50176,-0.15959
+1449,Dorixona-392,dorixona,Willesden,51.54292,-0.2232
+1450,Dorixona-393,dorixona,Waterloo,51.50329,-0.11555
+1451,Maktab-470,maktab,Hendon,51.58329,-0.2721
+1452,Dorixona-394,dorixona,Acton,51.50415,-0.26875
+1453,Dorixona-395,dorixona,Borough,51.50316,-0.0965
+1454,Dorixona-396,dorixona,Covent Garden,51.51308,-0.1244
+1455,Maktab-471,maktab,Shoreditch,51.52439,-0.09126
+1456,Dorixona-397,dorixona,King's Cross,51.53044,-0.12988
+1457,Bog'cha-368,bog'cha,Kilburn,51.54238,-0.20086
+1458,Maktab-472,maktab,Bromley,51.41747,0.00166
+1459,Maktab-473,maktab,Stoke Newington,51.56033,-0.07665
+1460,Maktab-474,maktab,Earlsfield,51.44324,-0.17414
+1461,Maktab-475,maktab,Woolwich,51.49393,0.05905
+1462,Maktab-476,maktab,Kentish Town,51.54928,-0.14533
+1463,Maktab-477,maktab,Woolwich,51.48558,0.05384
+1464,Poliklinika-206,tibbiyot,Blackheath,51.46407,0.02148
+1465,Dorixona-398,dorixona,Morden,51.40701,-0.20407
+1466,Poliklinika-207,tibbiyot,Covent Garden,51.51294,-0.1187
+1467,Poliklinika-208,tibbiyot,Tottenham,51.59207,-0.08493
+1468,Bog'cha-369,bog'cha,Camden Town,51.53922,-0.13281
+1469,Bog'cha-370,bog'cha,Barnes,51.4626,-0.24281
+1470,Dorixona-399,dorixona,Leyton,51.55593,-0.00486
+1471,Poliklinika-209,tibbiyot,South Kensington,51.49402,-0.17434
+1472,Dorixona-400,dorixona,Leytonstone,51.5687,0.00616
+1473,Poliklinika-210,tibbiyot,West Norwood,51.43489,-0.10194
+1474,Dorixona-401,dorixona,Mile End,51.52616,-0.03082
+1475,Maktab-478,maktab,Palmers Green,51.62431,-0.11195
+1476,Bog'cha-371,bog'cha,Camberwell,51.47542,-0.09371
+1477,Dorixona-402,dorixona,Brixton,51.46717,-0.11262
+1478,Dorixona-403,dorixona,Mile End,51.52582,-0.03157
+1479,Dorixona-404,dorixona,East Finchley,51.58583,-0.16653
+1480,Dorixona-405,dorixona,Canada Water,51.501,-0.04448
+1481,Dorixona-406,dorixona,Kensington,51.49786,-0.19425
+1482,Poliklinika-211,tibbiyot,Greenwich,51.48067,-0.00766
+1483,Maktab-479,maktab,Greenwich,51.48687,0.00498
+1484,Maktab-480,maktab,Blackheath,51.47578,0.01698
+1485,Dorixona-407,dorixona,Wood Green,51.59703,-0.11037
+1486,Dorixona-408,dorixona,St John's Wood,51.5366,-0.17924
+1487,Poliklinika-212,tibbiyot,Stepney,51.52316,-0.04789
+1488,Poliklinika-213,tibbiyot,Palmers Green,51.60895,-0.0996
+1489,Bog'cha-372,bog'cha,Peckham,51.47692,-0.06812
+1490,Bog'cha-373,bog'cha,New Cross,51.47732,-0.04404
+1491,Bog'cha-374,bog'cha,Soho,51.51765,-0.13508
+1492,Maktab-481,maktab,Highbury,51.54956,-0.09513
+1493,Maktab-482,maktab,Borough,51.50378,-0.08278
+1494,Bog'cha-375,bog'cha,New Cross,51.47201,-0.04423
+1495,Bog'cha-376,bog'cha,Kensal Rise,51.54133,-0.22262
+1496,Dorixona-409,dorixona,Hendon,51.58378,-0.22281
+1497,Maktab-483,maktab,Fulham,51.47843,-0.19544
+1498,Poliklinika-214,tibbiyot,Mile End,51.52727,-0.04255
+1499,Maktab-484,maktab,Bethnal Green,51.53029,-0.05425
+1500,Dorixona-410,dorixona,Vauxhall,51.48329,-0.11379
+1501,Poliklinika-215,tibbiyot,Colliers Wood,51.41878,-0.16662
+1502,Dorixona-411,dorixona,Wood Green,51.5984,-0.10855
+1503,Maktab-485,maktab,Kentish Town,51.54607,-0.14489
+1504,Bog'cha-377,bog'cha,Pimlico,51.48951,-0.1406
+1505,Bog'cha-378,bog'cha,Kensal Rise,51.52878,-0.22347
+1506,Maktab-486,maktab,Walthamstow,51.57014,-0.02937
+1507,Dorixona-412,dorixona,Whitechapel,51.5184,-0.05471
+1508,Maktab-487,maktab,Islington,51.53639,-0.1044
+1509,Maktab-488,maktab,Earl's Court,51.49116,-0.18995
+1510,Dorixona-413,dorixona,Tooting,51.42934,-0.1701
+1511,Maktab-489,maktab,City of London,51.51811,-0.10201
+1512,Bog'cha-379,bog'cha,Kingston,51.40806,-0.30526
+1513,Poliklinika-216,tibbiyot,Dalston,51.54175,-0.08791
+1514,Maktab-490,maktab,Stratford,51.53837,-0.01412
+1515,Dorixona-414,dorixona,South Kensington,51.48949,-0.17774
+1516,Dorixona-415,dorixona,Walthamstow,51.58642,-0.02154
+1517,Bog'cha-380,bog'cha,Hackney Wick,51.54155,-0.01954
+1518,Dorixona-416,dorixona,Shoreditch,51.52902,-0.07134
+1519,Maktab-491,maktab,Kilburn,51.55432,-0.19464
+1520,Dorixona-417,dorixona,Hendon,51.5838,-0.22543
+1521,Maktab-492,maktab,Acton,51.51892,-0.26758
+1522,Bog'cha-381,bog'cha,Peckham,51.47796,-0.05931
+1523,Poliklinika-217,tibbiyot,Catford,51.44125,-0.00669
+1524,Maktab-493,maktab,Highbury,51.54379,-0.11566
+1525,Dorixona-418,dorixona,Earlsfield,51.4438,-0.1878
+1526,Bog'cha-382,bog'cha,South Kensington,51.49606,-0.1704
+1527,Maktab-494,maktab,Beckton,51.51421,0.04453
+1528,Maktab-495,maktab,Balham,51.44132,-0.14716
+1529,Dorixona-419,dorixona,Fulham,51.47822,-0.19588
+1530,Dorixona-420,dorixona,Bloomsbury,51.51965,-0.13095
+1531,Dorixona-421,dorixona,New Cross,51.47593,-0.03433
+1532,Dorixona-422,dorixona,Walthamstow,51.58756,-0.01455
+1533,Maktab-496,maktab,Brixton,51.46068,-0.11055
+1534,Dorixona-423,dorixona,Camden Town,51.53559,-0.13925
+1535,Poliklinika-218,tibbiyot,Wapping,51.51148,-0.06561
+1536,Dorixona-424,dorixona,Thornton Heath,51.39985,-0.0935
+1537,Dorixona-425,dorixona,Dalston,51.54604,-0.06766
+1538,Bog'cha-383,bog'cha,Deptford,51.48811,-0.03465
+1539,Poliklinika-219,tibbiyot,Hendon,51.58441,-0.23204
+1540,Bog'cha-384,bog'cha,Soho,51.50759,-0.14093
+1541,Poliklinika-220,tibbiyot,Canning Town,51.51631,0.0033
+1542,Dorixona-426,dorixona,Shoreditch,51.52356,-0.08809
+1543,Maktab-497,maktab,New Malden,51.41513,-0.24564
+1544,Bog'cha-385,bog'cha,Stockwell,51.47515,-0.11899
+1545,Bog'cha-386,bog'cha,Kingston,51.40506,-0.29976
+1546,Maktab-498,maktab,Charlton,51.47899,0.03429
+1547,Poliklinika-221,tibbiyot,Stratford,51.54755,0.00377
+1548,Maktab-499,maktab,Wembley,51.55464,-0.29818
+1549,Shifoxona-17,tibbiyot,Paddington,51.51653,-0.17205
+1550,Dorixona-427,dorixona,Wimbledon,51.42342,-0.21955
+1551,Poliklinika-222,tibbiyot,Swiss Cottage,51.54758,-0.18285
+1552,Poliklinika-223,tibbiyot,Chiswick,51.49927,-0.26232
+1553,Dorixona-428,dorixona,Westminster,51.49699,-0.13066
+1554,Dorixona-429,dorixona,New Cross,51.47523,-0.04054
+1555,Maktab-500,maktab,Muswell Hill,51.59478,-0.15403
+1556,Dorixona-430,dorixona,Catford,51.44455,-0.02269
+1557,Dorixona-431,dorixona,Hammersmith,51.49718,-0.22047
+1558,Dorixona-432,dorixona,West Norwood,51.42605,-0.09577
+1559,Maktab-501,maktab,Peckham,51.47477,-0.07254
+1560,Maktab-502,maktab,Finchley,51.60737,-0.2174
+1561,Maktab-503,maktab,Waterloo,51.50545,-0.11563
+1562,Dorixona-433,dorixona,Deptford,51.47931,-0.02173
+1563,Bog'cha-387,bog'cha,Chelsea,51.48761,-0.15169
+1564,Maktab-504,maktab,Stepney,51.52197,-0.04561
+1565,Poliklinika-224,tibbiyot,Hackney Wick,51.5393,-0.01813
+1566,Dorixona-434,dorixona,Soho,51.51399,-0.14139
+1567,Maktab-505,maktab,Camberwell,51.47431,-0.08883
+1568,Poliklinika-225,tibbiyot,Highgate,51.57103,-0.14756
+1569,Dorixona-435,dorixona,Brixton,51.46128,-0.10987
+1570,Dorixona-436,dorixona,East Dulwich,51.46109,-0.08032
+1571,Bog'cha-388,bog'cha,Wandsworth,51.45,-0.19042
+1572,Dorixona-437,dorixona,Hackney Wick,51.54167,-0.02399
+1573,Dorixona-438,dorixona,Beckton,51.51308,0.05662
+1574,Bog'cha-389,bog'cha,Vauxhall,51.48508,-0.12493
+1575,Dorixona-439,dorixona,Finsbury Park,51.56085,-0.1118
+1576,Dorixona-440,dorixona,Deptford,51.47789,-0.0236
+1577,Maktab-506,maktab,Kensal Rise,51.53231,-0.21658
+1578,Dorixona-441,dorixona,Earlsfield,51.44816,-0.19154
+1579,Maktab-507,maktab,New Cross,51.47961,-0.04687
+1580,Poliklinika-226,tibbiyot,Covent Garden,51.50652,-0.12695
+1581,Bog'cha-390,bog'cha,Herne Hill,51.44435,-0.09621
+1582,Bog'cha-391,bog'cha,Fulham,51.4751,-0.20264
+1583,Dorixona-442,dorixona,Camden Town,51.54219,-0.14868
+1584,Bog'cha-392,bog'cha,Forest Hill,51.43528,-0.06929
+1585,Maktab-508,maktab,Westminster,51.49515,-0.14078
+1586,Poliklinika-227,tibbiyot,Deptford,51.47181,-0.0281
+1587,Dorixona-443,dorixona,Kentish Town,51.54664,-0.13916
+1588,Dorixona-444,dorixona,Bow,51.53279,-0.03016
+1589,Bog'cha-393,bog'cha,Holborn,51.52432,-0.10689
+1590,Bog'cha-394,bog'cha,Fulham,51.48546,-0.20439
+1591,Dorixona-445,dorixona,Soho,51.51106,-0.13212
+1592,Maktab-509,maktab,Islington,51.5348,-0.0975
+1593,Dorixona-446,dorixona,Beckton,51.52276,0.08062
+1594,Dorixona-447,dorixona,Maida Vale,51.52742,-0.18288
+1595,Maktab-510,maktab,Hammersmith,51.5,-0.23111
+1596,Poliklinika-228,tibbiyot,Hammersmith,51.48807,-0.22425
+1597,Poliklinika-229,tibbiyot,Islington,51.53944,-0.10814
+1598,Poliklinika-230,tibbiyot,Stepney,51.5151,-0.04953
+1599,Bog'cha-395,bog'cha,Muswell Hill,51.59993,-0.13927
+1600,Maktab-511,maktab,New Malden,51.41869,-0.26459
+1601,Maktab-512,maktab,Wanstead,51.57668,0.0405
+1602,Poliklinika-231,tibbiyot,Balham,51.44675,-0.15768
+1603,Bog'cha-396,bog'cha,East Dulwich,51.46541,-0.08128
+1604,Bog'cha-397,bog'cha,Bethnal Green,51.52225,-0.05339
+1605,Dorixona-448,dorixona,Stratford,51.5372,-0.00206
+1606,Poliklinika-232,tibbiyot,Penge,51.41034,-0.05415
+1607,Maktab-513,maktab,Canada Water,51.50284,-0.04039
+1608,Bog'cha-398,bog'cha,Crouch End,51.58059,-0.12397
+1609,Poliklinika-233,tibbiyot,Knightsbridge,51.50067,-0.15117
+1610,Maktab-514,maktab,Chiswick,51.49665,-0.2652
+1611,Maktab-515,maktab,Morden,51.39643,-0.1854
+1612,Poliklinika-234,tibbiyot,Dalston,51.54108,-0.06803
+1613,Shifoxona-18,tibbiyot,North Kensington,51.51714,-0.23391
+1614,Dorixona-449,dorixona,Lewisham,51.46259,-0.02014
+1615,Maktab-516,maktab,Bloomsbury,51.52398,-0.13186
+1616,Bog'cha-399,bog'cha,Deptford,51.47229,-0.02623
+1617,Maktab-517,maktab,Plumstead,51.49828,0.09302
+1618,Maktab-518,maktab,Waterloo,51.50341,-0.10789
+1619,Maktab-519,maktab,Eltham,51.44171,0.07461
+1620,Bog'cha-400,bog'cha,Kennington,51.48539,-0.09345
+1621,Dorixona-450,dorixona,Chelsea,51.48752,-0.17042
+1622,Dorixona-451,dorixona,Shoreditch,51.52769,-0.06751
+1623,Maktab-520,maktab,Lee,51.44821,0.01175
+1624,Dorixona-452,dorixona,Stoke Newington,51.56292,-0.07771
+1625,Maktab-521,maktab,Finchley,51.5999,-0.1787
+1626,Dorixona-453,dorixona,North Kensington,51.51632,-0.21304
+1627,Maktab-522,maktab,Marylebone,51.52354,-0.15039
+1628,Dorixona-454,dorixona,Kensal Rise,51.53168,-0.21706
+1629,Dorixona-455,dorixona,North Kensington,51.51686,-0.20804
+1630,Maktab-523,maktab,Leyton,51.55928,0.00454
+1631,Bog'cha-401,bog'cha,Lee,51.45147,0.02208
+1632,Maktab-524,maktab,Streatham,51.42318,-0.14796
+1633,Dorixona-456,dorixona,Stepney,51.51901,-0.0378
+1634,Bog'cha-402,bog'cha,Stepney,51.52091,-0.04352
+1635,Maktab-525,maktab,Vauxhall,51.49298,-0.11982
+1636,Dorixona-457,dorixona,Highgate,51.57123,-0.14188
+1637,Maktab-526,maktab,West Norwood,51.42633,-0.09963
+1638,Bog'cha-403,bog'cha,Colliers Wood,51.41839,-0.18873
+1639,Poliklinika-235,tibbiyot,Waterloo,51.498,-0.10858
+1640,Bog'cha-404,bog'cha,Colliers Wood,51.4257,-0.18524
+1641,Poliklinika-236,tibbiyot,Shoreditch,51.52533,-0.08257
+1642,Poliklinika-237,tibbiyot,Islington,51.54019,-0.11338
+1643,Bog'cha-405,bog'cha,Islington,51.53581,-0.09707
+1644,Bog'cha-406,bog'cha,Catford,51.4536,-0.02187
+1645,Bog'cha-407,bog'cha,Chiswick,51.49165,-0.26261
+1646,Maktab-527,maktab,Wandsworth,51.45425,-0.17785
+1647,Poliklinika-238,tibbiyot,Golders Green,51.57277,-0.19031
+1648,Poliklinika-239,tibbiyot,Bethnal Green,51.52294,-0.05649
+1649,Maktab-528,maktab,Poplar,51.50945,-0.01595
+1650,Dorixona-458,dorixona,Kentish Town,51.54694,-0.1397
+1651,Dorixona-459,dorixona,Knightsbridge,51.50158,-0.16573
+1652,Bog'cha-408,bog'cha,Mile End,51.52186,-0.02777
+1653,Bog'cha-409,bog'cha,Golders Green,51.56762,-0.2008
+1654,Bog'cha-410,bog'cha,King's Cross,51.53929,-0.12815
+1655,Dorixona-460,dorixona,Ilford,51.55989,0.07007
+1656,Bog'cha-411,bog'cha,Bermondsey,51.49236,-0.07694
+1657,Bog'cha-412,bog'cha,Leytonstone,51.56718,0.01647
+1658,Bog'cha-413,bog'cha,Bermondsey,51.49582,-0.07471
+1659,Bog'cha-414,bog'cha,Chiswick,51.48912,-0.25243
+1660,Maktab-529,maktab,East Dulwich,51.46618,-0.09058
+1661,Dorixona-461,dorixona,Poplar,51.50871,-0.01585
+1662,Bog'cha-415,bog'cha,Mile End,51.53125,-0.03981
+1663,Dorixona-462,dorixona,Tottenham,51.58199,-0.06002
+1664,Bog'cha-416,bog'cha,Islington,51.53483,-0.09633
+1665,Maktab-530,maktab,Pimlico,51.48748,-0.14563
+1666,Dorixona-463,dorixona,Vauxhall,51.48128,-0.12873
+1667,Maktab-531,maktab,Kingston,51.40072,-0.29214
+1668,Dorixona-464,dorixona,Islington,51.54154,-0.11306
+1669,Bog'cha-417,bog'cha,Colliers Wood,51.42482,-0.18175
+1670,Bog'cha-418,bog'cha,Borough,51.50654,-0.09767
+1671,Bog'cha-419,bog'cha,Penge,51.41583,-0.0457
+1672,Bog'cha-420,bog'cha,Finchley,51.60191,-0.19835
+1673,Maktab-532,maktab,Neasden,51.54988,-0.25616
+1674,Poliklinika-240,tibbiyot,Southfields,51.45281,-0.20459
+1675,Dorixona-465,dorixona,South Kensington,51.48984,-0.1759
+1676,Bog'cha-421,bog'cha,Bromley,51.41815,0.00408
+1677,Dorixona-466,dorixona,Archway,51.5648,-0.13042
+1678,Dorixona-467,dorixona,South Kensington,51.4943,-0.16331
+1679,Dorixona-468,dorixona,Dalston,51.55154,-0.08808
+1680,Bog'cha-422,bog'cha,Palmers Green,51.6108,-0.10523
+1681,Maktab-533,maktab,Shoreditch,51.52132,-0.08404
+1682,Poliklinika-241,tibbiyot,North Kensington,51.51624,-0.21713
+1683,Bog'cha-423,bog'cha,Shoreditch,51.53616,-0.0797
+1684,Bog'cha-424,bog'cha,Bow,51.52426,-0.00791
+1685,Dorixona-469,dorixona,Peckham,51.47433,-0.07079
+1686,Dorixona-470,dorixona,Acton,51.51216,-0.27688
+1687,Bog'cha-425,bog'cha,Willesden,51.55029,-0.21566
+1688,Poliklinika-242,tibbiyot,Soho,51.52314,-0.14262
+1689,Maktab-534,maktab,Shepherd's Bush,51.51125,-0.24309
+1690,Poliklinika-243,tibbiyot,Knightsbridge,51.5092,-0.15346
+1691,Dorixona-471,dorixona,Wapping,51.50815,-0.05182
+1692,Dorixona-472,dorixona,Kentish Town,51.5515,-0.13965
+1693,Bog'cha-426,bog'cha,Leytonstone,51.5647,0.00488
+1694,Maktab-535,maktab,Maida Vale,51.53031,-0.20188
+1695,Bog'cha-427,bog'cha,Earlsfield,51.44588,-0.18925
+1696,Bog'cha-428,bog'cha,Mitcham,51.39595,-0.17522
+1697,Maktab-536,maktab,Borough,51.49453,-0.08459
+1698,Dorixona-473,dorixona,Soho,51.51528,-0.13234
+1699,Maktab-537,maktab,Hammersmith,51.49446,-0.2276
+1700,Bog'cha-429,bog'cha,Brentford,51.48564,-0.32772
+1701,Dorixona-474,dorixona,Highgate,51.57088,-0.15396
+1702,Maktab-538,maktab,Edmonton,51.60618,-0.06137
+1703,Maktab-539,maktab,West Norwood,51.43057,-0.10691
+1704,Maktab-540,maktab,Neasden,51.56687,-0.23966
+1705,Dorixona-475,dorixona,Cricklewood,51.55598,-0.21882
+1706,Dorixona-476,dorixona,Woolwich,51.48679,0.0754
+1707,Dorixona-477,dorixona,Thamesmead,51.50044,0.1119
+1708,Maktab-541,maktab,Pimlico,51.48108,-0.13982
+1709,Maktab-542,maktab,King's Cross,51.53076,-0.12475
+1710,Maktab-543,maktab,Woolwich,51.48207,0.06934
+1711,Dorixona-478,dorixona,Waterloo,51.50456,-0.10307
+1712,Poliklinika-244,tibbiyot,Bermondsey,51.4937,-0.07283
+1713,Maktab-544,maktab,Lewisham,51.46488,-0.01003
+1714,Bog'cha-430,bog'cha,Peckham,51.47899,-0.07976
+1715,Dorixona-479,dorixona,Chiswick,51.49222,-0.25583
+1716,Bog'cha-431,bog'cha,Soho,51.5133,-0.14359
+1717,Dorixona-480,dorixona,Borough,51.50228,-0.0865
+1718,Shifoxona-19,tibbiyot,Lewisham,51.45373,-0.01749
+1719,Dorixona-481,dorixona,Bow,51.52229,-0.02066
+1720,Poliklinika-245,tibbiyot,Bow,51.52976,-0.02803
+1721,Bog'cha-432,bog'cha,St John's Wood,51.5322,-0.16521
+1722,Dorixona-482,dorixona,Westminster,51.49352,-0.13658
+1723,Maktab-545,maktab,Archway,51.55816,-0.14
+1724,Bog'cha-433,bog'cha,Colliers Wood,51.42564,-0.18324
+1725,Dorixona-483,dorixona,Stepney,51.52068,-0.04203
+1726,Maktab-546,maktab,Penge,51.41924,-0.06381
+1727,Maktab-547,maktab,New Cross,51.48456,-0.05206
+1728,Bog'cha-434,bog'cha,Canada Water,51.49744,-0.04476
+1729,Bog'cha-435,bog'cha,Marylebone,51.52705,-0.16769
+1730,Maktab-548,maktab,Charlton,51.47878,0.01505
+1731,Bog'cha-436,bog'cha,Stoke Newington,51.55484,-0.08489
+1732,Poliklinika-246,tibbiyot,Clapham,51.46538,-0.1457
+1733,Dorixona-484,dorixona,Wood Green,51.59763,-0.10084
+1734,Shifoxona-20,tibbiyot,Bloomsbury,51.52173,-0.12135
+1735,Dorixona-485,dorixona,Bloomsbury,51.52591,-0.12463
+1736,Poliklinika-247,tibbiyot,Wanstead,51.62715,0.05645
+1737,Bog'cha-437,bog'cha,Lee,51.44262,0.02032
+1738,Maktab-549,maktab,Hackney,51.54381,-0.04798
+1739,Dorixona-486,dorixona,Shoreditch,51.52976,-0.07355
+1740,Bog'cha-438,bog'cha,City of London,51.516,-0.09515
+1741,Maktab-550,maktab,Morden,51.38743,-0.1978
+1742,Dorixona-487,dorixona,Finsbury Park,51.56594,-0.10961
+1743,Dorixona-488,dorixona,Fulham,51.47573,-0.19383
+1744,Dorixona-489,dorixona,Morden,51.39906,-0.19235
+1745,Poliklinika-248,tibbiyot,Penge,51.41289,-0.06199
+1746,Bog'cha-439,bog'cha,Blackheath,51.47277,0.01076
+1747,Maktab-551,maktab,Canada Water,51.49788,-0.03881
+1748,Bog'cha-440,bog'cha,Holloway,51.55803,-0.11876
+1749,Dorixona-490,dorixona,Pimlico,51.49074,-0.13645
+1750,Bog'cha-441,bog'cha,Shoreditch,51.52578,-0.08075
+1751,Dorixona-491,dorixona,Crystal Palace,51.42244,-0.07842
+1752,Poliklinika-249,tibbiyot,Leytonstone,51.56761,0.01972
+1753,Poliklinika-250,tibbiyot,Marylebone,51.52516,-0.17247
+1754,Maktab-552,maktab,Waterloo,51.5002,-0.10915
+1755,Maktab-553,maktab,Cricklewood,51.55798,-0.19705
+1756,Poliklinika-251,tibbiyot,Dalston,51.54543,-0.08045
+1757,Poliklinika-252,tibbiyot,East Ham,51.53115,0.04544
+1758,Bog'cha-442,bog'cha,Kennington,51.4863,-0.09777
+1759,Bog'cha-443,bog'cha,Edmonton,51.61436,-0.03824
+1760,Dorixona-492,dorixona,Shoreditch,51.52242,-0.08534
+1761,Dorixona-493,dorixona,Bermondsey,51.49636,-0.06499
+1762,Poliklinika-253,tibbiyot,Hackney,51.55068,-0.0604
+1763,Maktab-554,maktab,Shoreditch,51.53618,-0.07629
+1764,Dorixona-494,dorixona,Fulham,51.47816,-0.19758
+1765,Maktab-555,maktab,Catford,51.44504,-0.03659
+1766,Maktab-556,maktab,Elephant and Castle,51.49506,-0.09828
+1767,Poliklinika-254,tibbiyot,Twickenham,51.45035,-0.32592
+1768,Dorixona-495,dorixona,Stepney,51.51859,-0.05229
+1769,Dorixona-496,dorixona,Earl's Court,51.49048,-0.19863
+1770,Bog'cha-444,bog'cha,Knightsbridge,51.50388,-0.14937
+1771,Poliklinika-255,tibbiyot,Westminster,51.49741,-0.12838
+1772,Maktab-557,maktab,Highbury,51.5468,-0.09943
+1773,Bog'cha-445,bog'cha,Beckenham,51.41055,-0.01472
+1774,Dorixona-497,dorixona,Finsbury Park,51.56406,-0.1008
+1775,Maktab-558,maktab,Charlton,51.4842,0.03887
+1776,Poliklinika-256,tibbiyot,East Finchley,51.59004,-0.16206
+1777,Bog'cha-446,bog'cha,Holborn,51.51368,-0.10849
+1778,Maktab-559,maktab,Wimbledon,51.41432,-0.2061
+1779,Maktab-560,maktab,Willesden,51.55519,-0.22822
+1780,Maktab-561,maktab,Beckenham,51.40416,-0.0259
+1781,Maktab-562,maktab,Battersea,51.47751,-0.167
+1782,Poliklinika-257,tibbiyot,Hackney,51.54313,-0.05134
+1783,Maktab-563,maktab,East Ham,51.54052,0.0539
+1784,Dorixona-498,dorixona,Kennington,51.48696,-0.10337
+1785,Dorixona-499,dorixona,Wanstead,51.57788,0.03016
+1786,Poliklinika-258,tibbiyot,Hackney Wick,51.53549,-0.02531
+1787,Poliklinika-259,tibbiyot,Covent Garden,51.51141,-0.1162
+1788,Poliklinika-260,tibbiyot,East Finchley,51.58977,-0.17874
+1789,Dorixona-500,dorixona,Notting Hill,51.51491,-0.20119
+1790,Bog'cha-447,bog'cha,Clapton,51.57634,-0.05197
+1791,Maktab-564,maktab,Clapham,51.45734,-0.1507
+1792,Poliklinika-261,tibbiyot,Kensington,51.50167,-0.18469
+1793,Maktab-565,maktab,Kensal Rise,51.54152,-0.21741
+1794,Poliklinika-262,tibbiyot,Wandsworth,51.45135,-0.18759
+1795,Poliklinika-263,tibbiyot,Peckham,51.47611,-0.0707
+1796,Dorixona-501,dorixona,Soho,51.51198,-0.14216
+1797,Dorixona-502,dorixona,Wood Green,51.59232,-0.11939
+1798,Maktab-566,maktab,Bethnal Green,51.52763,-0.04967
+1799,Bog'cha-448,bog'cha,Norbury,51.41571,-0.11109
+1800,Poliklinika-264,tibbiyot,Deptford,51.47887,-0.02003
+1801,Bog'cha-449,bog'cha,Lewisham,51.46525,-0.01212
+1802,Poliklinika-265,tibbiyot,Pimlico,51.48677,-0.1464
+1803,Maktab-567,maktab,Holloway,51.54758,-0.1181
+1804,Maktab-568,maktab,Bromley,51.39779,0.02309
+1805,Poliklinika-266,tibbiyot,Holborn,51.5205,-0.11877
+1806,Maktab-569,maktab,Balham,51.45592,-0.15974
+1807,Dorixona-503,dorixona,Canada Water,51.50009,-0.05071
+1808,Bog'cha-450,bog'cha,Battersea,51.46433,-0.16575
+1809,Poliklinika-267,tibbiyot,Mile End,51.52466,-0.03234
+1810,Dorixona-504,dorixona,East Ham,51.53588,0.05227
+1811,Dorixona-505,dorixona,Marylebone,51.52484,-0.16458
+1812,Maktab-570,maktab,Canary Wharf,51.49449,-0.02383
+1813,Dorixona-506,dorixona,Mortlake,51.47131,-0.2735
+1814,Dorixona-507,dorixona,Limehouse,51.51152,-0.04351
+1815,Dorixona-508,dorixona,Archway,51.55867,-0.13499
+1816,Bog'cha-451,bog'cha,Barking,51.53327,0.07409
+1817,Dorixona-509,dorixona,Finsbury Park,51.56708,-0.10925
+1818,Dorixona-510,dorixona,Ilford,51.5557,0.07127
+1819,Dorixona-511,dorixona,Tottenham,51.59025,-0.07243
+1820,Maktab-571,maktab,Twickenham,51.4515,-0.33465
+1821,Bog'cha-452,bog'cha,Chiswick,51.48432,-0.26757
+1822,Bog'cha-453,bog'cha,Golders Green,51.57184,-0.18009
+1823,Maktab-572,maktab,Crouch End,51.57209,-0.11675
+1824,Maktab-573,maktab,Herne Hill,51.44743,-0.10955
+1825,Dorixona-512,dorixona,Battersea,51.46548,-0.16529
+1826,Bog'cha-454,bog'cha,Kensington,51.49696,-0.19404
+1827,Bog'cha-455,bog'cha,Holloway,51.54533,-0.12055
+1828,Maktab-574,maktab,Stratford,51.53251,-0.00477
+1829,Dorixona-513,dorixona,New Cross,51.47862,-0.05464
+1830,Maktab-575,maktab,Maida Vale,51.53696,-0.18817
+1831,Poliklinika-268,tibbiyot,Charlton,51.48798,0.02197
+1832,Bog'cha-456,bog'cha,South Kensington,51.49845,-0.18092
+1833,Dorixona-514,dorixona,Holloway,51.55294,-0.115
+1834,Bog'cha-457,bog'cha,Kensington,51.49817,-0.19806
+1835,Bog'cha-458,bog'cha,Blackheath,51.46811,0.02087
+1836,Dorixona-515,dorixona,Limehouse,51.5145,-0.03546
+1837,Maktab-576,maktab,Ealing,51.50737,-0.30487
+1838,Maktab-577,maktab,Dalston,51.53695,-0.06963
+1839,Bog'cha-459,bog'cha,Notting Hill,51.51137,-0.19188
+1840,Maktab-578,maktab,Waterloo,51.49803,-0.11155
+1841,Bog'cha-460,bog'cha,Blackheath,51.46042,0.01054
+1842,Dorixona-516,dorixona,Mortlake,51.46786,-0.26887
+1843,Bog'cha-461,bog'cha,Finsbury Park,51.5622,-0.09891
+1844,Dorixona-517,dorixona,Hackney,51.54371,-0.05461
+1845,Maktab-579,maktab,Kentish Town,51.54829,-0.12977
+1846,Bog'cha-462,bog'cha,Bethnal Green,51.52676,-0.06144
+1847,Poliklinika-269,tibbiyot,Maida Vale,51.52368,-0.17726
+1848,Maktab-580,maktab,Clapham,51.45127,-0.13376
+1849,Dorixona-518,dorixona,South Kensington,51.4974,-0.17392
+1850,Dorixona-519,dorixona,Lewisham,51.46456,-0.01931
+1851,Maktab-581,maktab,Catford,51.45161,-0.02819
+1852,Dorixona-520,dorixona,Wood Green,51.60402,-0.10576
+1853,Poliklinika-270,tibbiyot,Clapham,51.45926,-0.13188
+1854,Bog'cha-463,bog'cha,Hammersmith,51.483,-0.21814
+1855,Maktab-582,maktab,Greenwich,51.49405,0.00566
+1856,Dorixona-521,dorixona,Ealing,51.51027,-0.30285
+1857,Maktab-583,maktab,Eltham,51.43515,0.0499
+1858,Dorixona-522,dorixona,Shoreditch,51.5243,-0.07314
+1859,Bog'cha-464,bog'cha,Bethnal Green,51.53128,-0.05428
+1860,Bog'cha-465,bog'cha,New Cross,51.46734,-0.03529
+1861,Maktab-584,maktab,Thornton Heath,51.39181,-0.11893
+1862,Dorixona-523,dorixona,Crystal Palace,51.41389,-0.07885
+1863,Poliklinika-271,tibbiyot,Edmonton,51.62044,-0.06167
+1864,Bog'cha-466,bog'cha,Balham,51.43462,-0.15623
+1865,Dorixona-524,dorixona,East Ham,51.54247,0.04827
+1866,Shifoxona-21,tibbiyot,Borough,51.50326,-0.08743
+1867,Dorixona-525,dorixona,Lewisham,51.4648,-0.00484
+1868,Maktab-585,maktab,Kilburn,51.55603,-0.19529
+1869,Maktab-586,maktab,Battersea,51.47017,-0.1728
+1870,Maktab-587,maktab,Camden Town,51.54414,-0.15146
+1871,Poliklinika-272,tibbiyot,Plumstead,51.49239,0.0868
+1872,Dorixona-526,dorixona,Vauxhall,51.48373,-0.12224
+1873,Maktab-588,maktab,Camden Town,51.54033,-0.13934
+1874,Bog'cha-467,bog'cha,Stratford,51.53837,-0.011
+1875,Dorixona-527,dorixona,Lewisham,51.46543,-0.01863
+1876,Dorixona-528,dorixona,Soho,51.51401,-0.12998
+1877,Poliklinika-273,tibbiyot,Finsbury Park,51.56537,-0.10697
+1878,Bog'cha-468,bog'cha,Poplar,51.51382,-0.0194
+1879,Maktab-589,maktab,Colliers Wood,51.4223,-0.17357
+1880,Bog'cha-469,bog'cha,Camden Town,51.54257,-0.13772
+1881,Maktab-590,maktab,Clapham,51.46261,-0.13172
+1882,Bog'cha-470,bog'cha,Kilburn,51.55388,-0.19852
+1883,Maktab-591,maktab,Plaistow,51.5318,0.03421
+1884,Maktab-592,maktab,Kilburn,51.54063,-0.20604
+1885,Bog'cha-471,bog'cha,Plaistow,51.53572,0.02634
+1886,Shifoxona-22,tibbiyot,Camberwell,51.4684,-0.09399
+1887,Maktab-593,maktab,Paddington,51.51669,-0.17849
+1888,Dorixona-529,dorixona,Eltham,51.45227,0.05214
+1889,Dorixona-530,dorixona,Wood Green,51.59565,-0.11006
+1890,Maktab-594,maktab,Fulham,51.47565,-0.18828
+1891,Bog'cha-472,bog'cha,Ealing,51.50616,-0.3109
+1892,Maktab-595,maktab,New Malden,51.39105,-0.27653
+1893,Maktab-596,maktab,Forest Gate,51.55056,0.01565
+1894,Dorixona-531,dorixona,Canary Wharf,51.50345,-0.02183
+1895,Maktab-597,maktab,Tottenham,51.5906,-0.09111
+1896,Maktab-598,maktab,Morden,51.3966,-0.1972
+1897,Bog'cha-473,bog'cha,South Kensington,51.49259,-0.17349
+1898,Maktab-599,maktab,New Malden,51.40437,-0.25324
+1899,Poliklinika-274,tibbiyot,Stockwell,51.4698,-0.11691
+1900,Dorixona-532,dorixona,Norbury,51.41294,-0.1282
+1901,Maktab-600,maktab,Hackney Wick,51.54622,-0.03586
+1902,Bog'cha-474,bog'cha,Balham,51.44901,-0.14315
+1903,Dorixona-533,dorixona,Battersea,51.46854,-0.16613
+1904,Maktab-601,maktab,Maida Vale,51.52653,-0.18704
+1905,Maktab-602,maktab,Norbury,51.4129,-0.14519
+1906,Maktab-603,maktab,Chelsea,51.48662,-0.16832
+1907,Maktab-604,maktab,New Cross,51.48518,-0.04799
+1908,Maktab-605,maktab,East Finchley,51.57955,-0.17568
+1909,Maktab-606,maktab,Charlton,51.47656,0.03835
+1910,Maktab-607,maktab,Hendon,51.58252,-0.21224
+1911,Dorixona-534,dorixona,Marylebone,51.52651,-0.17166
+1912,Bog'cha-475,bog'cha,Vauxhall,51.48565,-0.11717
+1913,Dorixona-535,dorixona,Woolwich,51.4948,0.07082
+1914,Maktab-608,maktab,Maida Vale,51.5374,-0.18864
+1915,Dorixona-536,dorixona,Kilburn,51.54332,-0.19661
+1916,Maktab-609,maktab,City of London,51.51895,-0.09472
+1917,Bog'cha-476,bog'cha,Thamesmead,51.49909,0.10357
+1918,Maktab-610,maktab,Penge,51.40971,-0.06446
+1919,Dorixona-537,dorixona,Holborn,51.51911,-0.11911
+1920,Maktab-611,maktab,City of London,51.51688,-0.0786
+1921,Bog'cha-477,bog'cha,Canary Wharf,51.50354,-0.03626
+1922,Maktab-612,maktab,Bloomsbury,51.52454,-0.12226
+1923,Maktab-613,maktab,Camberwell,51.48062,-0.08552
+1924,Poliklinika-275,tibbiyot,Balham,51.44076,-0.14869
+1925,Maktab-614,maktab,Palmers Green,51.61203,-0.10124
+1926,Maktab-615,maktab,Marylebone,51.51706,-0.15344
+1927,Maktab-616,maktab,Plaistow,51.53214,0.02212
+1928,Maktab-617,maktab,Battersea,51.46302,-0.15548
+1929,Poliklinika-276,tibbiyot,Holborn,51.51511,-0.11903
+1930,Bog'cha-478,bog'cha,Swiss Cottage,51.54889,-0.15886
+1931,Dorixona-538,dorixona,Bermondsey,51.49947,-0.06366
+1932,Maktab-618,maktab,Wembley,51.55964,-0.29984
+1933,Bog'cha-479,bog'cha,Muswell Hill,51.59459,-0.14879
+1934,Dorixona-539,dorixona,New Cross,51.47577,-0.04604
+1935,Maktab-619,maktab,Soho,51.51258,-0.14081
+1936,Poliklinika-277,tibbiyot,South Kensington,51.49675,-0.17275
+1937,Dorixona-540,dorixona,Hammersmith,51.49326,-0.22777
+1938,Dorixona-541,dorixona,Paddington,51.51685,-0.18117
+1939,Maktab-620,maktab,Richmond,51.46093,-0.32047
+1940,Dorixona-542,dorixona,Kensal Rise,51.53577,-0.21588
+1941,Bog'cha-480,bog'cha,Muswell Hill,51.59109,-0.13868
+1942,Maktab-621,maktab,Kentish Town,51.55357,-0.14706
+1943,Maktab-622,maktab,Bethnal Green,51.52638,-0.05714
+1944,Maktab-623,maktab,Eltham,51.4359,0.07261
+1945,Dorixona-543,dorixona,Clapton,51.56082,-0.05705
+1946,Dorixona-544,dorixona,Deptford,51.47772,-0.01833
+1947,Bog'cha-481,bog'cha,East Finchley,51.57943,-0.16405
+1948,Bog'cha-482,bog'cha,Hendon,51.58237,-0.21541
+1949,Bog'cha-483,bog'cha,Wimbledon,51.4255,-0.21052
+1950,Maktab-624,maktab,Wimbledon,51.40899,-0.21345
+1951,Bog'cha-484,bog'cha,Swiss Cottage,51.54138,-0.18205
+1952,Dorixona-545,dorixona,Wimbledon,51.42127,-0.2044
+1953,Dorixona-546,dorixona,Battersea,51.46969,-0.16127
+1954,Bog'cha-485,bog'cha,Holborn,51.51353,-0.11141
+1955,Poliklinika-278,tibbiyot,Wandsworth,51.45817,-0.17559
+1956,Maktab-625,maktab,Hackney,51.53822,-0.06144
+1957,Poliklinika-279,tibbiyot,King's Cross,51.52732,-0.12254
+1958,Maktab-626,maktab,Richmond,51.45578,-0.29666
+1959,Dorixona-547,dorixona,Lee,51.45486,0.0037
+1960,Dorixona-548,dorixona,Twickenham,51.45081,-0.32364
+1961,Maktab-627,maktab,Limehouse,51.51605,-0.03772
+1962,Maktab-628,maktab,Muswell Hill,51.60208,-0.15293
+1963,Bog'cha-486,bog'cha,Norbury,51.4081,-0.11347
+1964,Maktab-629,maktab,Ealing,51.50208,-0.33281
+1965,Maktab-630,maktab,Hackney,51.54097,-0.0505
+1966,Maktab-631,maktab,Marylebone,51.51601,-0.15433
+1967,Dorixona-549,dorixona,Dalston,51.54402,-0.07723
+1968,Maktab-632,maktab,Shoreditch,51.52188,-0.0823
+1969,Bog'cha-487,bog'cha,Chelsea,51.48928,-0.1546
+1970,Maktab-633,maktab,Hackney Wick,51.53624,-0.01897
+1971,Dorixona-550,dorixona,Lewisham,51.45822,-0.01624
+1972,Dorixona-551,dorixona,Camberwell,51.47313,-0.09068
+1973,Bog'cha-488,bog'cha,Wembley,51.55228,-0.29494
+1974,Dorixona-552,dorixona,Bow,51.52561,-0.02544
+1975,Bog'cha-489,bog'cha,Cricklewood,51.5554,-0.22049
+1976,Maktab-634,maktab,Charlton,51.48971,0.02294
+1977,Poliklinika-280,tibbiyot,Wood Green,51.60636,-0.117
+1978,Dorixona-553,dorixona,North Kensington,51.5206,-0.20765
+1979,Dorixona-554,dorixona,Bloomsbury,51.52647,-0.12179
+1980,Bog'cha-490,bog'cha,Canada Water,51.49021,-0.05271
+1981,Maktab-635,maktab,Archway,51.567,-0.13571
+1982,Poliklinika-281,tibbiyot,Battersea,51.46927,-0.16798
+1983,Bog'cha-491,bog'cha,Bow,51.52088,-0.02456
+1984,Maktab-636,maktab,Woolwich,51.48495,0.0676
+1985,Maktab-637,maktab,Fulham,51.47687,-0.19897
+1986,Dorixona-555,dorixona,Westminster,51.49558,-0.13563
+1987,Poliklinika-282,tibbiyot,Beckton,51.51805,0.06789
+1988,Maktab-638,maktab,East Finchley,51.58505,-0.16695
+1989,Dorixona-556,dorixona,Maida Vale,51.53414,-0.18919
+1990,Maktab-639,maktab,King's Cross,51.52842,-0.13654
+1991,Bog'cha-492,bog'cha,Blackheath,51.4712,-0.00028
+1992,Poliklinika-283,tibbiyot,Soho,51.51022,-0.14299
+1993,Poliklinika-284,tibbiyot,Westminster,51.4961,-0.12761
+1994,Dorixona-557,dorixona,Tooting,51.42533,-0.17922
+1995,Maktab-640,maktab,East Ham,51.53348,0.04232
+1996,Maktab-641,maktab,Stepney,51.51764,-0.04747
+1997,Bog'cha-493,bog'cha,Muswell Hill,51.59641,-0.14301
+1998,Maktab-642,maktab,Ilford,51.55671,0.06645
+1999,Bog'cha-494,bog'cha,Wanstead,51.57316,0.02363
+2000,Maktab-643,maktab,Southfields,51.44208,-0.21933
+2001,Dorixona-558,dorixona,Shoreditch,51.53015,-0.08133
+2002,Poliklinika-285,tibbiyot,Stoke Newington,51.56488,-0.06535
+2003,Poliklinika-286,tibbiyot,Archway,51.56897,-0.12847
+2004,Maktab-644,maktab,Deptford,51.47044,-0.01855
+2005,Poliklinika-287,tibbiyot,Hammersmith,51.4918,-0.22218
+2006,Bog'cha-495,bog'cha,Shoreditch,51.53014,-0.07794
+2007,Dorixona-559,dorixona,Chiswick,51.49535,-0.25439
+2008,Shifoxona-23,tibbiyot,Brentford,51.47422,-0.3265
+2009,Bog'cha-496,bog'cha,Wimbledon,51.43291,-0.2018
+2010,Bog'cha-497,bog'cha,Golders Green,51.56585,-0.19088
+2011,Bog'cha-498,bog'cha,Penge,51.39412,-0.06011
+2012,Bog'cha-499,bog'cha,Highgate,51.57121,-0.16522
+2013,Dorixona-560,dorixona,Waterloo,51.5017,-0.11387
+2014,Bog'cha-500,bog'cha,Soho,51.51197,-0.13336
+2015,Dorixona-561,dorixona,Earl's Court,51.49371,-0.19784
+2016,Bog'cha-501,bog'cha,Chelsea,51.49032,-0.16967
+2017,Maktab-645,maktab,Notting Hill,51.50619,-0.19639
+2018,Dorixona-562,dorixona,Putney,51.46459,-0.22194
+2019,Maktab-646,maktab,Kingston,51.41701,-0.29306
+2020,Bog'cha-502,bog'cha,Finchley,51.60384,-0.19974
+2021,Dorixona-563,dorixona,Brentford,51.48421,-0.30695
+2022,Maktab-647,maktab,Kentish Town,51.55912,-0.14855
+2023,Bog'cha-503,bog'cha,Blackheath,51.45849,0.00244
+2024,Dorixona-564,dorixona,Bermondsey,51.49734,-0.06797
+2025,Dorixona-565,dorixona,Thornton Heath,51.39401,-0.10287
+2026,Bog'cha-504,bog'cha,Westminster,51.50354,-0.14542
+2027,Bog'cha-505,bog'cha,Limehouse,51.50996,-0.0481
+2028,Dorixona-566,dorixona,Forest Hill,51.4478,-0.05497
+2029,Maktab-648,maktab,City of London,51.5125,-0.09876
+2030,Dorixona-567,dorixona,Clapton,51.55944,-0.05702
+2031,Maktab-649,maktab,Tooting,51.41869,-0.15265
+2032,Maktab-650,maktab,Highbury,51.54763,-0.09547
+2033,Dorixona-568,dorixona,Chiswick,51.49696,-0.2555
+2034,Dorixona-569,dorixona,Ilford,51.55956,0.07157
+2035,Bog'cha-506,bog'cha,Covent Garden,51.51149,-0.12036
+2036,Maktab-651,maktab,Leytonstone,51.57122,0.01071
+2037,Poliklinika-288,tibbiyot,Muswell Hill,51.59528,-0.14297
+2038,Maktab-652,maktab,Walthamstow,51.57919,-0.02596
+2039,Bog'cha-507,bog'cha,Deptford,51.47151,-0.0252
+2040,Dorixona-570,dorixona,Deptford,51.47996,-0.02008
+2041,Maktab-653,maktab,Kennington,51.48986,-0.10209
+2042,Bog'cha-508,bog'cha,Earl's Court,51.49108,-0.20417
+2043,Poliklinika-289,tibbiyot,Highbury,51.55242,-0.10446
+2044,Maktab-654,maktab,Covent Garden,51.51174,-0.1158
+2045,Bog'cha-509,bog'cha,Wandsworth,51.456,-0.1766
+2046,Dorixona-571,dorixona,Marylebone,51.52057,-0.15808
+2047,Poliklinika-290,tibbiyot,Cricklewood,51.56091,-0.22477
+2048,Bog'cha-510,bog'cha,New Cross,51.46758,-0.05306
+2049,Maktab-655,maktab,Morden,51.40318,-0.20773
+2050,Dorixona-572,dorixona,Camberwell,51.47383,-0.10744
+2051,Maktab-656,maktab,Canada Water,51.49128,-0.05282
+2052,Dorixona-573,dorixona,Soho,51.50944,-0.14055
+2053,Dorixona-574,dorixona,Holborn,51.51804,-0.12713
+2054,Poliklinika-291,tibbiyot,Whitechapel,51.51338,-0.06759
+2055,Dorixona-575,dorixona,Finsbury Park,51.56372,-0.10256
+2056,Maktab-657,maktab,Morden,51.408,-0.18719
+2057,Bog'cha-511,bog'cha,Wood Green,51.59386,-0.11656
+2058,Bog'cha-512,bog'cha,Morden,51.39049,-0.18307
+2059,Maktab-658,maktab,Barking,51.54265,0.10142
+2060,Maktab-659,maktab,Cricklewood,51.56378,-0.22895
+2061,Maktab-660,maktab,Streatham,51.42606,-0.12884
+2062,Maktab-661,maktab,Whitechapel,51.51202,-0.06927
+2063,Bog'cha-513,bog'cha,Bermondsey,51.4904,-0.06116
+2064,Maktab-662,maktab,Brixton,51.46493,-0.12396
+2065,Bog'cha-514,bog'cha,Dalston,51.54405,-0.0673
+2066,Dorixona-576,dorixona,Highbury,51.54682,-0.10659
+2067,Dorixona-577,dorixona,Finsbury Park,51.56477,-0.11001
+2068,Dorixona-578,dorixona,Beckton,51.51353,0.06897
+2069,Dorixona-579,dorixona,Eltham,51.44877,0.05298
+2070,Dorixona-580,dorixona,Pimlico,51.48983,-0.13419
+2071,Maktab-663,maktab,Ilford,51.55802,0.04743
+2072,Dorixona-581,dorixona,Battersea,51.46358,-0.17145
+2073,Poliklinika-292,tibbiyot,Kilburn,51.5434,-0.19414
+2074,Dorixona-582,dorixona,Westminster,51.49433,-0.13483
+2075,Dorixona-583,dorixona,Bloomsbury,51.52362,-0.12183
+2076,Dorixona-584,dorixona,Covent Garden,51.51112,-0.11947
+2077,Bog'cha-515,bog'cha,Finchley,51.59606,-0.19214
+2078,Maktab-664,maktab,Borough,51.49674,-0.08219
+2079,Dorixona-585,dorixona,Deptford,51.47831,-0.03172
+2080,Bog'cha-516,bog'cha,Neasden,51.55421,-0.24358
+2081,Maktab-665,maktab,Penge,51.40162,-0.04674
+2082,Dorixona-586,dorixona,Cricklewood,51.55691,-0.2112
+2083,Maktab-666,maktab,Notting Hill,51.50567,-0.20608
+2084,Maktab-667,maktab,Clapton,51.56658,-0.05636
+2085,Bog'cha-517,bog'cha,Kingston,51.40429,-0.29214
+2086,Bog'cha-518,bog'cha,Lewisham,51.45527,-0.00182
+2087,Dorixona-587,dorixona,Elephant and Castle,51.49572,-0.09834
+2088,Maktab-668,maktab,Kentish Town,51.54595,-0.13067
+2089,Bog'cha-519,bog'cha,Soho,51.51942,-0.13884
+2090,Maktab-669,maktab,Highgate,51.56827,-0.14514
+2091,Dorixona-588,dorixona,Balham,51.4391,-0.14786
+2092,Poliklinika-293,tibbiyot,Tooting,51.42082,-0.16283
+2093,Bog'cha-520,bog'cha,Balham,51.44856,-0.15657
+2094,Dorixona-589,dorixona,East Ham,51.53487,0.05335
+2095,Dorixona-590,dorixona,Holborn,51.51663,-0.12014
+2096,Maktab-670,maktab,Battersea,51.4725,-0.16861
+2097,Maktab-671,maktab,King's Cross,51.52873,-0.13511
+2098,Dorixona-591,dorixona,Penge,51.4113,-0.04372
+2099,Maktab-672,maktab,Clapham,51.45304,-0.1457
+2100,Bog'cha-521,bog'cha,Cricklewood,51.5531,-0.20318
+2101,Maktab-673,maktab,Waterloo,51.50132,-0.11668
+2102,Dorixona-592,dorixona,Knightsbridge,51.49817,-0.15867
+2103,Bog'cha-522,bog'cha,West Norwood,51.42182,-0.11054
+2104,Maktab-674,maktab,Highgate,51.5735,-0.14348
+2105,Bog'cha-523,bog'cha,Deptford,51.47758,-0.02117
+2106,Dorixona-593,dorixona,Borough,51.4997,-0.0996
+2107,Maktab-675,maktab,Leyton,51.55144,-0.01653
+2108,Dorixona-594,dorixona,Poplar,51.51057,-0.02365
+2109,Poliklinika-294,tibbiyot,Sydenham,51.42145,-0.05122
+2110,Bog'cha-524,bog'cha,Soho,51.51565,-0.1324
+2111,Bog'cha-525,bog'cha,Bromley,51.39729,0.09425
+2112,Maktab-676,maktab,Forest Gate,51.54718,0.02734
+2113,Dorixona-595,dorixona,Barnes,51.46805,-0.24925
+2114,Bog'cha-526,bog'cha,Plaistow,51.51925,0.03534
+2115,Maktab-677,maktab,Catford,51.43585,-0.01158
+2116,Bog'cha-527,bog'cha,Shoreditch,51.52567,-0.09175
+2117,Maktab-678,maktab,Paddington,51.51074,-0.17284
+2118,Maktab-679,maktab,Soho,51.51859,-0.14016
+2119,Dorixona-596,dorixona,Acton,51.50484,-0.26239
+2120,Maktab-680,maktab,Kingston,51.40992,-0.30282
+2121,Dorixona-597,dorixona,Peckham,51.47462,-0.06379
+2122,Dorixona-598,dorixona,Deptford,51.47361,-0.02529
+2123,Maktab-681,maktab,Finchley,51.60878,-0.20213
+2124,Dorixona-599,dorixona,Westminster,51.49725,-0.14003
+2125,Maktab-682,maktab,New Cross,51.48062,-0.04781
+2126,Dorixona-600,dorixona,Stockwell,51.47319,-0.11641
+2127,Bog'cha-528,bog'cha,Waterloo,51.50525,-0.10858
+2128,Maktab-683,maktab,Wimbledon,51.41654,-0.23068
+2129,Bog'cha-529,bog'cha,Tottenham,51.57803,-0.08484
+2130,Bog'cha-530,bog'cha,Marylebone,51.52199,-0.17355
+2131,Maktab-684,maktab,Acton,51.51158,-0.26976
+2132,Maktab-685,maktab,Kensington,51.50292,-0.19512
+2133,Bog'cha-531,bog'cha,Ilford,51.5569,0.06151
+2134,Bog'cha-532,bog'cha,Kennington,51.48705,-0.10076
+2135,Dorixona-601,dorixona,City of London,51.51208,-0.093
+2136,Bog'cha-533,bog'cha,Ilford,51.55193,0.08044
+2137,Poliklinika-295,tibbiyot,Bethnal Green,51.52546,-0.06391
+2138,Bog'cha-534,bog'cha,Soho,51.5113,-0.14171
+2139,Dorixona-602,dorixona,North Kensington,51.5146,-0.20479
+2140,Dorixona-603,dorixona,Highbury,51.54593,-0.10069
+2141,Maktab-686,maktab,Brentford,51.49057,-0.2886
+2142,Bog'cha-535,bog'cha,Neasden,51.55381,-0.24527
+2143,Maktab-687,maktab,Wandsworth,51.45228,-0.19359
+2144,Bog'cha-536,bog'cha,Whitechapel,51.52056,-0.0704
+2145,Dorixona-604,dorixona,Chelsea,51.48977,-0.16427
+2146,Poliklinika-296,tibbiyot,Golders Green,51.58212,-0.20205
+2147,Bog'cha-537,bog'cha,King's Cross,51.53414,-0.13096
+2148,Poliklinika-297,tibbiyot,Tooting,51.4312,-0.16465
+2149,Maktab-688,maktab,Barnes,51.47337,-0.23269
+2150,Maktab-689,maktab,Kensal Rise,51.53168,-0.21143
+2151,Bog'cha-538,bog'cha,West Norwood,51.4293,-0.11338
+2152,Poliklinika-298,tibbiyot,Pimlico,51.48285,-0.13967
+2153,Dorixona-605,dorixona,Brixton,51.46337,-0.10899
+2154,Bog'cha-539,bog'cha,Forest Gate,51.55412,0.03614
+2155,Dorixona-606,dorixona,Wembley,51.54933,-0.30246
+2156,Dorixona-607,dorixona,Shepherd's Bush,51.50964,-0.21788
+2157,Dorixona-608,dorixona,Shoreditch,51.53104,-0.08461
+2158,Bog'cha-540,bog'cha,Clapton,51.55432,-0.06359
+2159,Dorixona-609,dorixona,Deptford,51.47747,-0.01916
+2160,Maktab-690,maktab,New Malden,51.40917,-0.24505
+2161,Dorixona-610,dorixona,Sydenham,51.42915,-0.06408
+2162,Bog'cha-541,bog'cha,Battersea,51.46142,-0.16632
+2163,Maktab-691,maktab,South Kensington,51.49293,-0.16627
+2164,Bog'cha-542,bog'cha,Walthamstow,51.5812,-0.02009
+2165,Bog'cha-543,bog'cha,Kentish Town,51.54496,-0.14464
+2166,Maktab-692,maktab,Eltham,51.45036,0.04771
+2167,Maktab-693,maktab,Palmers Green,51.62448,-0.08939
+2168,Dorixona-611,dorixona,Ilford,51.56158,0.07312
+2169,Poliklinika-299,tibbiyot,Vauxhall,51.48317,-0.118
+2170,Maktab-694,maktab,Leyton,51.55808,-0.00682
+2171,Dorixona-612,dorixona,Chiswick,51.49344,-0.26027
+2172,Maktab-695,maktab,Limehouse,51.51014,-0.03293
+2173,Dorixona-613,dorixona,Waterloo,51.49998,-0.11105
+2174,Dorixona-614,dorixona,Wimbledon,51.42004,-0.21023
+2175,Bog'cha-544,bog'cha,Plumstead,51.48639,0.10095
+2176,Poliklinika-300,tibbiyot,Stratford,51.53962,0.00102
+2177,Dorixona-615,dorixona,Hampstead,51.55214,-0.17687
+2178,Bog'cha-545,bog'cha,Highgate,51.56894,-0.15164
+2179,Dorixona-616,dorixona,Clapham,51.45568,-0.1421
+2180,Poliklinika-301,tibbiyot,Battersea,51.46994,-0.17445
+2181,Dorixona-617,dorixona,Kentish Town,51.54649,-0.14211
+2182,Bog'cha-546,bog'cha,Ilford,51.56924,0.09297
+2183,Dorixona-618,dorixona,City of London,51.51972,-0.08772
+2184,Maktab-696,maktab,Archway,51.56216,-0.13237
+2185,Dorixona-619,dorixona,Cricklewood,51.55813,-0.21724
+2186,Dorixona-620,dorixona,Ilford,51.56848,0.06765
+2187,Bog'cha-547,bog'cha,Norbury,51.41542,-0.13432
+2188,Dorixona-621,dorixona,Chiswick,51.48899,-0.2437
+2189,Dorixona-622,dorixona,Stepney,51.52043,-0.03943
+2190,Dorixona-623,dorixona,Blackheath,51.46333,0.01381
+2191,Dorixona-624,dorixona,Clapton,51.5597,-0.05939
+2192,Bog'cha-548,bog'cha,Herne Hill,51.4587,-0.09489
+2193,Poliklinika-302,tibbiyot,Morden,51.40351,-0.19307
+2194,Bog'cha-549,bog'cha,Streatham,51.43605,-0.13743
+2195,Poliklinika-303,tibbiyot,Willesden,51.54948,-0.21102
+2196,Dorixona-625,dorixona,Ilford,51.55353,0.0619
+2197,Dorixona-626,dorixona,Wimbledon,51.42327,-0.21079
+2198,Maktab-697,maktab,Willesden,51.54976,-0.21253
+2199,Dorixona-627,dorixona,Stratford,51.53794,0.00176
+2200,Dorixona-628,dorixona,Catford,51.44984,-0.02139
+2201,Poliklinika-304,tibbiyot,Borough,51.5063,-0.09683
+2202,Dorixona-629,dorixona,Archway,51.56331,-0.14073
+2203,Maktab-698,maktab,Clapham,51.46244,-0.12861
+2204,Dorixona-630,dorixona,Canary Wharf,51.50546,-0.02631
+2205,Poliklinika-305,tibbiyot,Hampstead,51.55312,-0.17412
+2206,Maktab-699,maktab,Dalston,51.5372,-0.07002
+2207,Maktab-700,maktab,Wapping,51.51012,-0.04923
+2208,Bog'cha-550,bog'cha,Deptford,51.47515,-0.01612
+2209,Bog'cha-551,bog'cha,Waterloo,51.50244,-0.10507
+2210,Maktab-701,maktab,Soho,51.51729,-0.13741
+2211,Poliklinika-306,tibbiyot,Chelsea,51.48881,-0.16289
+2212,Dorixona-631,dorixona,Westminster,51.50261,-0.12671
+2213,Shifoxona-24,tibbiyot,Beckenham,51.38879,-0.03878
+2214,Poliklinika-307,tibbiyot,King's Cross,51.53464,-0.11769
+2215,Poliklinika-308,tibbiyot,Brentford,51.48796,-0.30672
+2216,Bog'cha-552,bog'cha,Eltham,51.45681,0.04516
+2217,Bog'cha-553,bog'cha,Chelsea,51.48751,-0.17517
+2218,Maktab-702,maktab,Stockwell,51.46707,-0.12456
+2219,Bog'cha-554,bog'cha,Shoreditch,51.51949,-0.07633
+2220,Poliklinika-309,tibbiyot,Hampstead,51.55907,-0.18145
+2221,Bog'cha-555,bog'cha,Edmonton,51.62528,-0.01139
+2222,Maktab-703,maktab,Colliers Wood,51.42041,-0.19172
+2223,Dorixona-632,dorixona,Islington,51.53291,-0.10927
+2224,Poliklinika-310,tibbiyot,Morden,51.40348,-0.19357
+2225,Maktab-704,maktab,Vauxhall,51.4804,-0.12914
+2226,Maktab-705,maktab,Borough,51.49883,-0.08371
+2227,Dorixona-633,dorixona,Bow,51.53299,-0.02086
+2228,Dorixona-634,dorixona,Holborn,51.51932,-0.12054
+2229,Dorixona-635,dorixona,Kensal Rise,51.53912,-0.21612
+2230,Dorixona-636,dorixona,Clapton,51.56103,-0.0631
+2231,Maktab-706,maktab,Vauxhall,51.48176,-0.12979
+2232,Dorixona-637,dorixona,Streatham,51.429,-0.13083
+2233,Maktab-707,maktab,Kennington,51.48564,-0.10144
+2234,Maktab-708,maktab,Penge,51.40391,-0.05411
+2235,Maktab-709,maktab,Barking,51.53601,0.07546
+2236,Shifoxona-25,tibbiyot,Whitechapel,51.5189,-0.0604
+2237,Bog'cha-556,bog'cha,Camberwell,51.48298,-0.09257
+2238,Poliklinika-311,tibbiyot,Fulham,51.47965,-0.18479
+2239,Maktab-710,maktab,Hackney,51.54339,-0.05031
+2240,Maktab-711,maktab,Camberwell,51.47907,-0.10167
+2241,Bog'cha-557,bog'cha,Marylebone,51.52367,-0.1645
+2242,Bog'cha-558,bog'cha,Wapping,51.51085,-0.05136
+2243,Bog'cha-559,bog'cha,Fulham,51.4714,-0.18965
+2244,Bog'cha-560,bog'cha,Camberwell,51.47168,-0.08265
+2245,Maktab-712,maktab,Balham,51.44519,-0.13677
+2246,Maktab-713,maktab,Kensington,51.50436,-0.19648
+2247,Dorixona-638,dorixona,Chiswick,51.49529,-0.26004
+2248,Bog'cha-561,bog'cha,Barking,51.52865,0.08586
+2249,Maktab-714,maktab,Blackheath,51.47251,0.01617
+2250,Bog'cha-562,bog'cha,Wapping,51.50779,-0.04852
+2251,Poliklinika-312,tibbiyot,Bermondsey,51.49409,-0.07096
+2252,Bog'cha-563,bog'cha,Bow,51.52948,-0.01823
+2253,Maktab-715,maktab,Poplar,51.5081,-0.00784
+2254,Dorixona-639,dorixona,Limehouse,51.51555,-0.03422
+2255,Dorixona-640,dorixona,Muswell Hill,51.5873,-0.14155
+2256,Maktab-716,maktab,Fulham,51.4821,-0.18647
+2257,Poliklinika-313,tibbiyot,South Kensington,51.49277,-0.1715
+2258,Bog'cha-564,bog'cha,Bethnal Green,51.52454,-0.06113
+2259,Dorixona-641,dorixona,Vauxhall,51.48678,-0.1215
+2260,Poliklinika-314,tibbiyot,Ealing,51.51411,-0.30636
+2261,Dorixona-642,dorixona,South Kensington,51.49571,-0.17174
+2262,Dorixona-643,dorixona,Balham,51.45252,-0.15446
+2263,Maktab-717,maktab,Notting Hill,51.50434,-0.20153
+2264,Bog'cha-565,bog'cha,Catford,51.44018,-0.01878
+2265,Maktab-718,maktab,New Cross,51.48597,-0.04914
+2266,Maktab-719,maktab,Swiss Cottage,51.54723,-0.16499
+2267,Bog'cha-566,bog'cha,Southgate,51.63977,-0.12274
+2268,Maktab-720,maktab,Peckham,51.46578,-0.05352
+2269,Maktab-721,maktab,Crystal Palace,51.4145,-0.06928
+2270,Maktab-722,maktab,Stockwell,51.46969,-0.13292
+2271,Poliklinika-315,tibbiyot,Islington,51.53915,-0.09049
+2272,Maktab-723,maktab,Chelsea,51.49215,-0.16022
+2273,Dorixona-644,dorixona,Elephant and Castle,51.49004,-0.09753
+2274,Poliklinika-316,tibbiyot,Greenwich,51.48603,0.00666
+2275,Maktab-724,maktab,Brentford,51.4926,-0.30548
+2276,Bog'cha-567,bog'cha,Maida Vale,51.5247,-0.19586
+2277,Dorixona-645,dorixona,Kilburn,51.54986,-0.19855
+2278,Poliklinika-317,tibbiyot,Bloomsbury,51.52236,-0.12907
+2279,Bog'cha-568,bog'cha,Balham,51.43992,-0.16407
+2280,Dorixona-646,dorixona,Chiswick,51.49789,-0.26184
+2281,Bog'cha-569,bog'cha,Edmonton,51.61124,-0.05893
+2282,Dorixona-647,dorixona,Chelsea,51.48603,-0.16574
+2283,Maktab-725,maktab,Marylebone,51.51646,-0.15984
+2284,Maktab-726,maktab,Borough,51.50048,-0.09934
+2285,Maktab-727,maktab,Islington,51.53382,-0.09581
+2286,Bog'cha-570,bog'cha,New Cross,51.46857,-0.04539
+2287,Poliklinika-318,tibbiyot,Hendon,51.58687,-0.22618
+2288,Bog'cha-571,bog'cha,Chelsea,51.48979,-0.16667
+2289,Maktab-728,maktab,Canning Town,51.50989,-0.00311
+2290,Maktab-729,maktab,Kennington,51.49105,-0.10413
+2291,Dorixona-648,dorixona,Wood Green,51.60298,-0.10934
+2292,Maktab-730,maktab,King's Cross,51.53295,-0.11417
+2293,Dorixona-649,dorixona,Stratford,51.53993,-0.00802
+2294,Bog'cha-572,bog'cha,Waterloo,51.50467,-0.11674
+2295,Bog'cha-573,bog'cha,Stratford,51.54844,1e-05
+2296,Dorixona-650,dorixona,Tooting,51.42212,-0.16187
+2297,Dorixona-651,dorixona,Herne Hill,51.45275,-0.10053
+2298,Dorixona-652,dorixona,Muswell Hill,51.58633,-0.14538
+2299,Maktab-731,maktab,Sydenham,51.42792,-0.02645
+2300,Dorixona-653,dorixona,Charlton,51.48823,0.02809
+2301,Bog'cha-574,bog'cha,Whitechapel,51.52193,-0.05675
+2302,Poliklinika-319,tibbiyot,Walthamstow,51.58042,-0.01002
+2303,Dorixona-654,dorixona,Catford,51.45084,-0.02707
+2304,Dorixona-655,dorixona,Bromley,51.42656,0.02504
+2305,Poliklinika-320,tibbiyot,Thamesmead,51.50047,0.11353
+2306,Maktab-732,maktab,Mitcham,51.41302,-0.15732
+2307,Poliklinika-321,tibbiyot,Ilford,51.55612,0.06487
+2308,Bog'cha-575,bog'cha,City of London,51.51211,-0.10272
+2309,Bog'cha-576,bog'cha,Walthamstow,51.58514,-0.03478
+2310,Maktab-733,maktab,Norbury,51.41206,-0.10464
+2311,Bog'cha-577,bog'cha,Southfields,51.44141,-0.2072
+2312,Maktab-734,maktab,Pimlico,51.49245,-0.14329
+2313,Bog'cha-578,bog'cha,Bromley,51.38451,0.0363
+2314,Poliklinika-322,tibbiyot,Poplar,51.50461,-0.01696
+2315,Dorixona-656,dorixona,Hackney Wick,51.54776,-0.02787
+2316,Bog'cha-579,bog'cha,Cricklewood,51.5575,-0.20224
+2317,Bog'cha-580,bog'cha,Waterloo,51.50075,-0.11234
+2318,Bog'cha-581,bog'cha,Shepherd's Bush,51.50843,-0.23331
+2319,Dorixona-657,dorixona,Walthamstow,51.58991,-0.02515
+2320,Bog'cha-582,bog'cha,Fulham,51.48239,-0.21104
+2321,Dorixona-658,dorixona,Pimlico,51.4901,-0.15074
+2322,Bog'cha-583,bog'cha,Pimlico,51.4919,-0.14778
+2323,Bog'cha-584,bog'cha,Hammersmith,51.49035,-0.21197
+2324,Dorixona-659,dorixona,Whitechapel,51.51811,-0.05486
+2325,Bog'cha-585,bog'cha,Muswell Hill,51.59219,-0.15039
+2326,Dorixona-660,dorixona,Paddington,51.51974,-0.17292
+2327,Dorixona-661,dorixona,Harlesden,51.54154,-0.25649
+2328,Bog'cha-586,bog'cha,Bermondsey,51.49965,-0.06767
+2329,Bog'cha-587,bog'cha,Earl's Court,51.49282,-0.20103
+2330,Dorixona-662,dorixona,Westminster,51.50423,-0.12945
+2331,Maktab-735,maktab,Richmond,51.45999,-0.30592
+2332,Bog'cha-588,bog'cha,Bethnal Green,51.53257,-0.04306
+2333,Dorixona-663,dorixona,Mortlake,51.46454,-0.26738
+2334,Maktab-736,maktab,Shoreditch,51.5193,-0.07409
+2335,Dorixona-664,dorixona,Clapham,51.46395,-0.13254
+2336,Dorixona-665,dorixona,Earl's Court,51.4906,-0.19019
+2337,Maktab-737,maktab,Dalston,51.53857,-0.06752
+2338,Maktab-738,maktab,Chiswick,51.48493,-0.26088
+2339,Poliklinika-323,tibbiyot,Maida Vale,51.52933,-0.17925
+2340,Maktab-739,maktab,Finchley,51.58917,-0.19782
+2341,Maktab-740,maktab,Mile End,51.52436,-0.03978
+2342,Dorixona-666,dorixona,Archway,51.5639,-0.13076
+2343,Dorixona-667,dorixona,Ilford,51.562,0.06667
+2344,Dorixona-668,dorixona,Soho,51.51584,-0.13809
+2345,Dorixona-669,dorixona,East Ham,51.53048,0.04671
+2346,Dorixona-670,dorixona,Highbury,51.54795,-0.10656
+2347,Bog'cha-589,bog'cha,Lewisham,51.46308,-0.01773
+2348,Maktab-741,maktab,Lewisham,51.46936,-0.01156
+2349,Maktab-742,maktab,Herne Hill,51.45026,-0.0889
+2350,Bog'cha-590,bog'cha,Morden,51.40207,-0.19445
+2351,Bog'cha-591,bog'cha,Brixton,51.46763,-0.10903
+2352,Bog'cha-592,bog'cha,East Dulwich,51.46798,-0.0797
+2353,Poliklinika-324,tibbiyot,Wood Green,51.59923,-0.10495
+2354,Bog'cha-593,bog'cha,Kilburn,51.54632,-0.20822
+2355,Maktab-743,maktab,Hendon,51.57601,-0.23118
+2356,Bog'cha-594,bog'cha,Knightsbridge,51.50278,-0.15005
+2357,Dorixona-671,dorixona,East Ham,51.53359,0.05075
+2358,Maktab-744,maktab,Westminster,51.49472,-0.13617
+2359,Maktab-745,maktab,Maida Vale,51.52812,-0.1962
+2360,Dorixona-672,dorixona,Sydenham,51.42682,-0.05113
+2361,Bog'cha-595,bog'cha,Wood Green,51.59444,-0.09428
+2362,Poliklinika-325,tibbiyot,Archway,51.56054,-0.13654
+2363,Maktab-746,maktab,Herne Hill,51.45388,-0.0904
+2364,Maktab-747,maktab,Walthamstow,51.58683,-0.02077
+2365,Maktab-748,maktab,Hendon,51.58244,-0.20727
+2366,Maktab-749,maktab,Neasden,51.54868,-0.24566
+2367,Maktab-750,maktab,Archway,51.5591,-0.14555
+2368,Maktab-751,maktab,Maida Vale,51.53229,-0.19764
+2369,Bog'cha-596,bog'cha,Thamesmead,51.4997,0.0968
+2370,Dorixona-673,dorixona,Poplar,51.50362,-0.01553
+2371,Dorixona-674,dorixona,Forest Hill,51.44185,-0.04723
+2372,Dorixona-675,dorixona,Battersea,51.47118,-0.16251
+2373,Bog'cha-597,bog'cha,Twickenham,51.44801,-0.31016
+2374,Dorixona-676,dorixona,Leytonstone,51.57275,0.01119
+2375,Poliklinika-326,tibbiyot,Finsbury Park,51.56159,-0.10856
+2376,Dorixona-677,dorixona,Archway,51.56456,-0.12943
+2377,Dorixona-678,dorixona,Bow,51.5234,-0.02108
+2378,Bog'cha-598,bog'cha,Chiswick,51.49113,-0.2605
+2379,Bog'cha-599,bog'cha,Camden Town,51.52776,-0.14568
+2380,Dorixona-679,dorixona,Harlesden,51.53286,-0.24924
+2381,Maktab-752,maktab,Golders Green,51.56126,-0.19626
+2382,Maktab-753,maktab,Elephant and Castle,51.49146,-0.0982
+2383,Bog'cha-600,bog'cha,Bloomsbury,51.52046,-0.12991
+2384,Dorixona-680,dorixona,Shepherd's Bush,51.50136,-0.21449
+2385,Maktab-754,maktab,Forest Hill,51.44648,-0.06683
+2386,Maktab-755,maktab,Golders Green,51.57569,-0.18838
+2387,Bog'cha-601,bog'cha,Sydenham,51.42886,-0.04371
+2388,Maktab-756,maktab,Peckham,51.46755,-0.0608
+2389,Bog'cha-602,bog'cha,Norbury,51.41338,-0.14727
+2390,Bog'cha-603,bog'cha,Soho,51.50934,-0.13582
+2391,Maktab-757,maktab,Kentish Town,51.55326,-0.14504
+2392,Bog'cha-604,bog'cha,Mile End,51.53232,-0.0325
+2393,Maktab-758,maktab,East Dulwich,51.45519,-0.08475
+2394,Dorixona-681,dorixona,Wood Green,51.58793,-0.1012
+2395,Dorixona-682,dorixona,Crouch End,51.57817,-0.12569
+2396,Poliklinika-327,tibbiyot,Elephant and Castle,51.49464,-0.0942
+2397,Maktab-759,maktab,Wimbledon,51.42466,-0.22293
+2398,Poliklinika-328,tibbiyot,Westminster,51.49629,-0.1348
+2399,Dorixona-683,dorixona,Holloway,51.55432,-0.11375
+2400,Maktab-760,maktab,Bromley,51.38703,0.01156
+2401,Dorixona-684,dorixona,Plaistow,51.53144,0.02428
+2402,Dorixona-685,dorixona,City of London,51.51273,-0.09489
+2403,Dorixona-686,dorixona,Tooting,51.43462,-0.17021
+2404,Bog'cha-605,bog'cha,Putney,51.46371,-0.21033
+2405,Maktab-761,maktab,Bromley,51.40125,0.01333
+2406,Poliklinika-329,tibbiyot,Highbury,51.54308,-0.10942
+2407,Bog'cha-606,bog'cha,King's Cross,51.53512,-0.11608
+2408,Bog'cha-607,bog'cha,Chelsea,51.48266,-0.18038
+2409,Dorixona-687,dorixona,Whitechapel,51.52202,-0.0544
+2410,Maktab-762,maktab,Thornton Heath,51.38326,-0.0918
+2411,Bog'cha-608,bog'cha,Wembley,51.56154,-0.3033
+2412,Maktab-763,maktab,Edmonton,51.61871,-0.04319
+2413,Maktab-764,maktab,Lewisham,51.46258,-0.0077
+2414,Dorixona-688,dorixona,Willesden,51.54661,-0.2183
+2415,Dorixona-689,dorixona,Richmond,51.46038,-0.30674
+2416,Maktab-765,maktab,Archway,51.56343,-0.14336
+2417,Maktab-766,maktab,Waterloo,51.50344,-0.10562
+2418,Maktab-767,maktab,Elephant and Castle,51.49468,-0.09581
+2419,Dorixona-690,dorixona,Fulham,51.47868,-0.19039
+2420,Maktab-768,maktab,Edmonton,51.61057,-0.04601
+2421,Bog'cha-609,bog'cha,North Kensington,51.5149,-0.21483
+2422,Maktab-769,maktab,Kilburn,51.55204,-0.19433
+2423,Dorixona-691,dorixona,Wanstead,51.57613,0.02322
+2424,Bog'cha-610,bog'cha,Notting Hill,51.5055,-0.1935
+2425,Dorixona-692,dorixona,Highgate,51.56912,-0.14413
+2426,Bog'cha-611,bog'cha,Finchley,51.59227,-0.196
+2427,Poliklinika-330,tibbiyot,Chelsea,51.49197,-0.16336
+2428,Maktab-770,maktab,Stoke Newington,51.56381,-0.0896
+2429,Bog'cha-612,bog'cha,Chiswick,51.49,-0.25794
+2430,Bog'cha-613,bog'cha,Elephant and Castle,51.49236,-0.10126
+2431,Bog'cha-614,bog'cha,Archway,51.56721,-0.13031
+2432,Maktab-771,maktab,Limehouse,51.51741,-0.03338
+2433,Bog'cha-615,bog'cha,Wembley,51.6062,-0.32216
+2434,Maktab-772,maktab,Walthamstow,51.58515,-0.00185
+2435,Bog'cha-616,bog'cha,Plaistow,51.53284,0.02187
+2436,Maktab-773,maktab,Bloomsbury,51.52684,-0.1371
+2437,Bog'cha-617,bog'cha,Plumstead,51.46053,0.11635
+2438,Bog'cha-618,bog'cha,Earl's Court,51.48892,-0.20508
+2439,Bog'cha-619,bog'cha,Covent Garden,51.51548,-0.12719
+2440,Maktab-774,maktab,Chiswick,51.48461,-0.25732
+2441,Bog'cha-620,bog'cha,Bloomsbury,51.52573,-0.1216
+2442,Bog'cha-621,bog'cha,Tottenham,51.59111,-0.08895
+2443,Poliklinika-331,tibbiyot,Harlesden,51.53074,-0.26095
+2444,Maktab-775,maktab,Balham,51.4512,-0.14451
+2445,Bog'cha-622,bog'cha,Catford,51.4469,-0.01871
+2446,Dorixona-693,dorixona,Fulham,51.47934,-0.19932
+2447,Maktab-776,maktab,Canada Water,51.492,-0.04088
+2448,Poliklinika-332,tibbiyot,Dalston,51.54548,-0.07771
+2449,Poliklinika-333,tibbiyot,Soho,51.51698,-0.13671
+2450,Bog'cha-623,bog'cha,Covent Garden,51.50945,-0.13128
+2451,Bog'cha-624,bog'cha,Clapham,51.46229,-0.13497
+2452,Maktab-777,maktab,Knightsbridge,51.50463,-0.15501
+2453,Bog'cha-625,bog'cha,Chiswick,51.49185,-0.26922
+2454,Dorixona-694,dorixona,Eltham,51.45165,0.04386
+2455,Poliklinika-334,tibbiyot,Finsbury Park,51.56693,-0.11029
+2456,Maktab-778,maktab,Kennington,51.49279,-0.11214
+2457,Bog'cha-626,bog'cha,Wanstead,51.57929,0.01943
+2458,Maktab-779,maktab,Hammersmith,51.49582,-0.20994
+2459,Poliklinika-335,tibbiyot,Colliers Wood,51.42465,-0.18525
+2460,Dorixona-695,dorixona,Tooting,51.42719,-0.16637
+2461,Maktab-780,maktab,Kensal Rise,51.52929,-0.20449
+2462,Bog'cha-627,bog'cha,Tooting,51.4248,-0.16331
+2463,Bog'cha-628,bog'cha,Bethnal Green,51.52588,-0.06275
+2464,Bog'cha-629,bog'cha,Catford,51.44097,-0.03294
+2465,Maktab-781,maktab,Leytonstone,51.56723,0.01556
+2466,Dorixona-696,dorixona,Stockwell,51.47422,-0.12741
+2467,Poliklinika-336,tibbiyot,Muswell Hill,51.59261,-0.14195
+2468,Maktab-782,maktab,Wembley,51.55091,-0.27444
+2469,Dorixona-697,dorixona,King's Cross,51.53003,-0.10952
+2470,Maktab-783,maktab,Kennington,51.48388,-0.09857
+2471,Bog'cha-630,bog'cha,Tottenham,51.58477,-0.07637
+2472,Poliklinika-337,tibbiyot,South Kensington,51.49205,-0.17733
+2473,Bog'cha-631,bog'cha,Kilburn,51.5546,-0.19621
+2474,Poliklinika-338,tibbiyot,Brentford,51.48158,-0.31239
+2475,Dorixona-698,dorixona,Neasden,51.54846,-0.23817
+2476,Dorixona-699,dorixona,Camden Town,51.53926,-0.14624
+2477,Bog'cha-632,bog'cha,Shoreditch,51.53119,-0.06765
+2478,Bog'cha-633,bog'cha,Cricklewood,51.55338,-0.21043
+2479,Bog'cha-634,bog'cha,Mortlake,51.46306,-0.27119
+2480,Maktab-784,maktab,Kensal Rise,51.53195,-0.21391
+2481,Dorixona-700,dorixona,Thamesmead,51.49419,0.1103
+2482,Poliklinika-339,tibbiyot,Chiswick,51.49523,-0.2557
+2483,Bog'cha-635,bog'cha,Archway,51.56243,-0.12473
+2484,Dorixona-701,dorixona,Clapham,51.4638,-0.13478
+2485,Dorixona-702,dorixona,East Ham,51.54534,0.0516
+2486,Dorixona-703,dorixona,Poplar,51.5124,-0.02572
+2487,Dorixona-704,dorixona,Bromley,51.38047,0.08795
+2488,Poliklinika-340,tibbiyot,Holloway,51.55787,-0.12597
+2489,Maktab-785,maktab,King's Cross,51.53639,-0.12479
+2490,Maktab-786,maktab,Soho,51.51961,-0.14378
+2491,Poliklinika-341,tibbiyot,Soho,51.51478,-0.13943
+2492,Dorixona-705,dorixona,Hackney,51.54166,-0.05572
+2493,Bog'cha-636,bog'cha,Shepherd's Bush,51.50291,-0.22376
+2494,Dorixona-706,dorixona,Hackney,51.54414,-0.05106
+2495,Maktab-787,maktab,Fulham,51.4848,-0.18856
+2496,Dorixona-707,dorixona,Beckenham,51.40483,-0.02664
+2497,Dorixona-708,dorixona,Ilford,51.56084,0.07133
+2498,Maktab-788,maktab,Maida Vale,51.52113,-0.19069
+2499,Bog'cha-637,bog'cha,Greenwich,51.47675,-0.01227
+2500,Bog'cha-638,bog'cha,Ilford,51.5623,0.05937
+2501,Maktab-789,maktab,Limehouse,51.51263,-0.04075
+2502,Maktab-790,maktab,Highbury,51.54836,-0.09867
+2503,Poliklinika-342,tibbiyot,Kilburn,51.54883,-0.18899
+2504,Bog'cha-639,bog'cha,Canning Town,51.5198,0.0246
+2505,Bog'cha-640,bog'cha,Waterloo,51.49976,-0.11554
+2506,Bog'cha-641,bog'cha,Golders Green,51.57613,-0.18434
+2507,Dorixona-709,dorixona,Hendon,51.5833,-0.21962
+2508,Maktab-791,maktab,Dalston,51.54831,-0.06959
+2509,Dorixona-710,dorixona,Golders Green,51.57814,-0.18577
+2510,Dorixona-711,dorixona,Lewisham,51.46,-0.01077
+2511,Maktab-792,maktab,Kennington,51.4898,-0.098
+2512,Bog'cha-642,bog'cha,Tottenham,51.58996,-0.07489
+2513,Dorixona-712,dorixona,New Cross,51.48176,-0.03945
+2514,Bog'cha-643,bog'cha,Wood Green,51.6061,-0.12388
+2515,Maktab-793,maktab,City of London,51.51865,-0.08271
+2516,Maktab-794,maktab,Marylebone,51.5267,-0.16807
+2517,Maktab-795,maktab,Westminster,51.50084,-0.14078
+2518,Maktab-796,maktab,Brentford,51.48557,-0.31514
+2519,Dorixona-713,dorixona,Marylebone,51.52131,-0.17134
+2520,Maktab-797,maktab,North Kensington,51.51555,-0.22118
+2521,Bog'cha-644,bog'cha,Finsbury Park,51.56839,-0.11574
+2522,Poliklinika-343,tibbiyot,Balham,51.44468,-0.14453
+2523,Maktab-798,maktab,Wimbledon,51.41317,-0.23007
+2524,Maktab-799,maktab,Sydenham,51.4261,-0.04086
+2525,Dorixona-714,dorixona,Dalston,51.54448,-0.08475
+2526,Maktab-800,maktab,Putney,51.45383,-0.21039
+2527,Dorixona-715,dorixona,Brixton,51.45928,-0.11479
+2528,Bog'cha-645,bog'cha,Brentford,51.49873,-0.32286
+2529,Poliklinika-344,tibbiyot,Putney,51.46059,-0.21171
+2530,Bog'cha-646,bog'cha,Plumstead,51.4676,0.08439
+2531,Bog'cha-647,bog'cha,Dalston,51.54149,-0.0663
+2532,Maktab-801,maktab,Archway,51.56205,-0.12363
+2533,Bog'cha-648,bog'cha,Elephant and Castle,51.49482,-0.09811
+2534,Dorixona-716,dorixona,Archway,51.56459,-0.1344
+2535,Maktab-802,maktab,Maida Vale,51.53534,-0.1929
+2536,Maktab-803,maktab,Finsbury Park,51.55708,-0.09664
+2537,Shifoxona-26,tibbiyot,Hammersmith,51.48724,-0.21991
+2538,Poliklinika-345,tibbiyot,New Cross,51.47629,-0.03839
+2539,Bog'cha-649,bog'cha,Waterloo,51.50201,-0.10793
+2540,Dorixona-717,dorixona,Muswell Hill,51.59096,-0.1395
+2541,Maktab-804,maktab,Forest Gate,51.55951,0.04336
+2542,Bog'cha-650,bog'cha,Norbury,51.41446,-0.12209
+2543,Dorixona-718,dorixona,Bermondsey,51.497,-0.05797
+2544,Dorixona-719,dorixona,Borough,51.49803,-0.09314
+2545,Dorixona-720,dorixona,Elephant and Castle,51.49428,-0.10652
+2546,Bog'cha-651,bog'cha,Archway,51.56524,-0.13864
+2547,Poliklinika-346,tibbiyot,Leytonstone,51.56846,0.00097
+2548,Poliklinika-347,tibbiyot,Barking,51.53839,0.07782
+2549,Poliklinika-348,tibbiyot,Brixton,51.46333,-0.11026
+2550,Maktab-805,maktab,Mortlake,51.475,-0.26809
+2551,Poliklinika-349,tibbiyot,King's Cross,51.52703,-0.12404
+2552,Dorixona-721,dorixona,Knightsbridge,51.49786,-0.16364
+2553,Maktab-806,maktab,Palmers Green,51.61859,-0.10055
+2554,Dorixona-722,dorixona,Neasden,51.55107,-0.25158
+2555,Dorixona-723,dorixona,South Kensington,51.4905,-0.17384
+2556,Dorixona-724,dorixona,Marylebone,51.52624,-0.1674
+2557,Maktab-807,maktab,Bow,51.53249,-0.02661
+2558,Dorixona-725,dorixona,Soho,51.51147,-0.1378
+2559,Maktab-808,maktab,Eltham,51.45086,0.06984
+2560,Poliklinika-350,tibbiyot,Kentish Town,51.54979,-0.13114
+2561,Poliklinika-351,tibbiyot,Covent Garden,51.50995,-0.12022
+2562,Bog'cha-652,bog'cha,City of London,51.51134,-0.09059
+2563,Dorixona-726,dorixona,New Cross,51.4798,-0.03821
+2564,Shifoxona-27,tibbiyot,Kingston,51.41523,-0.28326
+2565,Maktab-809,maktab,Kentish Town,51.5448,-0.14028
+2566,Dorixona-727,dorixona,Golders Green,51.57279,-0.18688
+2567,Poliklinika-352,tibbiyot,Notting Hill,51.51297,-0.20353
+2568,Bog'cha-653,bog'cha,Kensington,51.49907,-0.18685
+2569,Maktab-810,maktab,Kensal Rise,51.53989,-0.21173
+2570,Bog'cha-654,bog'cha,Shoreditch,51.53281,-0.08167
+2571,Maktab-811,maktab,Mortlake,51.46696,-0.28013
+2572,Maktab-812,maktab,Highbury,51.54482,-0.1121
+2573,Dorixona-728,dorixona,Wanstead,51.56954,0.02567
+2574,Dorixona-729,dorixona,Kensal Rise,51.52944,-0.21682
+2575,Maktab-813,maktab,Camberwell,51.474,-0.09881
+2576,Poliklinika-353,tibbiyot,Wembley,51.56083,-0.31419
+2577,Bog'cha-655,bog'cha,Canary Wharf,51.49989,-0.01812
+2578,Bog'cha-656,bog'cha,Holborn,51.51362,-0.11732
+2579,Maktab-814,maktab,Lewisham,51.45223,-0.0043
+2580,Dorixona-730,dorixona,East Finchley,51.58358,-0.17
+2581,Poliklinika-354,tibbiyot,Finsbury Park,51.5568,-0.1055
+2582,Dorixona-731,dorixona,Mile End,51.52899,-0.03434
+2583,Poliklinika-355,tibbiyot,Chelsea,51.49091,-0.16182
+2584,Dorixona-732,dorixona,Stepney,51.51766,-0.04143
+2585,Bog'cha-657,bog'cha,Holloway,51.55294,-0.11444
+2586,Maktab-815,maktab,City of London,51.52121,-0.08629
+2587,Bog'cha-658,bog'cha,Ealing,51.51487,-0.29518
+2588,Maktab-816,maktab,Thornton Heath,51.40107,-0.11233
+2589,Bog'cha-659,bog'cha,Wood Green,51.5953,-0.09382
+2590,Dorixona-733,dorixona,Greenwich,51.48222,-0.01508
+2591,Dorixona-734,dorixona,Plaistow,51.52937,0.02725
+2592,Bog'cha-660,bog'cha,Holborn,51.51808,-0.12362
+2593,Bog'cha-661,bog'cha,Kilburn,51.54921,-0.18821
+2594,Maktab-817,maktab,Dalston,51.54547,-0.07153
+2595,Maktab-818,maktab,North Kensington,51.51868,-0.22907
+2596,Poliklinika-356,tibbiyot,Holloway,51.54883,-0.11509
+2597,Bog'cha-662,bog'cha,South Kensington,51.49449,-0.16265
+2598,Poliklinika-357,tibbiyot,Palmers Green,51.62276,-0.10715
+2599,Poliklinika-358,tibbiyot,Swiss Cottage,51.54636,-0.18129
+2600,Dorixona-735,dorixona,New Cross,51.47763,-0.04272
+2601,Maktab-819,maktab,North Kensington,51.51595,-0.21805
+2602,Bog'cha-663,bog'cha,Leyton,51.55664,-0.01475
+2603,Dorixona-736,dorixona,Brixton,51.46522,-0.11002
+2604,Poliklinika-359,tibbiyot,Bow,51.52756,-0.00751
+2605,Bog'cha-664,bog'cha,Waterloo,51.50227,-0.11764
+2606,Poliklinika-360,tibbiyot,Brixton,51.46045,-0.11356
+2607,Maktab-820,maktab,Neasden,51.55129,-0.25376
+2608,Maktab-821,maktab,Eltham,51.42735,0.073
+2609,Maktab-822,maktab,Catford,51.43412,-0.0182
+2610,Maktab-823,maktab,Balham,51.44964,-0.13882
+2611,Dorixona-737,dorixona,Stratford,51.54217,-0.00186
+2612,Bog'cha-665,bog'cha,Ealing,51.51289,-0.29838
+2613,Dorixona-738,dorixona,Canning Town,51.51602,0.00751
+2614,Poliklinika-361,tibbiyot,Tottenham,51.58289,-0.07502
+2615,Poliklinika-362,tibbiyot,South Kensington,51.4996,-0.17522
+2616,Bog'cha-666,bog'cha,Walthamstow,51.57333,-0.02463
+2617,Bog'cha-667,bog'cha,Elephant and Castle,51.49392,-0.09315
+2618,Poliklinika-363,tibbiyot,Soho,51.51853,-0.13566
+2619,Maktab-824,maktab,Waterloo,51.50368,-0.10978
+2620,Poliklinika-364,tibbiyot,Palmers Green,51.6232,-0.11638
+2621,Dorixona-739,dorixona,Brixton,51.46147,-0.11184
+2622,Maktab-825,maktab,Stratford,51.53743,0.00523
+2623,Maktab-826,maktab,New Cross,51.46871,-0.03575
+2624,Bog'cha-668,bog'cha,Peckham,51.47727,-0.06705
+2625,Bog'cha-669,bog'cha,Holloway,51.55462,-0.10706
+2626,Poliklinika-365,tibbiyot,Crystal Palace,51.4135,-0.07313
+2627,Dorixona-740,dorixona,Brixton,51.46201,-0.10705
+2628,Bog'cha-670,bog'cha,Mitcham,51.41056,-0.17215
+2629,Dorixona-741,dorixona,East Dulwich,51.45926,-0.07647
+2630,Maktab-827,maktab,East Dulwich,51.46329,-0.07174
+2631,Maktab-828,maktab,Borough,51.50118,-0.09567
+2632,Maktab-829,maktab,Wembley,51.54422,-0.30635
+2633,Dorixona-742,dorixona,Maida Vale,51.52379,-0.17848
+2634,Bog'cha-671,bog'cha,Soho,51.52224,-0.14546
+2635,Shifoxona-28,tibbiyot,Chelsea,51.49,-0.17057
+2636,Maktab-830,maktab,Whitechapel,51.51226,-0.07396
+2637,Dorixona-743,dorixona,Dalston,51.54332,-0.069
+2638,Maktab-831,maktab,Stoke Newington,51.55803,-0.08489
+2639,Maktab-832,maktab,Lee,51.44884,0.02449
+2640,Maktab-833,maktab,Hackney,51.55021,-0.05064
+2641,Maktab-834,maktab,Edmonton,51.62822,-0.08248
+2642,Maktab-835,maktab,Holloway,51.54997,-0.11656
+2643,Dorixona-744,dorixona,Bow,51.52235,-0.02425
+2644,Poliklinika-366,tibbiyot,Shoreditch,51.52437,-0.07462
+2645,Poliklinika-367,tibbiyot,Leyton,51.55782,0.00964
+2646,Bog'cha-672,bog'cha,Earl's Court,51.49205,-0.20698
+2647,Poliklinika-368,tibbiyot,Bow,51.52992,-0.02635
+2648,Bog'cha-673,bog'cha,Kingston,51.41701,-0.28141
+2649,Maktab-836,maktab,Tottenham,51.58968,-0.08857
+2650,Dorixona-745,dorixona,Poplar,51.5057,-0.01119
+2651,Maktab-837,maktab,Soho,51.51708,-0.1398
+2652,Maktab-838,maktab,Stockwell,51.47648,-0.13051
+2653,Bog'cha-674,bog'cha,Beckenham,51.39981,-0.04135
+2654,Maktab-839,maktab,Paddington,51.51417,-0.17682
+2655,Dorixona-746,dorixona,Shoreditch,51.5258,-0.07517
+2656,Maktab-840,maktab,Wembley,51.60516,-0.31535
+2657,Poliklinika-369,tibbiyot,Westminster,51.49537,-0.12894
+2658,Dorixona-747,dorixona,Earlsfield,51.44624,-0.18432
+2659,Bog'cha-675,bog'cha,New Cross,51.47936,-0.05376
+2660,Poliklinika-370,tibbiyot,Brentford,51.4932,-0.30313
+2661,Maktab-841,maktab,Harlesden,51.52198,-0.25882
+2662,Dorixona-748,dorixona,Soho,51.51673,-0.13789
+2663,Poliklinika-371,tibbiyot,Whitechapel,51.52163,-0.06539
+2664,Maktab-842,maktab,Wembley,51.5517,-0.27306
+2665,Dorixona-749,dorixona,Earl's Court,51.49209,-0.19184
+2666,Bog'cha-676,bog'cha,Borough,51.49819,-0.09681
+2667,Maktab-843,maktab,Waterloo,51.49904,-0.1153
+2668,Maktab-844,maktab,Bermondsey,51.49705,-0.07432
+2669,Poliklinika-372,tibbiyot,Stratford,51.54312,0.00017
+2670,Maktab-845,maktab,Knightsbridge,51.4976,-0.16594
+2671,Dorixona-750,dorixona,Eltham,51.44705,0.0497
+2672,Maktab-846,maktab,South Kensington,51.49953,-0.17751
+2673,Maktab-847,maktab,Deptford,51.46837,-0.02859
+2674,Dorixona-751,dorixona,East Ham,51.54603,0.05698
+2675,Dorixona-752,dorixona,Islington,51.5356,-0.11344
+2676,Bog'cha-677,bog'cha,Holloway,51.56096,-0.11893
+2677,Bog'cha-678,bog'cha,Whitechapel,51.51621,-0.07336
+2678,Maktab-848,maktab,East Dulwich,51.46345,-0.08539
+2679,Maktab-849,maktab,King's Cross,51.52683,-0.11647
+2680,Dorixona-753,dorixona,Westminster,51.50038,-0.14134
+2681,Dorixona-754,dorixona,Stoke Newington,51.56264,-0.07821
+2682,Bog'cha-679,bog'cha,Paddington,51.51377,-0.17769
+2683,Poliklinika-373,tibbiyot,Chiswick,51.49422,-0.25698
+2684,Dorixona-755,dorixona,Wimbledon,51.42214,-0.2155
+2685,Bog'cha-680,bog'cha,Whitechapel,51.52424,-0.06759
+2686,Bog'cha-681,bog'cha,Finsbury Park,51.55753,-0.10832
+2687,Maktab-850,maktab,Canada Water,51.4906,-0.05011
+2688,Maktab-851,maktab,Bromley,51.38374,0.03058
+2689,Maktab-852,maktab,Brixton,51.46717,-0.10919
+2690,Dorixona-756,dorixona,Cricklewood,51.55443,-0.2133
+2691,Poliklinika-374,tibbiyot,Canning Town,51.51234,0.00591
+2692,Dorixona-757,dorixona,Waterloo,51.50478,-0.1133
+2693,Maktab-853,maktab,Islington,51.54226,-0.09171
+2694,Bog'cha-682,bog'cha,Chelsea,51.48672,-0.17822
+2695,Bog'cha-683,bog'cha,Archway,51.56228,-0.13459
+2696,Bog'cha-684,bog'cha,Richmond,51.4632,-0.29186
+2697,Dorixona-758,dorixona,Stepney,51.51698,-0.04069
+2698,Poliklinika-375,tibbiyot,Shoreditch,51.52278,-0.07858
+2699,Poliklinika-376,tibbiyot,Highgate,51.57198,-0.14836
+2700,Dorixona-759,dorixona,Fulham,51.47955,-0.18125
+2701,Maktab-854,maktab,Forest Gate,51.54606,0.02704
+2702,Maktab-855,maktab,Elephant and Castle,51.49168,-0.1
+2703,Bog'cha-685,bog'cha,Paddington,51.51664,-0.18838
+2704,Poliklinika-377,tibbiyot,Maida Vale,51.53009,-0.18078
+2705,Maktab-856,maktab,Lee,51.42814,0.03231
+2706,Bog'cha-686,bog'cha,Twickenham,51.4528,-0.32246
+2707,Bog'cha-687,bog'cha,Mile End,51.52777,-0.03437
+2708,Dorixona-760,dorixona,Deptford,51.48126,-0.02187
+2709,Maktab-857,maktab,Leyton,51.55124,-0.00259
+2710,Dorixona-761,dorixona,Elephant and Castle,51.49369,-0.10256
+2711,Dorixona-762,dorixona,Herne Hill,51.45426,-0.1041
+2712,Maktab-858,maktab,Tooting,51.43675,-0.1668
+2713,Maktab-859,maktab,Hammersmith,51.48526,-0.23576
+2714,Shifoxona-29,tibbiyot,Edmonton,51.61303,-0.07442
+2715,Maktab-860,maktab,Kingston,51.42317,-0.27467
+2716,Poliklinika-378,tibbiyot,East Finchley,51.59441,-0.15683
+2717,Maktab-861,maktab,Sydenham,51.4197,-0.04155
+2718,Bog'cha-688,bog'cha,Wembley,51.55763,-0.29841
+2719,Dorixona-763,dorixona,Bloomsbury,51.52261,-0.1213
+2720,Bog'cha-689,bog'cha,Stockwell,51.47026,-0.11944
+2721,Bog'cha-690,bog'cha,Holborn,51.51394,-0.11552
+2722,Bog'cha-691,bog'cha,Ilford,51.55956,0.06328
+2723,Dorixona-764,dorixona,King's Cross,51.5295,-0.1167
+2724,Poliklinika-379,tibbiyot,Walthamstow,51.58645,-0.02432
+2725,Maktab-862,maktab,Shepherd's Bush,51.5012,-0.20984
+2726,Poliklinika-380,tibbiyot,Wapping,51.51004,-0.06006
+2727,Maktab-863,maktab,Finsbury Park,51.56617,-0.09492
+2728,Bog'cha-692,bog'cha,Bow,51.52384,-0.00695
+2729,Bog'cha-693,bog'cha,New Malden,51.40944,-0.25187
+2730,Maktab-864,maktab,Poplar,51.51219,-0.00994
+2731,Maktab-865,maktab,Putney,51.46834,-0.22829
+2732,Bog'cha-694,bog'cha,Stockwell,51.46944,-0.10943
+2733,Dorixona-765,dorixona,Walthamstow,51.58646,-0.0077
+2734,Maktab-866,maktab,Hendon,51.58691,-0.23656
+2735,Dorixona-766,dorixona,Holloway,51.5531,-0.11219
+2736,Maktab-867,maktab,Hackney,51.5388,-0.06347
+2737,Bog'cha-695,bog'cha,Clapham,51.46581,-0.14765
+2738,Bog'cha-696,bog'cha,Islington,51.53358,-0.11069
+2739,Bog'cha-697,bog'cha,St John's Wood,51.53253,-0.17432
+2740,Poliklinika-381,tibbiyot,Leyton,51.55753,-0.00853
+2741,Maktab-868,maktab,Forest Gate,51.5573,0.04246
+2742,Bog'cha-698,bog'cha,East Ham,51.52771,0.04721
+2743,Bog'cha-699,bog'cha,New Cross,51.46881,-0.05282
+2744,Poliklinika-382,tibbiyot,Tottenham,51.59082,-0.06398
+2745,Maktab-869,maktab,Plaistow,51.539,0.01365
+2746,Maktab-870,maktab,Camden Town,51.53567,-0.13498
+2747,Dorixona-767,dorixona,Islington,51.5338,-0.10852
+2748,Poliklinika-383,tibbiyot,Clapham,51.45347,-0.14164
+2749,Poliklinika-384,tibbiyot,Finchley,51.59965,-0.18163
+2750,Dorixona-768,dorixona,Bromley,51.40943,0.01127
+2751,Dorixona-769,dorixona,Camden Town,51.53034,-0.14028
+2752,Poliklinika-385,tibbiyot,Soho,51.50812,-0.13734
+2753,Maktab-871,maktab,Notting Hill,51.51289,-0.19062
+2754,Maktab-872,maktab,Hackney,51.53995,-0.05961
+2755,Maktab-873,maktab,King's Cross,51.53204,-0.12022
+2756,Poliklinika-386,tibbiyot,Swiss Cottage,51.54059,-0.17938
+2757,Poliklinika-387,tibbiyot,Bethnal Green,51.52709,-0.05166
+2758,Dorixona-770,dorixona,Mitcham,51.40026,-0.1715
+2759,Bog'cha-700,bog'cha,Peckham,51.46814,-0.07351
+2760,Bog'cha-701,bog'cha,Notting Hill,51.50645,-0.19966
+2761,Poliklinika-388,tibbiyot,North Kensington,51.52362,-0.20104
+2762,Maktab-874,maktab,Lewisham,51.45608,-0.00667
+2763,Dorixona-771,dorixona,Kingston,51.41862,-0.30041
+2764,Bog'cha-702,bog'cha,Plaistow,51.52345,0.01241
+2765,Bog'cha-703,bog'cha,Dalston,51.53965,-0.07959
+2766,Maktab-875,maktab,Limehouse,51.50996,-0.03461
+2767,Bog'cha-704,bog'cha,Norbury,51.41916,-0.12345
+2768,Bog'cha-705,bog'cha,Knightsbridge,51.49317,-0.15392
+2769,Dorixona-772,dorixona,Shepherd's Bush,51.5033,-0.21164
+2770,Dorixona-773,dorixona,Camden Town,51.53399,-0.13543
+2771,Poliklinika-389,tibbiyot,Battersea,51.46943,-0.15963
+2772,Bog'cha-706,bog'cha,Bermondsey,51.49239,-0.06639
+2773,Maktab-876,maktab,Camden Town,51.54081,-0.15026
+2774,Maktab-877,maktab,Southgate,51.62089,-0.13584
+2775,Maktab-878,maktab,Camberwell,51.47804,-0.1019
+2776,Maktab-879,maktab,Limehouse,51.51299,-0.04353
+2777,Maktab-880,maktab,Earl's Court,51.48577,-0.18639
+2778,Maktab-881,maktab,Chelsea,51.4861,-0.16889
+2779,Dorixona-774,dorixona,Muswell Hill,51.58722,-0.14285
+2780,Maktab-882,maktab,Earl's Court,51.49641,-0.19824
+2781,Maktab-883,maktab,Kensington,51.50122,-0.18506
+2782,Maktab-884,maktab,Wandsworth,51.4537,-0.20149
+2783,Maktab-885,maktab,Mile End,51.52475,-0.04113
+2784,Maktab-886,maktab,East Finchley,51.59001,-0.16601
+2785,Bog'cha-707,bog'cha,Chiswick,51.4904,-0.26125
+2786,Dorixona-775,dorixona,Camden Town,51.54406,-0.14644
+2787,Maktab-887,maktab,Battersea,51.46951,-0.16987
+2788,Maktab-888,maktab,North Kensington,51.52257,-0.20623
+2789,Dorixona-776,dorixona,Soho,51.5112,-0.13336
+2790,Maktab-889,maktab,Palmers Green,51.60862,-0.10409
+2791,Maktab-890,maktab,Neasden,51.55982,-0.24393
+2792,Dorixona-777,dorixona,Mitcham,51.40808,-0.16905
+2793,Shifoxona-30,tibbiyot,Hackney,51.54975,-0.04582
+2794,Dorixona-778,dorixona,Thornton Heath,51.4047,-0.10256
+2795,Poliklinika-390,tibbiyot,Fulham,51.48072,-0.1887
+2796,Bog'cha-708,bog'cha,Islington,51.5318,-0.10983
+2797,Poliklinika-391,tibbiyot,Streatham,51.43203,-0.13573
+2798,Bog'cha-709,bog'cha,Eltham,51.45145,0.0581
+2799,Poliklinika-392,tibbiyot,Clapham,51.45026,-0.13387
+2800,Dorixona-779,dorixona,Mitcham,51.4004,-0.16865
+2801,Poliklinika-393,tibbiyot,Richmond,51.45889,-0.30112
+2802,Maktab-891,maktab,Forest Gate,51.54017,0.02313
+2803,Poliklinika-394,tibbiyot,Highgate,51.57019,-0.1525
+2804,Dorixona-780,dorixona,Mitcham,51.40053,-0.16217
+2805,Maktab-892,maktab,Covent Garden,51.5106,-0.11833
+2806,Bog'cha-710,bog'cha,Thornton Heath,51.39451,-0.11888
+2807,Dorixona-781,dorixona,Westminster,51.50097,-0.14654
+2808,Poliklinika-395,tibbiyot,Poplar,51.51469,-0.01965
+2809,Dorixona-782,dorixona,Stratford,51.53669,0.00303
+2810,Maktab-893,maktab,Walthamstow,51.59551,-0.02119
+2811,Bog'cha-711,bog'cha,Camden Town,51.53385,-0.14849
+2812,Dorixona-783,dorixona,Shepherd's Bush,51.49784,-0.21558
+2813,Poliklinika-396,tibbiyot,Kentish Town,51.54814,-0.13793
+2814,Maktab-894,maktab,Stockwell,51.47819,-0.12656
+2815,Bog'cha-712,bog'cha,City of London,51.51266,-0.08914
+2816,Dorixona-784,dorixona,Ilford,51.55849,0.06728
+2817,Dorixona-785,dorixona,Kensington,51.49735,-0.19195
